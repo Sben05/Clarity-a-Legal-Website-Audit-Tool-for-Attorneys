@@ -1,0 +1,133 @@
+{
+  "scope": "Real sample ingestion, retrieval, batching and prompt assembly; external model boundary mocked. No generation-quality claim.",
+  "source_sha256": {
+    "backend/blocks.py": "d60069707d015ae8cf2de776fad09d966a3a59dd2b921c83e10b4573c103ffbf",
+    "backend/retrieval.py": "57bfde5ca3b609fafcc8345f14b32b52ce9f421bb29aa25e6a4be7340cf02124",
+    "backend/lexicon.py": "0d1d3c1688a2d720b0ad0b868c2bb4aa15428920e5d4c258dfd1782160f2e552",
+    "backend/specialists.py": "84421ae8c2e59e39a75bb7a8c92a7f3f42d0c622ae3b6e75012fda1239bd8d7f",
+    "backend/analysis.py": "d29c47c86af2d20fa30bf61fd72d632e38ef85bcf0d762cd0024dcae716a8633",
+    "backend/app.py": "f3d1f3242dfd2b9aabfce63c9962a3b4e959733f605be3136c01ae4a09b52a45",
+    "backend/inventory/master-v2.json": "48e1bf4170ae0eb445c359b31e39b8ad472ed1525dbefb2ea20ed3e6f2ea821a",
+    "docs/rag/verify_rag.py": "4e86feef87ff01cf1ecdc1e66fba35b279e72e6f25ecef778d80506c16d5cb1f"
+  },
+  "bm25_without_pattern_or_region_rules": {
+    "selected": 1,
+    "all_reasons_are_retrieval": true
+  },
+  "runs": [
+    {
+      "shared_calls": false,
+      "sources": 5,
+      "raw_passages": 33,
+      "unique_indexed_passages": 30,
+      "selected_passages": 10,
+      "excluded_unique_passages": 20,
+      "captured_model_calls": 2,
+      "selection_reason_counts": {
+        "pattern": 6,
+        "retrieval": 4
+      },
+      "prompt_ids_equal_selection": true,
+      "prompt_text_equals_source": true,
+      "bm25_only_passages": [
+        {
+          "text": "Fictional demonstration materials.",
+          "reasons": [
+            {
+              "via": "retrieval",
+              "label": "score 4.4",
+              "inventory_ids": []
+            }
+          ]
+        },
+        {
+          "text": "Our AI independently diagnoses patients without clinician oversight.",
+          "reasons": [
+            {
+              "via": "retrieval",
+              "label": "score 8.4",
+              "inventory_ids": []
+            }
+          ]
+        },
+        {
+          "text": "Our research team is developing studies to evaluate product performance across populations.",
+          "reasons": [
+            {
+              "via": "retrieval",
+              "label": "score 4.6",
+              "inventory_ids": []
+            }
+          ]
+        },
+        {
+          "text": "This page does not establish whether the claims on other pages are supported by internal evidence.",
+          "reasons": [
+            {
+              "via": "retrieval",
+              "label": "score 8.1",
+              "inventory_ids": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shared_calls": true,
+      "sources": 5,
+      "raw_passages": 33,
+      "unique_indexed_passages": 30,
+      "selected_passages": 10,
+      "excluded_unique_passages": 20,
+      "captured_model_calls": 2,
+      "selection_reason_counts": {
+        "pattern": 6,
+        "retrieval": 4
+      },
+      "prompt_ids_equal_selection": true,
+      "prompt_text_equals_source": true,
+      "bm25_only_passages": [
+        {
+          "text": "Fictional demonstration materials.",
+          "reasons": [
+            {
+              "via": "retrieval",
+              "label": "score 4.4",
+              "inventory_ids": []
+            }
+          ]
+        },
+        {
+          "text": "Our AI independently diagnoses patients without clinician oversight.",
+          "reasons": [
+            {
+              "via": "retrieval",
+              "label": "score 8.4",
+              "inventory_ids": []
+            }
+          ]
+        },
+        {
+          "text": "Our research team is developing studies to evaluate product performance across populations.",
+          "reasons": [
+            {
+              "via": "retrieval",
+              "label": "score 4.6",
+              "inventory_ids": []
+            }
+          ]
+        },
+        {
+          "text": "This page does not establish whether the claims on other pages are supported by internal evidence.",
+          "reasons": [
+            {
+              "via": "retrieval",
+              "label": "score 8.1",
+              "inventory_ids": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

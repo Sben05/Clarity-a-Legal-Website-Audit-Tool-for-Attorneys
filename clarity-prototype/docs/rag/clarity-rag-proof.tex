@@ -1,0 +1,336 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{Clarity: retrieval-augmented generation}
+\rhead{Implementation and research}
+\cfoot{\thepage}
+\setlength{\headheight}{14pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\src}[2]{\texttt{\detokenize{#1}}\allowbreak:\,#2}
+\newcommand{\labeltext}[1]{\par\smallskip\textbf{#1}\par}
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+{\LARGE\bfseries How Clarity Uses RAG}\par
+\vspace{5pt}
+{\large Evidence retrieval, model prompts, and specialist assessments}\par
+\vspace{4pt}
+November 11, 2026
+\end{center}
+
+Clarity uses \emph{retrieval-augmented generation (RAG)} to supply each AI
+specialist with website evidence relevant to its checklist. It searches captured website
+passages using BM25 and supplementary rules, inserts the selected passages into
+an LLM prompt, and requests generated assessments. This note explains the
+implementation, follows the evidence through the model call, and presents the
+research behind this design.
+
+\labeltext{1. The RAG pattern used in Clarity}
+Microsoft's RAG documentation describes a three-step process: retrieve relevant
+content, augment a prompt with that content, and generate a response. It lists
+keyword, semantic, vector, and hybrid search as supported retrieval modes
+\cite{microsoft}. Clarity uses the keyword-search form of this pattern, with
+BM25 as its relevance function.
+
+Lewis et al.\ introduced RAG models combining pretrained parametric memory
+with external, non-parametric memory for language generation \cite{lewis}.
+In Clarity, the LLM supplies pretrained language capabilities, and captured
+website passages supply external evidence. Its concrete implementation is
+\textbf{BM25-based evidence retrieval followed by prompted generation}.
+
+\labeltext{2. Pipeline stages and source-code locations}
+{\small
+\begin{tabular}{@{}p{0.17\linewidth}p{0.76\linewidth}@{}}
+\toprule
+Stage & Implementation in the current working tree \\
+\midrule
+Searchable corpus & HTML is segmented into source-linked text passages:
+\src{backend/blocks.py}{62 onward}. Duplicate passage text is removed before
+indexing: \src{backend/specialists.py}{557--570}. \\
+Query & \texttt{query\_for(agent)} derives up to 40 terms from the specialist's
+checklist: \src{backend/retrieval.py}{51--57}. \\
+Retrieval & \texttt{Index.score()} computes BM25;
+\texttt{select()} ranks scores and selects passages:
+\src{backend/retrieval.py}{27--81}. \\
+Augmentation & \texttt{prompt()} serializes selected passage text under
+\texttt{BLOCKS}, alongside the checklist:
+\src{backend/specialists.py}{235--245}. \\
+Generation & \texttt{run\_agent()} sends that prompt to \texttt{call()}, which
+invokes the provider adapter:
+\src{backend/specialists.py}{311, 209}.
+Gemini places it in the request's \texttt{contents}:
+\src{backend/analysis.py}{337--340}. \\
+\bottomrule
+\end{tabular}}
+
+The data flow is therefore
+\[
+\text{website passages} \xrightarrow{\text{checklist query + BM25}}
+\text{selected evidence} \xrightarrow{\text{prompt augmentation}}
+\text{LLM assessment}.
+\]
+The external evidence is the captured website, independent of the model's
+parameters. The checklist defines the task; the website passages supply evidence.
+
+\newpage
+\labeltext{3. Ranking website passages with BM25}
+Let $D$ be the collection of unique passages in the current analysis pass and
+$q_a$ the query derived from specialist $a$'s checklist. Text is lowercased,
+tokenized, stripped of stop words, and processed with a simple suffix stemmer.
+The indexed text includes each passage and its last heading.
+
+The implemented relevance function is
+\[
+s(q_a,d)=\sum_{t\in q_a}
+\underbrace{\log\!\left(1+\frac{N-n_t+0.5}{n_t+0.5}\right)}_{\operatorname{IDF}(t)}
+\frac{f(t,d)(k_1+1)}
+{f(t,d)+k_1\left(1-b+b\frac{|d|}{\operatorname{avgdl}}\right)},
+\]
+where $N=|D|$, $n_t$ is the number of passages containing term $t$, and
+$f(t,d)$ is its term frequency. The defaults are $k_1=1.4$ and $b=0.75$.
+This is the calculation in \src{backend/retrieval.py}{37--46}.
+
+The following code executes the relevance search:
+\begingroup\small
+\begin{verbatim}
+# backend/retrieval.py:72-73
+scores = index.score(query_for(agent))
+ranked = sorted(range(len(scores)), key=lambda i: -scores[i])
+\end{verbatim}
+\endgroup
+The selector adds pattern matches and required page regions, then considers
+the first 14 BM25-ranked positions with scores at least 4.0. It adds new
+matches to the selected set. A later cap defaults to 24 passages per specialist,
+or 30 in shared-call mode; patterns and regions receive higher cap priority
+(\src{backend/specialists.py}{34--38, 284--296}). Results return in source order.
+The final evidence set combines lexical relevance with specialist-specific
+patterns and page-region requirements.
+
+\labeltext{4. Building the model prompt from retrieved evidence}
+The orchestrator builds the index and obtains each specialist's selections
+(\src{backend/specialists.py}{570--571}). Those selections become prompt data:
+\begingroup\small
+\begin{verbatim}
+# backend/specialists.py:243
+blocks = [self.passage(i['block'], i['reasons']) for i in batch]
+\end{verbatim}
+\endgroup
+The next lines concatenate the checklist and JSON-serialized \texttt{blocks}.
+The execution path is
+\begin{center}
+\small\ttfamily
+analyze() -> pick() -> select() -> run\_agent()\par
+prompt() -> call() -> analysis.stream\_call() -> provider
+\end{center}
+Shared-call mode preserves these selections, merges duplicate passages across
+specialists, adds a \texttt{check\_for} field, and sends a shared prompt
+(\src{backend/specialists.py}{261--267, 356--386}).
+
+\labeltext{5. Retrieving evidence for each specialist}
+The query and the corpus are separate inputs. A relevance function evaluates
+corpus passages against the query, and the resulting subset controls the
+evidence supplied to the model.
+Clarity performs this search in memory over indexed passage term counts.
+The checklist determines the query, BM25 supplies relevance scores, and the
+selector returns the evidence used to augment the generation prompt.
+
+\newpage
+\small
+\labeltext{6. Worked example and reproducible verification}
+The accompanying \texttt{verify\_rag.py} runs the actual sample-source,
+retrieval, batching, and prompt-assembly code. A capture adapter at
+\texttt{analysis.stream\_call} records the assembled model inputs and returns
+empty assessments for this verification run. It checks that transmitted passage
+IDs exactly equal selected IDs and that their text matches the source blocks.
+
+The recorded run produced identical counts in individual and shared-call modes:
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Measurement & Observed \\
+\midrule
+Sample sources & 5 \\
+Raw passages / unique indexed passages & 33 / 30 \\
+Selected passages for advertising specialist (MA) & 10 \\
+Pattern-selected / additional BM25-selected passages & 6 / 4 \\
+Unique passages excluded from that specialist's prompt & 20 \\
+Captured model-boundary calls & 2 \\
+\bottomrule
+\end{tabular}
+\end{center}
+One passage selected solely through BM25, with a displayed score of 8.4, was:
+\begin{quote}
+``Our AI independently diagnoses patients without clinician oversight.''
+\end{quote}
+Its selection reason was \texttt{via: retrieval}. A separate control query
+isolates BM25 by using a specialist ID with an empty set of pattern and
+required-region rules; it also retrieves a passage. These observations
+show how BM25 adds relevant passages to each specialist's evidence set.
+
+Run from the repository root:
+\begingroup\small
+\begin{verbatim}
+.venv/bin/python docs/rag/verify_rag.py > docs/rag/evidence.json
+.venv/bin/python -m pytest tests/test_agents.py -q
+tectonic docs/rag/clarity-rag-proof.tex
+\end{verbatim}
+\endgroup
+The accompanying JSON records assertions, selections, and SHA-256 fingerprints
+of the inspected source files. The existing agent suite passed 14 tests during
+verification. Line references locate the implementation in the inspected
+working tree; the fingerprints identify the audited file contents.
+
+\labeltext{7. From website evidence to specialist assessments}
+Clarity's review follows three stages:
+\textbf{retrieve} website evidence with a specialist-specific query and BM25;
+\textbf{augment} the model prompt with the selected passages; and
+\textbf{generate} assessments through the provider call. The execution evidence
+confirms that retrieval selects a subset of the corpus and that the selected
+passages reach the model boundary in both individual and shared-call modes.
+Each specialist's checklist guides the search, and the retrieved website
+passages provide the evidence for its assessments.
+
+\newpage
+\labeltext{8. Research behind focused evidence selection}
+Controlled studies show that irrelevant context and the position of useful
+information can affect LLM accuracy. These findings motivate Clarity's choice
+to retrieve specialist-relevant passages before generation.
+
+\textbf{Relevant evidence can become harder to use when surrounded by other
+documents.} Liu et al.\ evaluated multi-document question answering and varied
+the position of the answer-containing document. For GPT-3.5-Turbo, they reported
+the following accuracies (Tables 1 and 6) \cite{liu}:
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Input condition & Accuracy \\
+\midrule
+Single answer-containing document (oracle) & 88.3\% \\
+20 documents; answer-containing document first & 75.8\% \\
+Same 20 documents; answer-containing document tenth & 53.8\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+Moving the relevant document from first to tenth reduced accuracy by
+\textbf{22 percentage points}, while retaining the same documents. The single
+document result illustrates the value of directly supplying the relevant evidence.
+
+\textbf{Focused context improved performance in a more recent evaluation.}
+Chroma's 2025 technical report compared focused inputs averaging approximately
+300 tokens with full conversation histories averaging approximately 113,000
+tokens on a cleaned 306-question LongMemEval subset. Focused inputs were
+constructed from labeled evidence and manual adjustments. The researchers
+reported higher performance for focused prompts across the models tested in
+that experiment, including GPT, Claude, Gemini, and Qwen families
+\cite{chroma}. This experiment directly examines reasoning with relevant
+evidence versus finding that evidence within a larger history.
+
+\textbf{Irrelevant information can also disrupt short reasoning tasks.}
+Shi et al.\ added irrelevant sentences to grade-school math problems while
+preserving their answers. Their ICML 2023 study found that irrelevant context
+distracted models across tested prompting methods \cite{shi}.
+
+\textbf{Retrieval offers an efficiency advantage.} Li et al.\ compared RAG
+with long-context prompting across several datasets and three models.
+Sufficiently resourced long-context prompting achieved higher average accuracy;
+RAG achieved substantially lower cost. Their combined routing approach retained
+comparable long-context performance while reducing cost \cite{li}.
+
+\textbf{Application to Clarity.} These results support the design rationale:
+retrieve relevant evidence so each specialist receives a focused input.
+Clarity implements this through checklist-derived queries, BM25 scores,
+supplementary selection rules, and source-linked passages in the model prompt.
+The published studies motivate focused evidence selection, and the worked
+example in Section 6 illustrates its operation in Clarity.
+
+\newpage
+\labeltext{9. Advantages of BM25 for evidence retrieval}
+\textbf{Exact term matching.} BM25 scores matches between query tokens and
+passage tokens. This makes it useful for proper nouns, technical terminology,
+acronyms, error codes, part numbers, and financial or legal identifiers when
+the tokenizer preserves the distinguishing terms. Microsoft identifies codes,
+identifiers, SKUs, and domain-specific acronyms as cases where lexical matching
+provides valuable precision alongside semantic retrieval \cite{keyword}.
+In Clarity, this supports searching for checklist terminology such as
+\texttt{HIPAA}, \texttt{FDA}, consent, licensing, and clinical claims.
+Matching follows Clarity's lowercase, stop-word, and stemming rules
+(\src{backend/retrieval.py}{12--24}); checklist-derived query terms determine
+which vocabulary is searched.
+
+\textbf{Transparent, inspectable scoring.} Each BM25 score can be traced to
+matched terms, their frequencies, their rarity in the corpus, and passage
+length. The formula in Section 3 and \texttt{Index.score()} expose the complete
+calculation. Clarity records the selection route as \texttt{pattern},
+\texttt{region}, or \texttt{retrieval}, and BM25 additions include a displayed
+score (\src{backend/retrieval.py}{67--79}). This lets a developer inspect
+why a passage was selected and reproduce its relevance score. Elasticsearch's
+Explain API similarly exposes scoring details for debugging relevance
+\cite{explain}.
+
+\textbf{A foundation for hybrid search.} BM25 can provide lexical precision
+alongside dense-vector retrieval, which captures semantic similarity and
+paraphrases. Elasticsearch documents combining BM25 and vector result lists
+with Reciprocal Rank Fusion (RRF) \cite{rrf}. RRF combines each passage's
+position in the lists:
+\begingroup\normalsize
+\[
+\operatorname{RRF}(d)=\sum_r
+\frac{1}{k+\operatorname{rank}_r(d)}.
+\]
+\endgroup
+The sum includes the ranked lists containing passage \texttt{d};
+\texttt{k} is a smoothing constant. Combining
+ranks lets lexical and vector retrieval contribute despite their different
+score scales. Clarity's current pipeline combines BM25 with pattern and region
+selection; a future hybrid extension could add a vector result list and apply
+RRF before prompt assembly.
+
+\textbf{Practical fit for Clarity.} BM25 provides a reproducible lexical
+retrieval layer, source-linked results, and inspectable selection decisions.
+Its output already feeds the specialist prompt pipeline, providing a clear
+integration point for additional retrieval methods.
+
+{\footnotesize
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{microsoft} Microsoft Learn. \emph{Retrieval augmented generation (RAG)
+and indexes}. Sections ``What is RAG?'', ``How does RAG work?'', and ``What is an
+index and why you need one''. Accessed November 11, 2026.
+\url{https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation}
+\bibitem{lewis} P. Lewis et al. \emph{Retrieval-Augmented Generation for
+Knowledge-Intensive NLP Tasks}. NeurIPS, 2020. arXiv:2005.11401.
+\url{https://arxiv.org/abs/2005.11401}
+\bibitem{liu} N. F. Liu et al.\ \emph{Lost in the Middle: How Language Models
+Use Long Contexts}. TACL, 2024; arXiv version, 2023. Tables 1 and 6.
+\url{https://arxiv.org/html/2307.03172v3}
+\bibitem{chroma} K. Hong, A. Troynikov, and J. Huber.
+\emph{Context Rot: How Increasing Input Tokens Impacts LLM Performance}.
+Chroma technical report, July 14, 2025. LongMemEval experiment.
+\url{https://www.trychroma.com/research/context-rot}
+\bibitem{shi} F. Shi et al.\ \emph{Large Language Models Can Be Easily
+Distracted by Irrelevant Context}. ICML, PMLR 202:31210--31227, 2023.
+\url{https://proceedings.mlr.press/v202/shi23a.html}
+\bibitem{li} Z. Li et al.\ \emph{Retrieval Augmented Generation or Long-Context
+LLMs? A Comprehensive Study and Hybrid Approach}. EMNLP Industry Track,
+pp.\ 881--893, 2024.
+\url{https://aclanthology.org/2024.emnlp-industry.66/}
+\bibitem{keyword} Microsoft ISE Developer Blog.
+\emph{How we Decide Between Keyword and Hybrid Search: 5 Enterprise Evaluation
+Criteria}. Section ``Identifier \& Exact-Match Sensitivity''.
+\url{https://devblogs.microsoft.com/ise/keyword-vs-hybrid-search/}
+\bibitem{explain} Elastic. \emph{Explain a document match result}.
+Elasticsearch API reference.
+\url{https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-explain}
+\bibitem{rrf} Elastic. \emph{Reciprocal rank fusion}. Elasticsearch reference.
+\url{https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion}
+\end{thebibliography}}
+\end{document}
