@@ -1,0 +1,38 @@
+import { test, expect } from '@playwright/test';
+
+for (const width of [1280, 390]) test(`model quota estimates stay separate and save at ${width}px`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 800 });
+  await page.route('**/api/providers', r => r.fulfill({ json: { default: 'gemini', providers: { gemini: { available: true, default: 'flash', models: ['flash', 'pro'] }, rules: { available: true, default: 'rules', models: [] } } } }));
+  await page.route('**/api/keys/gemini', r => r.fulfill({ json: { default: 'demo-key', keys: [{ id: 'default', name: 'Default (.env)' }, { id: 'demo-key', name: 'Class demo' }] } }));
+  await page.route('**/api/models?**', r => r.fulfill({ json: { provider: 'gemini', available: true, configured: true, default: 'flash', models: ['flash', 'pro'] } }));
+  await page.route('**/api/reviews', r => r.fulfill({ json: [] }));
+  await page.route('**/api/discover', r => r.fulfill({ json: { url: 'https://bloom.example', title: 'Bloom', pages: [{ url: 'https://bloom.example/privacy', path: '/privacy', label: 'Privacy', tag: 'Legal', linked: true }], suggested: ['https://bloom.example/privacy'], counts: { linked: 1, sitemap: 0 } } }));
+  const row = (model: string, daily: number | null = null) => ({ model, used: model === 'flash' ? 7 : 0, daily_limit: daily, remaining: daily == null ? null : daily - 7, source: daily == null ? 'unknown' : 'estimate', resets_at: 1794542400, reported_at: null, tokens_remaining: null });
+  let saved: any;
+  await page.route('**/api/usage?**', r => r.fulfill({ json: { provider: 'gemini', window: 'Pacific day', models: [row('flash', 100), row('pro')] } }));
+  await page.route('**/api/usage/gemini/limit', r => { saved = r.request().postDataJSON(); return r.fulfill({ json: { provider: 'gemini', window: 'Pacific day', models: [row('flash', saved.daily_limit), row('pro')] } }); });
+  await page.goto('/');
+  await expect(page.locator('.app-frame')).not.toHaveAttribute('inert', '');
+  await page.getByLabel('Website address').fill('https://bloom.example');
+  await page.getByRole('button', { name: 'Find pages', exact: true }).click();
+  await page.getByRole('button', { name: 'Next', exact: true }).click();
+  await expect(page.getByLabel('Gemini API key', { exact: true })).toHaveValue('demo-key');
+  const keyRequest = page.waitForRequest(r => r.url().includes('/api/usage?') && r.url().includes('key_id=default'));
+  await page.getByLabel('Gemini API key', { exact: true }).selectOption('default');
+  await keyRequest;
+  await expect(page.locator('.model-usage > strong')).toContainText('93 requests remaining');
+  await page.getByLabel('AI model', { exact: true }).selectOption('pro');
+  await expect(page.locator('.model-usage > strong')).toContainText('Remaining quota unknown');
+  await page.getByLabel('AI model', { exact: true }).selectOption('flash');
+  await page.getByRole('button', { name: 'Usage by model', exact: true }).click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toBeVisible();
+  await dialog.getByLabel('Daily request limit for flash', { exact: true }).fill('50');
+  await dialog.getByRole('button', { name: 'Save daily limit' }).click();
+  await expect.poll(() => saved?.daily_limit).toBe(50);
+  expect(saved.key_id).toBe('default');
+  await expect(dialog.locator('.usage-model').first()).toContainText('43 requests remaining');
+  await dialog.getByRole('button', { name: 'Close', exact: true }).click();
+  await expect(page.getByRole('button', { name: 'Next', exact: true })).toBeInViewport();
+  expect(await page.evaluate(() => window.scrollY)).toBe(0);
+});
