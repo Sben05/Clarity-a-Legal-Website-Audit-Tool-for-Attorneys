@@ -1,0 +1,25 @@
+FOUNDER STOCK PURCHASE AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is made on May 9, 2021 between Petalcycle, Inc. ("Company") and Priya Natarajan ("Founder").
+
+1. PURCHASE
+
+Founder buys 4,000,000 shares of Common Stock at $0.00001 per share.
+
+2. VESTING
+
+The shares vest over four years with a one-year cliff. Unvested shares are subject to repurchase at cost if Founder's service ends.
+
+3. TECHNOLOGY ASSIGNMENT
+
+Founder hereby assigns to the Company all right, title and interest in the technology described in Exhibit A, including all related intellectual property.
+
+4. SECTION 83(B)
+
+Founder will file an election under Section 83(b) of the Internal Revenue Code within 30 days.
+
+5. MISCELLANEOUS
+
+This Agreement is governed by the laws of the State of Delaware.

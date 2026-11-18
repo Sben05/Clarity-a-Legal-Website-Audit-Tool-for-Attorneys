@@ -1,0 +1,35 @@
+DATA PROCESSING AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Data Processing Agreement is between Petalcycle, Inc. ("Controller") and Countwise Analytics Ltd. ("Processor"), effective April 2, 2025.
+
+1. PROCESSING
+
+Processor will process app usage events only to provide product analytics to Controller and only on Controller's documented instructions.
+
+2. RESTRICTIONS
+
+Processor will not receive cycle, symptom or other health information and will not use Controller data for its own purposes.
+
+3. TRANSFERS
+
+Transfers of EU personal data are made under the Standard Contractual Clauses, Module Two, attached as Annex 1.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Petalcycle, Inc.. By: Priya Natarajan, Chief Executive Officer.
+
+Countwise Analytics Ltd.. By: authorized signatory.

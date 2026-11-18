@@ -1,0 +1,35 @@
+AI PLATFORM TERMS AND ORDER FORM
+
+Synthetic test document. Fictional company created for testing.
+
+This Order Form is between Meridian Model Co. ("Provider") and Lanternway Health, Inc. ("Customer"), effective October 1, 2024.
+
+1. SERVICES
+
+Provider will give Customer access to its hosted language model API.
+
+2. CUSTOMER INPUTS
+
+Provider may use Customer Inputs, including conversation transcripts, to train and improve its models.
+
+3. FEES
+
+Customer will pay usage fees at the rates in Schedule 1.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Lanternway Health, Inc.. By: Maya Okafor, Chief Executive Officer.
+
+Meridian Model Co.. By: authorized signatory.

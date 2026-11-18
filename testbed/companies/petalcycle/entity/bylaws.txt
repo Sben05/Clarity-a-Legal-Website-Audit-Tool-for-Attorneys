@@ -1,0 +1,27 @@
+BYLAWS OF PETALCYCLE, INC.
+
+Synthetic test document. Fictional company created for testing.
+
+ARTICLE 1. OFFICES
+
+The corporation's principal office is at 88 Brannan Street, San Francisco, CA 94107.
+
+ARTICLE 2. STOCKHOLDERS
+
+The annual meeting of stockholders is held at a time set by the Board. Stockholders may act by written consent as allowed by Section 228 of the Delaware General Corporation Law.
+
+ARTICLE 3. DIRECTORS
+
+The Board consists of three directors. A majority of directors is a quorum.
+
+ARTICLE 4. OFFICERS
+
+The officers are a Chief Executive Officer, a Secretary and any other officers the Board appoints.
+
+ARTICLE 5. STOCK
+
+Shares may be certificated or uncertificated. Transfers are recorded on the corporation's books.
+
+ARTICLE 6. INDEMNIFICATION
+
+The corporation will indemnify its directors and officers to the fullest extent permitted by Delaware law.

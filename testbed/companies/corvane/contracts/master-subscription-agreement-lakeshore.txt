@@ -1,0 +1,39 @@
+MASTER SUBSCRIPTION AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Corvane Clinical AI, Inc. ("Corvane") and Lakeshore Health System ("Customer"), effective July 1, 2025.
+
+1. SUBSCRIPTION
+
+Corvane grants Customer a subscription to use Sentinel at the hospitals listed in the Order Form.
+
+2. PRICING
+
+Corvane will give Customer prices at least as favorable as those offered to any other customer of similar size.
+
+3. LIABILITY
+
+The limitation of liability does not apply to Corvane's obligations for data breaches, and Corvane's liability for data breaches is unlimited.
+
+4. ASSIGNMENT
+
+A change of control of Corvane is deemed an assignment, and Customer may terminate this Agreement on 30 days' notice after any change of control.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Corvane Clinical AI, Inc.. By: Daniel Mercer, Chief Executive Officer.
+
+Lakeshore Health System. By: authorized signatory.

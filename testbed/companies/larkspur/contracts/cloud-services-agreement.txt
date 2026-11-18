@@ -1,0 +1,43 @@
+CLOUD SERVICES AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Cloud Services Agreement is between Northfield Cloud Services LLC ("Provider") and Larkspur Wellness, Inc. ("Customer"), effective January 15, 2024.
+
+1. SERVICES
+
+Provider will host Customer's applications and data in Provider's data centers.
+
+2. CUSTOMER DATA
+
+Provider will access Customer Data only to provide the services. Provider has signed the Business Associate Agreement attached as Exhibit B.
+
+3. FEES
+
+Customer will pay the fees in the Order Form, monthly in arrears.
+
+4. LIMITATION OF LIABILITY
+
+Each party's total liability is limited to the fees paid in the 12 months before the claim.
+
+5. TERM
+
+The initial term is three years and renews for one-year terms unless either party gives 90 days' notice.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Larkspur Wellness, Inc.. By: Whitney Cole, Chief Executive Officer.
+
+Northfield Cloud Services LLC. By: authorized signatory.

@@ -1,0 +1,35 @@
+REFERRAL PARTNERSHIP AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Petalcycle, Inc. and ClearPath Telehealth, P.C. ("Clinic"), effective January 20, 2026.
+
+1. REFERRALS
+
+Petalcycle will show a link to Clinic for users who want a birth control prescription.
+
+2. FEES
+
+[[FRAUD-2@Major|Clinic will pay Petalcycle $25 for each referred user who books a visit.]]
+
+3. INDEPENDENCE
+
+Clinic clinicians decide whether to prescribe.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Petalcycle, Inc.. By: Priya Natarajan, Chief Executive Officer.
+
+ClearPath Telehealth, P.C.. By: authorized signatory.

@@ -1,0 +1,27 @@
+AMENDED AND RESTATED CERTIFICATE OF INCORPORATION OF TIDEMARK REMOTE CARE, INC.
+
+Synthetic test document. Fictional company created for testing.
+
+ARTICLE I
+
+The name of the corporation is Tidemark Remote Care, Inc..
+
+ARTICLE II
+
+The registered office of the corporation in the State of Delaware is 251 Little Falls Drive, Wilmington, Delaware 19808.
+
+ARTICLE III
+
+The purpose of the corporation is to engage in any lawful act or activity for which corporations may be organized under the General Corporation Law of Delaware.
+
+ARTICLE IV
+
+The corporation is authorized to issue 15,000,000 shares of Common Stock, $0.00001 par value, and 5,000,000 shares of Preferred Stock, $0.00001 par value, of which 4,200,000 are designated Series Seed Preferred Stock.
+
+ARTICLE V
+
+The number of directors is fixed by the Bylaws. Elections of directors need not be by written ballot.
+
+ARTICLE VI
+
+To the fullest extent permitted by law, a director will not be personally liable to the corporation for monetary damages for breach of fiduciary duty.

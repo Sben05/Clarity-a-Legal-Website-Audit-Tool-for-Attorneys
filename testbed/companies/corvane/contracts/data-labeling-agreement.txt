@@ -1,0 +1,31 @@
+DATA ANNOTATION SERVICES AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Corvane Clinical AI, Inc. and Labelcraft Services Pvt. Ltd. ("Vendor"), effective August 8, 2024.
+
+1. SERVICES
+
+Vendor will annotate chest CT images supplied by Corvane.
+
+2. DATA
+
+Images may include patient names and dates of birth in the image headers. Vendor is not required to sign a business associate agreement.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Corvane Clinical AI, Inc.. By: Daniel Mercer, Chief Executive Officer.
+
+Labelcraft Services Pvt. Ltd.. By: authorized signatory.

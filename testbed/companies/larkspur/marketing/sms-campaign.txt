@@ -1,0 +1,5 @@
+TEXT MESSAGES TO MEMBERS
+
+Message 1: Your refill ships tomorrow. Reply STOP to opt out.
+
+Message 2: Your check-in with your clinician is due this week. Book in the app.

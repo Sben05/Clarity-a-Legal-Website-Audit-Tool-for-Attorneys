@@ -1,0 +1,35 @@
+MASTER SUBSCRIPTION AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Corvane Clinical AI, Inc. and Riverside Medical Center ("Customer"), effective February 1, 2026.
+
+1. SUBSCRIPTION
+
+Corvane grants Customer a subscription to use Sentinel at one hospital.
+
+2. FEES
+
+Customer will pay the annual fee in the Order Form.
+
+3. LIABILITY
+
+Each party's liability is limited to the fees paid in the 12 months before the claim, except for indemnity obligations, which are limited to three times that amount.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Corvane Clinical AI, Inc.. By: Daniel Mercer, Chief Executive Officer.
+
+Riverside Medical Center. By: authorized signatory.

@@ -1,0 +1,35 @@
+RESEARCH COLLABORATION AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Petalcycle, Inc. and Westbrook University ("University"), effective September 15, 2025.
+
+1. PURPOSE
+
+The parties will study patterns in cycle length and symptoms.
+
+2. DATA
+
+University may use de-identified user data to train machine learning models and may commercialize the resulting models.
+
+3. PUBLICATIONS
+
+University may publish results after giving Petalcycle 30 days to review for confidential information.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Petalcycle, Inc.. By: Priya Natarajan, Chief Executive Officer.
+
+Westbrook University. By: authorized signatory.

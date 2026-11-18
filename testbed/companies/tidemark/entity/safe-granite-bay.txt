@@ -1,0 +1,21 @@
+SIMPLE AGREEMENT FOR FUTURE EQUITY
+
+Synthetic test document. Fictional company created for testing.
+
+THIS CERTIFIES THAT in exchange for the payment by Granite Bay Ventures II, L.P. (the "Investor") of $750,000 (the "Purchase Amount") on September 3, 2024, Tidemark Remote Care, Inc. (the "Company") issues to the Investor the right to certain shares of the Company's Capital Stock.
+
+The Post-Money Valuation Cap is $12,000,000.
+
+1. EVENTS
+
+Equity Financing. If there is an Equity Financing before the termination of this Safe, this Safe will automatically convert into Safe Preferred Stock.
+
+Liquidity Event. If there is a Liquidity Event before the termination of this Safe, the Investor will receive the greater of the Purchase Amount and the conversion amount.
+
+2. COMPANY REPRESENTATIONS
+
+The Company is a corporation duly organized, validly existing and in good standing under the laws of Delaware.
+
+3. MISCELLANEOUS
+
+This Safe is governed by the laws of the State of Delaware.

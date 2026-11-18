@@ -1,0 +1,47 @@
+BUSINESS ASSOCIATE AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Business Associate Agreement is entered into on March 1, 2025 between Lakeshore Health System ("Covered Entity") and Corvane Clinical AI, Inc. ("Business Associate").
+
+1. PERMITTED USES AND DISCLOSURES
+
+Business Associate may use Protected Health Information to create de-identified data and may use that data to develop and commercialize its products.
+
+2. SAFEGUARDS
+
+Business Associate will use appropriate safeguards and comply with Subpart C of 45 C.F.R. Part 164 for electronic Protected Health Information.
+
+3. REPORTING
+
+Business Associate will report any Breach of Unsecured Protected Health Information to Covered Entity without unreasonable delay and in no case later than ten (10) business days after discovery.
+
+4. SUBCONTRACTORS
+
+Business Associate will ensure that any subcontractor that handles Protected Health Information agrees in writing to the same restrictions and conditions.
+
+5. INDIVIDUAL RIGHTS
+
+Business Associate will make Protected Health Information available for access, amendment and accounting as required by 45 C.F.R. 164.524, 164.526 and 164.528.
+
+6. TERM AND TERMINATION
+
+On termination, Business Associate will return or destroy all Protected Health Information, if feasible.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Corvane Clinical AI, Inc.. By: Daniel Mercer, Chief Executive Officer.
+
+Lakeshore Health System. By: authorized signatory.

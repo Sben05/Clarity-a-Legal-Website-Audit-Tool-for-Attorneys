@@ -1,0 +1,25 @@
+FOUNDER STOCK PURCHASE AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is made on October 3, 2020 between Corvane Clinical AI, Inc. ("Company") and Dr. Lena Brandt ("Founder").
+
+1. PURCHASE
+
+Founder buys 4,000,000 shares of Common Stock at $0.00001 per share.
+
+2. VESTING
+
+The shares vest over four years with a one-year cliff. Unvested shares are subject to repurchase at cost if Founder's service ends.
+
+3. TECHNOLOGY ASSIGNMENT
+
+Founder retains ownership of the Sentinel algorithm she developed at Midwest University and grants the Company a non-exclusive license to use it.
+
+4. SECTION 83(B)
+
+Founder will file an election under Section 83(b) of the Internal Revenue Code within 30 days.
+
+5. MISCELLANEOUS
+
+This Agreement is governed by the laws of the State of Delaware.

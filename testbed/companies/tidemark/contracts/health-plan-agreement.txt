@@ -1,0 +1,31 @@
+VENDOR SERVICES AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Tidemark Remote Care, Inc. and Lone Star Advantage Health Plan ("Plan"), effective January 1, 2026.
+
+1. SERVICES
+
+Tidemark will provide monitoring support for Plan members referred by their physicians.
+
+2. ASSIGNMENT
+
+Tidemark may not assign this Agreement, including by merger or change of control, without Plan's prior written consent.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Tidemark Remote Care, Inc.. By: Robert Haines, Chief Executive Officer.
+
+Lone Star Advantage Health Plan. By: authorized signatory.

@@ -1,0 +1,41 @@
+INDEPENDENT CONTRACTOR AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Corvane Clinical AI, Inc. ("Company") and Dr. Aaron Feld ("Contractor"), effective June 1, 2023.
+
+1. SERVICES
+
+Contractor will design machine learning models for Corvane Read.
+
+2. PAYMENT
+
+Company will pay Contractor the fixed fees in each Statement of Work within 30 days of invoice.
+
+3. OWNERSHIP OF WORK PRODUCT
+
+Contractor will assign to Company any inventions Contractor makes in performing the services.
+
+Contractor will keep Company's data confidential.
+
+4. INDEPENDENT CONTRACTOR
+
+Contractor is an independent contractor and is responsible for its own taxes and insurance.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Corvane Clinical AI, Inc.. By: Daniel Mercer, Chief Executive Officer.
+
+Dr. Aaron Feld. By: authorized signatory.

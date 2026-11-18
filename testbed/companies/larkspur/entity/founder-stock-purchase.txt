@@ -1,0 +1,25 @@
+FOUNDER STOCK PURCHASE AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is made on March 3, 2023 between Larkspur Wellness, Inc. ("Company") and Whitney Cole ("Founder").
+
+1. PURCHASE
+
+Founder buys 4,000,000 shares of Common Stock at $0.00001 per share.
+
+2. VESTING
+
+The shares vest over four years with a one-year cliff. Unvested shares are subject to repurchase at cost if Founder's service ends.
+
+3. TECHNOLOGY ASSIGNMENT
+
+Founder will assign to the Company the Larkspur software and related intellectual property upon the Company's request.
+
+4. SECTION 83(B)
+
+Founder will file an election under Section 83(b) of the Internal Revenue Code within 30 days.
+
+5. MISCELLANEOUS
+
+This Agreement is governed by the laws of the State of Delaware.

@@ -1,0 +1,35 @@
+PRACTICE SERVICES AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Tidemark Remote Care, Inc. ("Tidemark") and North Texas Family Medicine, P.A. ("Practice"), effective March 1, 2024.
+
+1. SERVICES
+
+Tidemark will supply devices, onboard patients and provide monitoring software.
+
+2. CLINICAL RESPONSIBILITY
+
+Practice clinicians order monitoring and make all clinical decisions.
+
+3. FEES
+
+Practice will pay Tidemark fifty percent (50%) of all remote monitoring reimbursement Practice collects.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Tidemark Remote Care, Inc.. By: Robert Haines, Chief Executive Officer.
+
+North Texas Family Medicine, P.A.. By: authorized signatory.

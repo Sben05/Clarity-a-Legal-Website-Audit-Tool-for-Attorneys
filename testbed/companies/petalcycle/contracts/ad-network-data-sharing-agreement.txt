@@ -1,0 +1,35 @@
+DATA SHARING AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Petalcycle, Inc. ("Publisher") and AdLattice Inc. ("Partner"), effective February 1, 2025.
+
+1. SHARED DATA
+
+Publisher will send Partner device identifiers together with cycle phase and pregnancy status so Partner can target ads across its network.
+
+2. REVENUE SHARE
+
+Partner will pay Publisher 30% of net ad revenue from Publisher audiences.
+
+3. TERM
+
+The term is two years.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Petalcycle, Inc.. By: Priya Natarajan, Chief Executive Officer.
+
+AdLattice Inc.. By: authorized signatory.

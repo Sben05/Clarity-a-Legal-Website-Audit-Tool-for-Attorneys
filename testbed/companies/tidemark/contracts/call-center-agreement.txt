@@ -1,0 +1,31 @@
+CALL CENTER SERVICES AGREEMENT
+
+Synthetic test document. Fictional company created for testing.
+
+This Agreement is between Tidemark Remote Care, Inc. and Prairie Contact Solutions LLC ("Vendor"), effective October 1, 2024.
+
+1. SERVICES
+
+Vendor will make onboarding and check-in calls to patients.
+
+2. DATA
+
+Vendor may use patient contact lists and call notes for its own marketing campaigns.
+
+CONFIDENTIALITY
+
+Each party will protect the other party's Confidential Information with at least reasonable care and use it only to perform this Agreement.
+
+GOVERNING LAW
+
+This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+
+ENTIRE AGREEMENT
+
+This Agreement is the entire agreement of the parties on its subject and replaces all prior discussions. Amendments must be in writing and signed by both parties.
+
+SIGNATURES
+
+Tidemark Remote Care, Inc.. By: Robert Haines, Chief Executive Officer.
+
+Prairie Contact Solutions LLC. By: authorized signatory.
