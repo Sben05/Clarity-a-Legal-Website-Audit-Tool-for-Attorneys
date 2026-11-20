@@ -1,0 +1,74 @@
+[
+  {
+    "file": "presentation/screenshots/01-start.png",
+    "title": "Start"
+  },
+  {
+    "file": "presentation/screenshots/02-clients.png",
+    "title": "Clients"
+  },
+  {
+    "file": "presentation/screenshots/03-new-client.png",
+    "title": "New client"
+  },
+  {
+    "file": "presentation/screenshots/04-dashboard.png",
+    "title": "Client dashboard"
+  },
+  {
+    "file": "presentation/screenshots/05-dashboard-full.png",
+    "title": "Complete dashboard"
+  },
+  {
+    "file": "presentation/screenshots/06-new-check-popup.png",
+    "title": "New check popup"
+  },
+  {
+    "file": "presentation/screenshots/07-by-category.png",
+    "title": "Dashboard by category"
+  },
+  {
+    "file": "presentation/screenshots/08-by-severity.png",
+    "title": "Dashboard by severity"
+  },
+  {
+    "file": "presentation/screenshots/09-email.png",
+    "title": "Email draft"
+  },
+  {
+    "file": "presentation/screenshots/10-flag-detail.png",
+    "title": "Flag detail"
+  },
+  {
+    "file": "presentation/screenshots/11-show-on-page.png",
+    "title": "Show on page"
+  },
+  {
+    "file": "presentation/screenshots/12-dashboard-dark.png",
+    "title": "Dashboard in dark mode"
+  },
+  {
+    "file": "presentation/screenshots/13-previous-check.png",
+    "title": "Previous check"
+  },
+  {
+    "file": "presentation/screenshots/14-previous-checks-history.png",
+    "title": "Check history"
+  },
+  {
+    "file": "presentation/screenshots/15-uploaded-documents.png",
+    "title": "Uploaded documents awaiting review"
+  },
+  {
+    "file": "presentation/screenshots/16-settings.png",
+    "title": "Settings"
+  },
+  {
+    "file": "presentation/screenshots/17-score.png",
+    "title": "Test company score"
+  },
+  {
+    "file": "presentation/screenshots/18-log.png",
+    "title": "Review log"
+  }
+]
