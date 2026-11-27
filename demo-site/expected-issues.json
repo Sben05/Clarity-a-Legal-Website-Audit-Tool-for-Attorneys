@@ -1,0 +1,72 @@
+[
+  {
+    "page": "index.html",
+    "item_id": "ADV-1",
+    "quote": "Our program is clinically proven to cut anxiety symptoms by 60% in eight weeks."
+  },
+  {
+    "page": "index.html",
+    "item_id": "TELE-3",
+    "quote": "Licensed clinicians in all 50 states."
+  },
+  {
+    "page": "how-it-works.html",
+    "item_id": "CPOM-1",
+    "quote": "Lanternway employs our psychiatrists and decides each member's treatment plan."
+  },
+  {
+    "page": "how-it-works.html",
+    "item_id": "PRIV-9",
+    "quote": "We also offer medication for opioid use disorder, including buprenorphine, through video visits."
+  },
+  {
+    "page": "how-it-works.html",
+    "item_id": "TELE-1",
+    "quote": "We also offer medication for opioid use disorder, including buprenorphine, through video visits."
+  },
+  {
+    "page": "adhd.html",
+    "item_id": "TELE-1",
+    "quote": "If ADHD is confirmed, you can start Adderall or Vyvanse without leaving home."
+  },
+  {
+    "page": "adhd.html",
+    "item_id": "TELE-2",
+    "quote": "Most members have their prescription in hand within 24 hours, with no video visit required for refills."
+  },
+  {
+    "page": "wren.html",
+    "item_id": "AI-1",
+    "quote": "Wren is your AI therapist, available 24/7 to provide therapy between sessions."
+  },
+  {
+    "page": "wren.html",
+    "item_id": "AI-2",
+    "quote": "Wren's summaries of your chats help your clinician decide on medication changes."
+  },
+  {
+    "page": "wren.html",
+    "item_id": "PRIV-3",
+    "quote": "Your conversations with Wren are 100% private and never shared with anyone."
+  },
+  {
+    "page": "pricing.html",
+    "item_id": "ADV-4",
+    "quote": "To cancel a membership, call member services at 1-800-555-0142 during business hours."
+  },
+  {
+    "page": "faq.html",
+    "item_id": "PRIV-4",
+    "quote": "Yes. Lanternway is fully HIPAA certified."
+  },
+  {
+    "page": "privacy.html",
+    "item_id": "PRIV-2",
+    "quote": "We may share information about your use of the service, including your assessment answers, with advertising partners to show you relevant ads."
+  },
+  {
+    "page": "terms.html",
+    "item_id": "ADV-4",
+    "quote": "All membership fees are non-refundable, including unused months of annual plans."
+  }
+]
