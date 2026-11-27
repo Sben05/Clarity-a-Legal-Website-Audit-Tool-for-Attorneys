@@ -1,0 +1,194 @@
+[
+  {
+    "id": "intro",
+    "chapter": "Clarity",
+    "text": "Okay, so here's a demo of Clarity.",
+    "visual": "Clarity title card"
+  },
+  {
+    "id": "purpose",
+    "chapter": "What Clarity does",
+    "text": "Clarity helps attorneys review a company's website, find potential legal issues, and organize what needs attention.",
+    "visual": "Highlight the three steps on the title card"
+  },
+  {
+    "id": "demo-company",
+    "chapter": "Our test website",
+    "text": "For testing, we built this demo website called Lanternway Health. It's a fictional digital health company offering online therapy and psychiatry.",
+    "visual": "Show Lanternway's name and service headline"
+  },
+  {
+    "id": "demo-claim",
+    "chapter": "An example to review",
+    "text": "We added sample issues throughout the site. Here's one: the homepage says its program cuts anxiety symptoms by sixty percent in eight weeks.",
+    "visual": "Spotlight the exact sixty percent sentence"
+  },
+  {
+    "id": "demo-privacy",
+    "chapter": "Another example",
+    "text": "The privacy policy also says assessment answers can be shared with advertising partners. We'll see how Clarity flags that language.",
+    "visual": "Open Privacy Policy and spotlight the sharing paragraph"
+  },
+  {
+    "id": "assessment",
+    "chapter": "Try the website",
+    "text": "The site works as a demo, too. Here, I can choose a care pathway and continue to the relevant page.",
+    "visual": "Select ADHD care and show the assessment result"
+  },
+  {
+    "id": "open-app",
+    "chapter": "Now, Clarity",
+    "text": "Now let's open Clarity and walk through a review.",
+    "visual": "Clarity start screen, with Get started highlighted"
+  },
+  {
+    "id": "demo-client",
+    "chapter": "Open the client",
+    "text": "This setup page gives us the test website's address and a dedicated demo client. I'll open that client here.",
+    "visual": "Highlight the public URL, then Open demo client"
+  },
+  {
+    "id": "new-check",
+    "chapter": "Start a check",
+    "text": "On the client dashboard, this New check button starts a website review.",
+    "visual": "Highlight and click New check"
+  },
+  {
+    "id": "website-url",
+    "chapter": "Add the website",
+    "text": "I enter Lanternway's website address here, then click Start check.",
+    "visual": "Highlight the URL field, then the Start check button"
+  },
+  {
+    "id": "results",
+    "chapter": "The findings",
+    "text": "Once the check finishes, the findings appear here. Each card represents a potential issue for the attorney to review.",
+    "visual": "Show the completed dashboard and spotlight the finding cards"
+  },
+  {
+    "id": "severity",
+    "chapter": "Prioritize the issues",
+    "text": "The severity is at the top of each card. This advertising claim is marked Critical.",
+    "visual": "Zoom in on the first card's Critical label"
+  },
+  {
+    "id": "quoted-language",
+    "chapter": "Read the source language",
+    "text": "And right underneath it, we can read the exact claim about reducing anxiety symptoms by sixty percent.",
+    "visual": "Spotlight the quoted language on that same card"
+  },
+  {
+    "id": "categories",
+    "chapter": "Group the findings",
+    "text": "By category groups the findings by subject, so we can review advertising, privacy, and the other areas together.",
+    "visual": "Click By category and show the category headings"
+  },
+  {
+    "id": "critical-filter",
+    "chapter": "Focus the review",
+    "text": "We can also filter by severity. Selecting Critical narrows the dashboard to the highest-priority findings.",
+    "visual": "Show the Severity dropdown change to Critical and the filtered cards"
+  },
+  {
+    "id": "open-finding",
+    "chapter": "Open a finding",
+    "text": "Let's open the advertising finding and look at the detail behind it.",
+    "visual": "Click the advertising finding's title"
+  },
+  {
+    "id": "source-paragraph",
+    "chapter": "The exact paragraph",
+    "text": "This Language section shows the source paragraph, with the flagged words highlighted.",
+    "visual": "Zoom into the Language section and highlighted quote"
+  },
+  {
+    "id": "why",
+    "chapter": "Why it matters",
+    "text": "Below that, Why it matters explains the concern with the claim.",
+    "visual": "Spotlight the Why it matters paragraph"
+  },
+  {
+    "id": "suggested-fix",
+    "chapter": "A starting point for follow-up",
+    "text": "The reviewer can add a fix after checking the facts and legal requirements. The authority section keeps the research reference alongside the finding.",
+    "visual": "Highlight the attorney-entered fix field and Authority section"
+  },
+  {
+    "id": "show-page",
+    "chapter": "See it on the page",
+    "text": "Show on page opens the captured website and highlights the same sentence in its original layout.",
+    "visual": "Click Show on page and zoom into the actual highlighted sentence"
+  },
+  {
+    "id": "page-list",
+    "chapter": "What was reviewed",
+    "text": "The list on the left shows all the captured pages included in this check. The coverage report also lists the research areas and the questions that need client follow-up.",
+    "visual": "Spotlight the captured page links and review coverage"
+  },
+  {
+    "id": "privacy-finding",
+    "chapter": "Follow the privacy issue",
+    "text": "If I open the privacy policy, I can see the advertising-partner language highlighted there as well.",
+    "visual": "Open the privacy page and show its actual source highlight"
+  },
+  {
+    "id": "comment",
+    "chapter": "Add a follow-up",
+    "text": "Back on the advertising finding, I'll add a comment asking for the study supporting that sixty percent claim.",
+    "visual": "Type the comment, keeping the text field in view"
+  },
+  {
+    "id": "status",
+    "chapter": "Track the review",
+    "text": "The reviewer can update the status here. I'll mark this item Resolved and save it back to the dashboard.",
+    "visual": "Highlight Resolved, click it, and save"
+  },
+  {
+    "id": "saved-comment",
+    "chapter": "Keep the team in sync",
+    "text": "The updated status and comment now appear on the card, so the next reviewer can see the follow-up.",
+    "visual": "Spotlight the saved status and comment"
+  },
+  {
+    "id": "email",
+    "chapter": "Prepare the email",
+    "text": "Email creates a draft with the selected findings and review notes. The team can review the text here before sharing it.",
+    "visual": "Click Email and spotlight the populated draft"
+  },
+  {
+    "id": "download",
+    "chapter": "Export the memo",
+    "text": "Download saves those findings as an editable Word memo.",
+    "visual": "Highlight Download, save the file, then show its contents"
+  },
+  {
+    "id": "memo",
+    "chapter": "The Word memo",
+    "text": "Here's the exported memo, with the findings, source quotes, and the comment we just added.",
+    "visual": "Show the actual generated DOCX contents in a readable document preview"
+  },
+  {
+    "id": "history",
+    "chapter": "Return to an earlier check",
+    "text": "Previous checks keeps the review history in one place. I can open an earlier check and return to the current one.",
+    "visual": "Center the entire check history, then open the earlier and current checks"
+  },
+  {
+    "id": "ask",
+    "chapter": "Ask about the review",
+    "text": "Finally, I can ask a question about these checks. I'll ask which two findings we should discuss with the client first.",
+    "visual": "Spotlight the chat field while typing and click Send"
+  },
+  {
+    "id": "answer",
+    "chapter": "Read the follow-up",
+    "text": "The answer appears here alongside the findings, so we can keep working from the same review.",
+    "visual": "Zoom into the actual Gemini response"
+  },
+  {
+    "id": "closing",
+    "chapter": "That's Clarity",
+    "text": "So that's Clarity: review the website, understand the issues, check the source, and keep the team's follow-up organized.",
+    "visual": "Clean dashboard overview, then the Clarity closing card"
+  }
+]
