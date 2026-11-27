@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: clarity-demo
+    runtime: docker
+    plan: 0.5c-512mb
+    healthCheckPath: /healthz
+    envVars:
+      - key: PORT
+        value: '8765'
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CLARITY_PASSWORD
+        sync: false
+    disk:
+      name: clarity-data
+      mountPath: /data
+      sizeGB: 1

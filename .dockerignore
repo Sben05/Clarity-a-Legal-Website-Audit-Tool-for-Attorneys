@@ -1,0 +1,17 @@
+data
+.git
+**/.git
+**/__pycache__
+0[1-9]-*.png
+1[01]-*.png
+presentation
+screenshots
+demo-site-deploy.tar.gz
+.env*
+recording-studio
+**/node_modules
+**/.wrangler
+**/.sites-runtime
+.venv*
+outputs
+*-deploy.tar.gz
