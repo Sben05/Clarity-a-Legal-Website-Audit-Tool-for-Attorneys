@@ -1,0 +1,1 @@
+The completed review presents potential issues as severity-ranked cards. Each card includes the category, source page, model prompt that found it, quoted language, and review status. These are preliminary findings for an attorney to assess, not final legal conclusions.

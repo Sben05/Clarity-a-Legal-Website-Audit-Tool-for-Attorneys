@@ -1,0 +1,16 @@
+{
+  "width": 1600,
+  "height": 900,
+  "raw": "presentation/walkthrough-v2/pickups/memo/page@eb7968e1765845116ae8017d68d36e6c.webm",
+  "takes": [
+    {
+      "id": "memo",
+      "chapter": "The Word memo",
+      "text": "Here's the exported memo, with the findings, source quotes, and the comment we just added.",
+      "visual": "Show the actual generated DOCX contents in a readable document preview",
+      "start": 0.791,
+      "end": 5.898,
+      "screenshot": "28-memo.png"
+    }
+  ]
+}

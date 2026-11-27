@@ -1,0 +1,1 @@
+Previous checks preserves completed reviews, so we can open an earlier check and return to the current one. The dashboard reports new and gone findings between checks. A status update is separate from whether the underlying language has changed.

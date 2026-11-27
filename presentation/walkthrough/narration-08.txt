@@ -1,0 +1,1 @@
+Opening a finding shows its exact source paragraph, why the checklist considers it relevant, a suggested fix, and the checklist authority. Clarity checks model quotes against captured text. The legal authorities still require attorney verification, as the interface notes.

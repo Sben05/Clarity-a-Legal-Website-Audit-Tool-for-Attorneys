@@ -1,0 +1,9 @@
+Clarity walkthrough, revised
+3 minutes 43 seconds
+1920 x 1080 H.264 video, AAC audio
+32 chapters
+Full captions burned into every scene; companion SRT supplied separately
+AI voice clone generated locally from the user-provided recording
+Opening: Clarity overview, then Lanternway test website, then the app walkthrough
+Exact UI spotlights and selective zooms
+No source voice recording was uploaded by the generation scripts

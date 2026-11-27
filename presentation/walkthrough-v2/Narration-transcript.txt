@@ -1,0 +1,95 @@
+Clarity
+Okay, so here's a demo of Clarity.
+
+What Clarity does
+Clarity helps attorneys review a company's website, find potential legal issues, and organize what needs attention.
+
+Our test website
+For testing, we built this demo website called Lanternway Health. It's a fictional digital health company offering online therapy and psychiatry.
+
+An example to review
+We added sample issues throughout the site. Here's one: the homepage says its program cuts anxiety symptoms by sixty percent in eight weeks.
+
+Another example
+The privacy policy also says assessment answers can be shared with advertising partners. We'll see how Clarity flags that language.
+
+Try the website
+The site works as a demo, too. Here, I can choose a care pathway and continue to the relevant page.
+
+Now, Clarity
+Now let's open Clarity and walk through a review.
+
+Open the client
+This setup page gives us the test website's address and a dedicated demo client. I'll open that client here.
+
+Start a check
+On the client dashboard, this New check button starts a website review.
+
+Add the website
+I enter Lanternway's website address here, then click Start check.
+
+The findings
+Once the check finishes, the findings appear here. Each card represents a potential issue for the attorney to review.
+
+Prioritize the issues
+The severity is at the top of each card. This advertising claim is marked Critical.
+
+Read the source language
+And right underneath it, we can read the exact claim about reducing anxiety symptoms by sixty percent.
+
+Group the findings
+By category groups the findings by subject, so we can review advertising, privacy, and the other areas together.
+
+Focus the review
+We can also filter by severity. Selecting Critical narrows the dashboard to the highest-priority findings.
+
+Open a finding
+Let's open the advertising finding and look at the detail behind it.
+
+The exact paragraph
+This Language section shows the source paragraph, with the flagged words highlighted.
+
+Why it matters
+Below that, Why it matters explains the concern with the claim.
+
+A starting point for follow-up
+The suggested fix gives the reviewer a starting point for follow-up, and the authority section shows the checklist reference.
+
+See it on the page
+Show on page opens the captured website and highlights the same sentence in its original layout.
+
+What was reviewed
+The list on the left shows the three pages in this check: the homepage, how it works, and the privacy policy.
+
+Follow the privacy issue
+If I open the privacy policy, I can see the advertising-partner language highlighted there as well.
+
+Add a follow-up
+Back on the advertising finding, I'll add a comment asking for the study supporting that sixty percent claim.
+
+Track the review
+The reviewer can update the status here. I'll mark this item Resolved and save it back to the dashboard.
+
+Keep the team in sync
+The updated status and comment now appear on the card, so the next reviewer can see the follow-up.
+
+Prepare the email
+Email creates a draft with the selected findings and review notes. The team can review the text here before sharing it.
+
+Export the memo
+Download saves those findings as an editable Word memo.
+
+The Word memo
+Here's the exported memo, with the findings, source quotes, and the comment we just added.
+
+Return to an earlier check
+Previous checks keeps the review history in one place. I can open an earlier check and return to the current one.
+
+Ask about the review
+Finally, I can ask a question about these checks. I'll ask which two findings we should discuss with the client first.
+
+Read the follow-up
+The answer appears here alongside the findings, so we can keep working from the same review.
+
+That's Clarity
+So that's Clarity: review the website, understand the issues, check the source, and keep the team's follow-up organized.

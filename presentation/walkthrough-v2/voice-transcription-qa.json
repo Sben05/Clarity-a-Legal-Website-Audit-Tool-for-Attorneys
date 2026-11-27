@@ -1,0 +1,4758 @@
+[
+  {
+    "id": "intro",
+    "expected": "Okay, so here's a demo of Clarity.",
+    "transcribed": " Okay, so here's a demo of clarity.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 2.78,
+        "text": " Okay, so here's a demo of clarity.",
+        "tokens": [
+          50363,
+          16805,
+          11,
+          523,
+          994,
+          338,
+          257,
+          13605,
+          286,
+          16287,
+          13,
+          50513
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3625643803523137,
+        "compression_ratio": 0.8095238095238095,
+        "no_speech_prob": 0.018472719937562943,
+        "words": [
+          {
+            "word": " Okay,",
+            "start": 0.0,
+            "end": 0.62,
+            "probability": 0.7041015625
+          },
+          {
+            "word": " so",
+            "start": 1.24,
+            "end": 1.3,
+            "probability": 0.9599609375
+          },
+          {
+            "word": " here's",
+            "start": 1.3,
+            "end": 1.8,
+            "probability": 0.9541015625
+          },
+          {
+            "word": " a",
+            "start": 1.8,
+            "end": 1.96,
+            "probability": 0.8388671875
+          },
+          {
+            "word": " demo",
+            "start": 1.96,
+            "end": 2.14,
+            "probability": 0.998046875
+          },
+          {
+            "word": " of",
+            "start": 2.14,
+            "end": 2.48,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " clarity.",
+            "start": 2.48,
+            "end": 2.78,
+            "probability": 0.66796875
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "purpose",
+    "expected": "Clarity helps attorneys review a company's website, find potential legal issues, and organize what needs attention.",
+    "transcribed": " Clarity helps attorneys review a company's website, find potential legal issues, and organize what needs attention.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 2.98,
+        "text": " Clarity helps attorneys review a company's website,",
+        "tokens": [
+          50363,
+          1012,
+          6806,
+          5419,
+          14449,
+          2423,
+          257,
+          1664,
+          338,
+          3052,
+          11,
+          50513
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24908338274274552,
+        "compression_ratio": 1.1616161616161615,
+        "no_speech_prob": 0.02082643285393715,
+        "words": [
+          {
+            "word": " Clarity",
+            "start": 0.0,
+            "end": 0.66,
+            "probability": 0.8193359375
+          },
+          {
+            "word": " helps",
+            "start": 0.66,
+            "end": 1.2,
+            "probability": 0.9541015625
+          },
+          {
+            "word": " attorneys",
+            "start": 1.2,
+            "end": 1.58,
+            "probability": 0.9130859375
+          },
+          {
+            "word": " review",
+            "start": 1.58,
+            "end": 1.84,
+            "probability": 0.9873046875
+          },
+          {
+            "word": " a",
+            "start": 1.84,
+            "end": 2.0,
+            "probability": 0.9658203125
+          },
+          {
+            "word": " company's",
+            "start": 2.0,
+            "end": 2.5,
+            "probability": 0.97705078125
+          },
+          {
+            "word": " website,",
+            "start": 2.5,
+            "end": 2.98,
+            "probability": 0.9775390625
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 3.36,
+        "end": 4.72,
+        "text": " find potential legal issues,",
+        "tokens": [
+          50513,
+          1064,
+          2785,
+          2742,
+          2428,
+          11,
+          50613
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24908338274274552,
+        "compression_ratio": 1.1616161616161615,
+        "no_speech_prob": 0.02082643285393715,
+        "words": [
+          {
+            "word": " find",
+            "start": 3.36,
+            "end": 3.52,
+            "probability": 0.92333984375
+          },
+          {
+            "word": " potential",
+            "start": 3.52,
+            "end": 3.92,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " legal",
+            "start": 3.92,
+            "end": 4.22,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " issues,",
+            "start": 4.22,
+            "end": 4.72,
+            "probability": 0.99951171875
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "seek": 0,
+        "start": 5.3,
+        "end": 7.3,
+        "text": " and organize what needs attention.",
+        "tokens": [
+          50613,
+          290,
+          16481,
+          644,
+          2476,
+          3241,
+          13,
+          50763
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.24908338274274552,
+        "compression_ratio": 1.1616161616161615,
+        "no_speech_prob": 0.02082643285393715,
+        "words": [
+          {
+            "word": " and",
+            "start": 5.3,
+            "end": 5.46,
+            "probability": 0.9560546875
+          },
+          {
+            "word": " organize",
+            "start": 5.46,
+            "end": 5.9,
+            "probability": 0.9853515625
+          },
+          {
+            "word": " what",
+            "start": 5.9,
+            "end": 6.28,
+            "probability": 0.994140625
+          },
+          {
+            "word": " needs",
+            "start": 6.28,
+            "end": 6.5,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " attention.",
+            "start": 6.5,
+            "end": 7.3,
+            "probability": 0.86083984375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "demo-company",
+    "expected": "For testing, we built this demo website called Lanternway Health. It's a fictional digital health company offering online therapy and psychiatry.",
+    "transcribed": " For testing, we built this demo website called Lanternway Health. It's a fictional digital health company offering online therapy and psychiatry.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 3.54,
+        "text": " For testing, we built this demo website called Lanternway Health.",
+        "tokens": [
+          50363,
+          1114,
+          4856,
+          11,
+          356,
+          3170,
+          428,
+          13605,
+          3052,
+          1444,
+          27579,
+          1014,
+          3893,
+          13,
+          50545
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3233677648728894,
+        "compression_ratio": 1.218487394957983,
+        "no_speech_prob": 0.006969991605728865,
+        "words": [
+          {
+            "word": " For",
+            "start": 0.0,
+            "end": 0.56,
+            "probability": 0.90771484375
+          },
+          {
+            "word": " testing,",
+            "start": 0.56,
+            "end": 0.92,
+            "probability": 0.99169921875
+          },
+          {
+            "word": " we",
+            "start": 1.06,
+            "end": 1.12,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " built",
+            "start": 1.12,
+            "end": 1.3,
+            "probability": 0.89990234375
+          },
+          {
+            "word": " this",
+            "start": 1.3,
+            "end": 1.56,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " demo",
+            "start": 1.56,
+            "end": 1.76,
+            "probability": 0.98046875
+          },
+          {
+            "word": " website",
+            "start": 1.76,
+            "end": 2.0,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " called",
+            "start": 2.0,
+            "end": 2.42,
+            "probability": 0.99169921875
+          },
+          {
+            "word": " Lanternway",
+            "start": 2.42,
+            "end": 3.1,
+            "probability": 0.75390625
+          },
+          {
+            "word": " Health.",
+            "start": 3.1,
+            "end": 3.54,
+            "probability": 0.6552734375
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 3.8,
+        "end": 7.4,
+        "text": " It's a fictional digital health company offering online therapy and psychiatry.",
+        "tokens": [
+          50545,
+          632,
+          338,
+          257,
+          19812,
+          4875,
+          1535,
+          1664,
+          6011,
+          2691,
+          9102,
+          290,
+          43557,
+          13,
+          50743
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3233677648728894,
+        "compression_ratio": 1.218487394957983,
+        "no_speech_prob": 0.006969991605728865,
+        "words": [
+          {
+            "word": " It's",
+            "start": 3.8,
+            "end": 4.0,
+            "probability": 0.98193359375
+          },
+          {
+            "word": " a",
+            "start": 4.0,
+            "end": 4.06,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " fictional",
+            "start": 4.06,
+            "end": 4.34,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " digital",
+            "start": 4.34,
+            "end": 4.72,
+            "probability": 0.95849609375
+          },
+          {
+            "word": " health",
+            "start": 4.72,
+            "end": 5.06,
+            "probability": 0.984375
+          },
+          {
+            "word": " company",
+            "start": 5.06,
+            "end": 5.76,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " offering",
+            "start": 5.76,
+            "end": 6.16,
+            "probability": 0.7353515625
+          },
+          {
+            "word": " online",
+            "start": 6.16,
+            "end": 6.58,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " therapy",
+            "start": 6.58,
+            "end": 6.86,
+            "probability": 0.95751953125
+          },
+          {
+            "word": " and",
+            "start": 6.86,
+            "end": 7.08,
+            "probability": 0.62255859375
+          },
+          {
+            "word": " psychiatry.",
+            "start": 7.08,
+            "end": 7.4,
+            "probability": 0.998046875
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "demo-claim",
+    "expected": "We added sample issues throughout the site. Here's one: the homepage says its program cuts anxiety symptoms by sixty percent in eight weeks.",
+    "transcribed": " We added sample issues throughout the site. Here's one of the home page says it's program cuts anxiety symptoms by 60% in 8 weeks.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 2.6,
+        "text": " We added sample issues throughout the site.",
+        "tokens": [
+          50363,
+          775,
+          2087,
+          6291,
+          2428,
+          3690,
+          262,
+          2524,
+          13,
+          50483
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.343686580657959,
+        "compression_ratio": 1.1711711711711712,
+        "no_speech_prob": 0.020752280950546265,
+        "words": [
+          {
+            "word": " We",
+            "start": 0.0,
+            "end": 0.72,
+            "probability": 0.69384765625
+          },
+          {
+            "word": " added",
+            "start": 0.72,
+            "end": 0.96,
+            "probability": 0.859375
+          },
+          {
+            "word": " sample",
+            "start": 0.96,
+            "end": 1.28,
+            "probability": 0.98486328125
+          },
+          {
+            "word": " issues",
+            "start": 1.28,
+            "end": 1.56,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " throughout",
+            "start": 1.56,
+            "end": 1.8,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " the",
+            "start": 1.8,
+            "end": 1.98,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " site.",
+            "start": 1.98,
+            "end": 2.6,
+            "probability": 0.99755859375
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 2.76,
+        "end": 7.6,
+        "text": " Here's one of the home page says it's program cuts anxiety symptoms by 60% in 8 weeks.",
+        "tokens": [
+          50483,
+          3423,
+          338,
+          530,
+          286,
+          262,
+          1363,
+          2443,
+          1139,
+          340,
+          338,
+          1430,
+          6630,
+          9751,
+          7460,
+          416,
+          3126,
+          4,
+          287,
+          807,
+          2745,
+          13,
+          50748
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.343686580657959,
+        "compression_ratio": 1.1711711711711712,
+        "no_speech_prob": 0.020752280950546265,
+        "words": [
+          {
+            "word": " Here's",
+            "start": 2.76,
+            "end": 3.02,
+            "probability": 0.93701171875
+          },
+          {
+            "word": " one",
+            "start": 3.02,
+            "end": 3.22,
+            "probability": 0.990234375
+          },
+          {
+            "word": " of",
+            "start": 3.22,
+            "end": 3.36,
+            "probability": 0.70751953125
+          },
+          {
+            "word": " the",
+            "start": 3.36,
+            "end": 3.46,
+            "probability": 0.994140625
+          },
+          {
+            "word": " home",
+            "start": 3.46,
+            "end": 3.54,
+            "probability": 0.56640625
+          },
+          {
+            "word": " page",
+            "start": 3.54,
+            "end": 3.76,
+            "probability": 0.958984375
+          },
+          {
+            "word": " says",
+            "start": 3.76,
+            "end": 4.1,
+            "probability": 0.94873046875
+          },
+          {
+            "word": " it's",
+            "start": 4.1,
+            "end": 4.34,
+            "probability": 0.69091796875
+          },
+          {
+            "word": " program",
+            "start": 4.34,
+            "end": 4.58,
+            "probability": 0.88671875
+          },
+          {
+            "word": " cuts",
+            "start": 4.58,
+            "end": 4.92,
+            "probability": 0.6875
+          },
+          {
+            "word": " anxiety",
+            "start": 4.92,
+            "end": 5.32,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " symptoms",
+            "start": 5.32,
+            "end": 5.74,
+            "probability": 0.97705078125
+          },
+          {
+            "word": " by",
+            "start": 5.74,
+            "end": 6.18,
+            "probability": 0.96728515625
+          },
+          {
+            "word": " 60",
+            "start": 6.18,
+            "end": 6.48,
+            "probability": 0.943359375
+          },
+          {
+            "word": "%",
+            "start": 6.48,
+            "end": 6.96,
+            "probability": 0.6787109375
+          },
+          {
+            "word": " in",
+            "start": 6.96,
+            "end": 7.16,
+            "probability": 0.95263671875
+          },
+          {
+            "word": " 8",
+            "start": 7.16,
+            "end": 7.36,
+            "probability": 0.342529296875
+          },
+          {
+            "word": " weeks.",
+            "start": 7.36,
+            "end": 7.6,
+            "probability": 0.9931640625
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "demo-privacy",
+    "expected": "The privacy policy also says assessment answers can be shared with advertising partners. We'll see how Clarity flags that language.",
+    "transcribed": " The privacy policy also says assessment answers can be shared with advertising partners. We'll see how clarity flags that language.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 4.32,
+        "text": " The privacy policy also says assessment answers can be shared with advertising partners.",
+        "tokens": [
+          50363,
+          383,
+          6782,
+          2450,
+          635,
+          1139,
+          8922,
+          7429,
+          460,
+          307,
+          4888,
+          351,
+          8560,
+          4887,
+          13,
+          50593
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2748661722455706,
+        "compression_ratio": 1.2358490566037736,
+        "no_speech_prob": 0.005300414282828569,
+        "words": [
+          {
+            "word": " The",
+            "start": 0.0,
+            "end": 0.54,
+            "probability": 0.8837890625
+          },
+          {
+            "word": " privacy",
+            "start": 0.54,
+            "end": 0.78,
+            "probability": 0.84619140625
+          },
+          {
+            "word": " policy",
+            "start": 0.78,
+            "end": 1.26,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " also",
+            "start": 1.26,
+            "end": 1.54,
+            "probability": 0.9814453125
+          },
+          {
+            "word": " says",
+            "start": 1.54,
+            "end": 1.96,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " assessment",
+            "start": 1.96,
+            "end": 2.3,
+            "probability": 0.84765625
+          },
+          {
+            "word": " answers",
+            "start": 2.3,
+            "end": 2.64,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " can",
+            "start": 2.64,
+            "end": 2.88,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " be",
+            "start": 2.88,
+            "end": 3.06,
+            "probability": 0.99609375
+          },
+          {
+            "word": " shared",
+            "start": 3.06,
+            "end": 3.24,
+            "probability": 0.998046875
+          },
+          {
+            "word": " with",
+            "start": 3.24,
+            "end": 3.62,
+            "probability": 0.97021484375
+          },
+          {
+            "word": " advertising",
+            "start": 3.62,
+            "end": 3.88,
+            "probability": 0.95849609375
+          },
+          {
+            "word": " partners.",
+            "start": 3.88,
+            "end": 4.32,
+            "probability": 0.99853515625
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 4.84,
+        "end": 6.88,
+        "text": " We'll see how clarity flags that language.",
+        "tokens": [
+          50593,
+          775,
+          1183,
+          766,
+          703,
+          16287,
+          9701,
+          326,
+          3303,
+          13,
+          50713
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2748661722455706,
+        "compression_ratio": 1.2358490566037736,
+        "no_speech_prob": 0.005300414282828569,
+        "words": [
+          {
+            "word": " We'll",
+            "start": 4.84,
+            "end": 4.92,
+            "probability": 0.9755859375
+          },
+          {
+            "word": " see",
+            "start": 4.92,
+            "end": 5.06,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " how",
+            "start": 5.06,
+            "end": 5.34,
+            "probability": 0.998046875
+          },
+          {
+            "word": " clarity",
+            "start": 5.34,
+            "end": 5.8,
+            "probability": 0.95458984375
+          },
+          {
+            "word": " flags",
+            "start": 5.8,
+            "end": 6.18,
+            "probability": 0.95947265625
+          },
+          {
+            "word": " that",
+            "start": 6.18,
+            "end": 6.46,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " language.",
+            "start": 6.46,
+            "end": 6.88,
+            "probability": 0.99072265625
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "assessment",
+    "expected": "The site works as a demo, too. Here, I can choose a care pathway and continue to the relevant page.",
+    "transcribed": " The site works as a demo to here. I can choose a care pathway and continue to the relevant page.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.66,
+        "text": " The site works as a demo to here. I can choose a care pathway and continue to the relevant page.",
+        "tokens": [
+          50363,
+          383,
+          2524,
+          2499,
+          355,
+          257,
+          13605,
+          284,
+          994,
+          13,
+          314,
+          460,
+          3853,
+          257,
+          1337,
+          21182,
+          290,
+          2555,
+          284,
+          262,
+          5981,
+          2443,
+          13,
+          50643
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.26283145904541017,
+        "compression_ratio": 1.1162790697674418,
+        "no_speech_prob": 0.006075831595808268,
+        "words": [
+          {
+            "word": " The",
+            "start": 0.0,
+            "end": 0.42,
+            "probability": 0.7412109375
+          },
+          {
+            "word": " site",
+            "start": 0.42,
+            "end": 0.6,
+            "probability": 0.9384765625
+          },
+          {
+            "word": " works",
+            "start": 0.6,
+            "end": 0.86,
+            "probability": 0.9736328125
+          },
+          {
+            "word": " as",
+            "start": 0.86,
+            "end": 1.1,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " a",
+            "start": 1.1,
+            "end": 1.2,
+            "probability": 0.994140625
+          },
+          {
+            "word": " demo",
+            "start": 1.2,
+            "end": 1.36,
+            "probability": 0.9248046875
+          },
+          {
+            "word": " to",
+            "start": 1.36,
+            "end": 1.68,
+            "probability": 0.587890625
+          },
+          {
+            "word": " here.",
+            "start": 1.68,
+            "end": 1.96,
+            "probability": 0.92919921875
+          },
+          {
+            "word": " I",
+            "start": 2.22,
+            "end": 2.22,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " can",
+            "start": 2.22,
+            "end": 2.4,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " choose",
+            "start": 2.4,
+            "end": 2.58,
+            "probability": 0.994140625
+          },
+          {
+            "word": " a",
+            "start": 2.58,
+            "end": 2.76,
+            "probability": 0.990234375
+          },
+          {
+            "word": " care",
+            "start": 2.76,
+            "end": 2.92,
+            "probability": 0.81982421875
+          },
+          {
+            "word": " pathway",
+            "start": 2.92,
+            "end": 3.26,
+            "probability": 0.99609375
+          },
+          {
+            "word": " and",
+            "start": 3.26,
+            "end": 4.3,
+            "probability": 0.87646484375
+          },
+          {
+            "word": " continue",
+            "start": 4.3,
+            "end": 4.58,
+            "probability": 0.97314453125
+          },
+          {
+            "word": " to",
+            "start": 4.58,
+            "end": 4.86,
+            "probability": 0.9833984375
+          },
+          {
+            "word": " the",
+            "start": 4.86,
+            "end": 5.02,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " relevant",
+            "start": 5.02,
+            "end": 5.18,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " page.",
+            "start": 5.18,
+            "end": 5.66,
+            "probability": 0.99658203125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "open-app",
+    "expected": "Now let's open Clarity and walk through a review.",
+    "transcribed": " Now let's open clarity and walk through a review.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 2.56,
+        "text": " Now let's open clarity and walk through a review.",
+        "tokens": [
+          50363,
+          2735,
+          1309,
+          338,
+          1280,
+          16287,
+          290,
+          2513,
+          832,
+          257,
+          2423,
+          13,
+          50491
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.39627197810581755,
+        "compression_ratio": 0.8596491228070176,
+        "no_speech_prob": 0.004733104258775711,
+        "words": [
+          {
+            "word": " Now",
+            "start": 0.0,
+            "end": 0.42,
+            "probability": 0.771484375
+          },
+          {
+            "word": " let's",
+            "start": 0.42,
+            "end": 0.64,
+            "probability": 0.9228515625
+          },
+          {
+            "word": " open",
+            "start": 0.64,
+            "end": 0.88,
+            "probability": 0.99609375
+          },
+          {
+            "word": " clarity",
+            "start": 0.88,
+            "end": 1.18,
+            "probability": 0.6435546875
+          },
+          {
+            "word": " and",
+            "start": 1.18,
+            "end": 1.7,
+            "probability": 0.9755859375
+          },
+          {
+            "word": " walk",
+            "start": 1.7,
+            "end": 1.96,
+            "probability": 0.99609375
+          },
+          {
+            "word": " through",
+            "start": 1.96,
+            "end": 2.2,
+            "probability": 0.9873046875
+          },
+          {
+            "word": " a",
+            "start": 2.2,
+            "end": 2.36,
+            "probability": 0.96484375
+          },
+          {
+            "word": " review.",
+            "start": 2.36,
+            "end": 2.56,
+            "probability": 0.99365234375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "demo-client",
+    "expected": "This setup page gives us the test website's address and a dedicated demo client. I'll open that client here.",
+    "transcribed": " This setup page gives us the test websites address and a dedicated demo client. I'll open that client here.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.3,
+        "text": " This setup page gives us the test websites address and a dedicated demo client.",
+        "tokens": [
+          50363,
+          770,
+          9058,
+          2443,
+          3607,
+          514,
+          262,
+          1332,
+          9293,
+          2209,
+          290,
+          257,
+          7256,
+          13605,
+          5456,
+          13,
+          50635
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.314443446971752,
+        "compression_ratio": 1.1888888888888889,
+        "no_speech_prob": 0.007698819972574711,
+        "words": [
+          {
+            "word": " This",
+            "start": 0.0,
+            "end": 0.48,
+            "probability": 0.615234375
+          },
+          {
+            "word": " setup",
+            "start": 0.48,
+            "end": 0.7,
+            "probability": 0.91845703125
+          },
+          {
+            "word": " page",
+            "start": 0.7,
+            "end": 1.0,
+            "probability": 0.994140625
+          },
+          {
+            "word": " gives",
+            "start": 1.0,
+            "end": 1.28,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " us",
+            "start": 1.28,
+            "end": 1.58,
+            "probability": 0.99609375
+          },
+          {
+            "word": " the",
+            "start": 1.58,
+            "end": 1.82,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " test",
+            "start": 1.82,
+            "end": 2.12,
+            "probability": 0.9462890625
+          },
+          {
+            "word": " websites",
+            "start": 2.12,
+            "end": 2.56,
+            "probability": 0.8076171875
+          },
+          {
+            "word": " address",
+            "start": 2.56,
+            "end": 3.28,
+            "probability": 0.9853515625
+          },
+          {
+            "word": " and",
+            "start": 3.28,
+            "end": 4.04,
+            "probability": 0.89892578125
+          },
+          {
+            "word": " a",
+            "start": 4.04,
+            "end": 4.32,
+            "probability": 0.9755859375
+          },
+          {
+            "word": " dedicated",
+            "start": 4.32,
+            "end": 4.58,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " demo",
+            "start": 4.58,
+            "end": 4.92,
+            "probability": 0.943359375
+          },
+          {
+            "word": " client.",
+            "start": 4.92,
+            "end": 5.3,
+            "probability": 0.99658203125
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 5.84,
+        "end": 7.36,
+        "text": " I'll open that client here.",
+        "tokens": [
+          50635,
+          314,
+          1183,
+          1280,
+          326,
+          5456,
+          994,
+          13,
+          50735
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.314443446971752,
+        "compression_ratio": 1.1888888888888889,
+        "no_speech_prob": 0.007698819972574711,
+        "words": [
+          {
+            "word": " I'll",
+            "start": 5.84,
+            "end": 6.04,
+            "probability": 0.98046875
+          },
+          {
+            "word": " open",
+            "start": 6.04,
+            "end": 6.28,
+            "probability": 0.998046875
+          },
+          {
+            "word": " that",
+            "start": 6.28,
+            "end": 6.62,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " client",
+            "start": 6.62,
+            "end": 6.9,
+            "probability": 0.990234375
+          },
+          {
+            "word": " here.",
+            "start": 6.9,
+            "end": 7.36,
+            "probability": 0.99462890625
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "new-check",
+    "expected": "On the client dashboard, this New check button starts a website review.",
+    "transcribed": " on the client dashboard, this new check button starts a website review.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 3.46,
+        "text": " on the client dashboard, this new check button starts a website review.",
+        "tokens": [
+          50363,
+          319,
+          262,
+          5456,
+          30415,
+          11,
+          428,
+          649,
+          2198,
+          4936,
+          4940,
+          257,
+          3052,
+          2423,
+          13,
+          50563
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.36126983866972084,
+        "compression_ratio": 1.0441176470588236,
+        "no_speech_prob": 0.011944768019020557,
+        "words": [
+          {
+            "word": " on",
+            "start": 0.0,
+            "end": 0.42,
+            "probability": 0.60791015625
+          },
+          {
+            "word": " the",
+            "start": 0.42,
+            "end": 0.56,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " client",
+            "start": 0.56,
+            "end": 0.72,
+            "probability": 0.93896484375
+          },
+          {
+            "word": " dashboard,",
+            "start": 0.72,
+            "end": 1.24,
+            "probability": 0.77392578125
+          },
+          {
+            "word": " this",
+            "start": 1.54,
+            "end": 1.58,
+            "probability": 0.98779296875
+          },
+          {
+            "word": " new",
+            "start": 1.58,
+            "end": 1.82,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " check",
+            "start": 1.82,
+            "end": 2.06,
+            "probability": 0.77783203125
+          },
+          {
+            "word": " button",
+            "start": 2.06,
+            "end": 2.34,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " starts",
+            "start": 2.34,
+            "end": 2.64,
+            "probability": 0.9306640625
+          },
+          {
+            "word": " a",
+            "start": 2.64,
+            "end": 3.12,
+            "probability": 0.9755859375
+          },
+          {
+            "word": " website",
+            "start": 3.12,
+            "end": 3.12,
+            "probability": 0.958984375
+          },
+          {
+            "word": " review.",
+            "start": 3.12,
+            "end": 3.46,
+            "probability": 0.9990234375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "website-url",
+    "expected": "I enter Lanternway's website address here, then click Start check.",
+    "transcribed": " I enter a lanternways website address here, then click Start Check.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 4.58,
+        "text": " I enter a lanternways website address here, then click Start Check.",
+        "tokens": [
+          50363,
+          314,
+          3802,
+          257,
+          41207,
+          1322,
+          3052,
+          2209,
+          994,
+          11,
+          788,
+          3904,
+          7253,
+          6822,
+          13,
+          50603
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.5655981512630687,
+        "compression_ratio": 0.9436619718309859,
+        "no_speech_prob": 0.011102992109954357,
+        "words": [
+          {
+            "word": " I",
+            "start": 0.0,
+            "end": 0.42,
+            "probability": 0.8251953125
+          },
+          {
+            "word": " enter",
+            "start": 0.42,
+            "end": 0.58,
+            "probability": 0.95703125
+          },
+          {
+            "word": " a",
+            "start": 0.58,
+            "end": 0.74,
+            "probability": 0.280517578125
+          },
+          {
+            "word": " lanternways",
+            "start": 0.74,
+            "end": 1.12,
+            "probability": 0.36669921875
+          },
+          {
+            "word": " website",
+            "start": 1.12,
+            "end": 1.76,
+            "probability": 0.99072265625
+          },
+          {
+            "word": " address",
+            "start": 1.76,
+            "end": 2.14,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " here,",
+            "start": 2.14,
+            "end": 2.76,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " then",
+            "start": 3.46,
+            "end": 3.54,
+            "probability": 0.9765625
+          },
+          {
+            "word": " click",
+            "start": 3.54,
+            "end": 3.8,
+            "probability": 0.99365234375
+          },
+          {
+            "word": " Start",
+            "start": 3.8,
+            "end": 4.1,
+            "probability": 0.4814453125
+          },
+          {
+            "word": " Check.",
+            "start": 4.1,
+            "end": 4.58,
+            "probability": 0.73046875
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "results",
+    "expected": "Once the check finishes, the findings appear here. Each card represents a potential issue for the attorney to review.",
+    "transcribed": " Once the check finishes, the findings appear here. Each card represents a potential issue for the attorney to review.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 3.7,
+        "text": " Once the check finishes, the findings appear here.",
+        "tokens": [
+          50363,
+          4874,
+          262,
+          2198,
+          20271,
+          11,
+          262,
+          6373,
+          1656,
+          994,
+          13,
+          50543
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2989015226010923,
+        "compression_ratio": 1.1938775510204083,
+        "no_speech_prob": 0.011444101110100746,
+        "words": [
+          {
+            "word": " Once",
+            "start": 0.0,
+            "end": 0.48,
+            "probability": 0.8212890625
+          },
+          {
+            "word": " the",
+            "start": 0.48,
+            "end": 0.66,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " check",
+            "start": 0.66,
+            "end": 0.84,
+            "probability": 0.9521484375
+          },
+          {
+            "word": " finishes,",
+            "start": 0.84,
+            "end": 1.38,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " the",
+            "start": 2.16,
+            "end": 2.18,
+            "probability": 0.96728515625
+          },
+          {
+            "word": " findings",
+            "start": 2.18,
+            "end": 2.42,
+            "probability": 0.9599609375
+          },
+          {
+            "word": " appear",
+            "start": 2.42,
+            "end": 2.86,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " here.",
+            "start": 2.86,
+            "end": 3.7,
+            "probability": 0.9921875
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 4.04,
+        "end": 7.06,
+        "text": " Each card represents a potential issue for the attorney to review.",
+        "tokens": [
+          50543,
+          5501,
+          2657,
+          6870,
+          257,
+          2785,
+          2071,
+          329,
+          262,
+          6136,
+          284,
+          2423,
+          13,
+          50731
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2989015226010923,
+        "compression_ratio": 1.1938775510204083,
+        "no_speech_prob": 0.011444101110100746,
+        "words": [
+          {
+            "word": " Each",
+            "start": 4.04,
+            "end": 4.26,
+            "probability": 0.9921875
+          },
+          {
+            "word": " card",
+            "start": 4.26,
+            "end": 4.56,
+            "probability": 0.99609375
+          },
+          {
+            "word": " represents",
+            "start": 4.56,
+            "end": 4.92,
+            "probability": 0.9814453125
+          },
+          {
+            "word": " a",
+            "start": 4.92,
+            "end": 5.4,
+            "probability": 0.962890625
+          },
+          {
+            "word": " potential",
+            "start": 5.4,
+            "end": 5.52,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " issue",
+            "start": 5.52,
+            "end": 5.88,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " for",
+            "start": 5.88,
+            "end": 6.1,
+            "probability": 0.9873046875
+          },
+          {
+            "word": " the",
+            "start": 6.1,
+            "end": 6.26,
+            "probability": 0.998046875
+          },
+          {
+            "word": " attorney",
+            "start": 6.26,
+            "end": 6.36,
+            "probability": 0.8935546875
+          },
+          {
+            "word": " to",
+            "start": 6.36,
+            "end": 6.68,
+            "probability": 0.9765625
+          },
+          {
+            "word": " review.",
+            "start": 6.68,
+            "end": 7.06,
+            "probability": 0.98974609375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "severity",
+    "expected": "The severity is at the top of each card. This advertising claim is marked Critical.",
+    "transcribed": " The severity is at the top of each card. This advertising claim is marked critical.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.74,
+        "text": " The severity is at the top of each card. This advertising claim is marked critical.",
+        "tokens": [
+          50363,
+          383,
+          19440,
+          318,
+          379,
+          262,
+          1353,
+          286,
+          1123,
+          2657,
+          13,
+          770,
+          8560,
+          1624,
+          318,
+          7498,
+          4688,
+          13,
+          50655
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2772831439971924,
+        "compression_ratio": 1.077922077922078,
+        "no_speech_prob": 0.005824773572385311,
+        "words": [
+          {
+            "word": " The",
+            "start": 0.0,
+            "end": 0.44,
+            "probability": 0.486572265625
+          },
+          {
+            "word": " severity",
+            "start": 0.44,
+            "end": 0.7,
+            "probability": 0.99169921875
+          },
+          {
+            "word": " is",
+            "start": 0.7,
+            "end": 1.26,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " at",
+            "start": 1.26,
+            "end": 1.48,
+            "probability": 0.974609375
+          },
+          {
+            "word": " the",
+            "start": 1.48,
+            "end": 1.68,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " top",
+            "start": 1.68,
+            "end": 1.86,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " of",
+            "start": 1.86,
+            "end": 1.96,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " each",
+            "start": 1.96,
+            "end": 2.22,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " card.",
+            "start": 2.22,
+            "end": 2.58,
+            "probability": 0.9921875
+          },
+          {
+            "word": " This",
+            "start": 3.34,
+            "end": 3.82,
+            "probability": 0.9853515625
+          },
+          {
+            "word": " advertising",
+            "start": 3.82,
+            "end": 4.28,
+            "probability": 0.9599609375
+          },
+          {
+            "word": " claim",
+            "start": 4.28,
+            "end": 4.72,
+            "probability": 0.998046875
+          },
+          {
+            "word": " is",
+            "start": 4.72,
+            "end": 5.22,
+            "probability": 0.98193359375
+          },
+          {
+            "word": " marked",
+            "start": 5.22,
+            "end": 5.46,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " critical.",
+            "start": 5.46,
+            "end": 5.74,
+            "probability": 0.87158203125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quoted-language",
+    "expected": "And right underneath it, we can read the exact claim about reducing anxiety symptoms by sixty percent.",
+    "transcribed": " And right underneath it, we can read the exact claim about reducing anxiety symptoms by 60%.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 6.38,
+        "text": " And right underneath it, we can read the exact claim about reducing anxiety symptoms by 60%.",
+        "tokens": [
+          50363,
+          843,
+          826,
+          14638,
+          340,
+          11,
+          356,
+          460,
+          1100,
+          262,
+          2748,
+          1624,
+          546,
+          8868,
+          9751,
+          7460,
+          416,
+          3126,
+          7225,
+          50713
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2894758496965681,
+        "compression_ratio": 1.069767441860465,
+        "no_speech_prob": 0.01814517192542553,
+        "words": [
+          {
+            "word": " And",
+            "start": 0.0,
+            "end": 0.78,
+            "probability": 0.5224609375
+          },
+          {
+            "word": " right",
+            "start": 0.78,
+            "end": 1.2,
+            "probability": 0.86328125
+          },
+          {
+            "word": " underneath",
+            "start": 1.2,
+            "end": 1.52,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " it,",
+            "start": 1.52,
+            "end": 1.78,
+            "probability": 0.9892578125
+          },
+          {
+            "word": " we",
+            "start": 1.82,
+            "end": 1.82,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " can",
+            "start": 1.82,
+            "end": 2.02,
+            "probability": 0.994140625
+          },
+          {
+            "word": " read",
+            "start": 2.02,
+            "end": 2.14,
+            "probability": 0.97509765625
+          },
+          {
+            "word": " the",
+            "start": 2.14,
+            "end": 2.48,
+            "probability": 0.994140625
+          },
+          {
+            "word": " exact",
+            "start": 2.48,
+            "end": 2.9,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " claim",
+            "start": 2.9,
+            "end": 3.18,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " about",
+            "start": 3.18,
+            "end": 3.56,
+            "probability": 0.9892578125
+          },
+          {
+            "word": " reducing",
+            "start": 3.56,
+            "end": 3.96,
+            "probability": 0.9580078125
+          },
+          {
+            "word": " anxiety",
+            "start": 3.96,
+            "end": 4.5,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " symptoms",
+            "start": 4.5,
+            "end": 4.82,
+            "probability": 0.986328125
+          },
+          {
+            "word": " by",
+            "start": 4.82,
+            "end": 5.22,
+            "probability": 0.99365234375
+          },
+          {
+            "word": " 60%.",
+            "start": 5.22,
+            "end": 6.38,
+            "probability": 0.89453125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "categories",
+    "expected": "By category groups the findings by subject, so we can review advertising, privacy, and the other areas together.",
+    "transcribed": " by category groups, the findings by subjects so we can review advertising privacy and the other areas together.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.82,
+        "text": " by category groups, the findings by subjects so we can review advertising privacy and the other",
+        "tokens": [
+          50363,
+          416,
+          6536,
+          2628,
+          11,
+          262,
+          6373,
+          416,
+          7481,
+          523,
+          356,
+          460,
+          2423,
+          8560,
+          6782,
+          290,
+          262,
+          584,
+          50643
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3480437469482422,
+        "compression_ratio": 1.1808510638297873,
+        "no_speech_prob": 0.010179396718740463,
+        "words": [
+          {
+            "word": " by",
+            "start": 0.0,
+            "end": 0.52,
+            "probability": 0.8896484375
+          },
+          {
+            "word": " category",
+            "start": 0.52,
+            "end": 0.76,
+            "probability": 0.96826171875
+          },
+          {
+            "word": " groups,",
+            "start": 0.76,
+            "end": 1.26,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " the",
+            "start": 1.54,
+            "end": 1.56,
+            "probability": 0.97021484375
+          },
+          {
+            "word": " findings",
+            "start": 1.56,
+            "end": 1.78,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " by",
+            "start": 1.78,
+            "end": 2.2,
+            "probability": 0.9306640625
+          },
+          {
+            "word": " subjects",
+            "start": 2.2,
+            "end": 2.46,
+            "probability": 0.74951171875
+          },
+          {
+            "word": " so",
+            "start": 2.46,
+            "end": 2.68,
+            "probability": 0.615234375
+          },
+          {
+            "word": " we",
+            "start": 2.68,
+            "end": 2.78,
+            "probability": 0.986328125
+          },
+          {
+            "word": " can",
+            "start": 2.78,
+            "end": 2.98,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " review",
+            "start": 2.98,
+            "end": 3.28,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " advertising",
+            "start": 3.28,
+            "end": 3.8,
+            "probability": 0.9658203125
+          },
+          {
+            "word": " privacy",
+            "start": 3.8,
+            "end": 4.46,
+            "probability": 0.85009765625
+          },
+          {
+            "word": " and",
+            "start": 4.46,
+            "end": 5.44,
+            "probability": 0.7685546875
+          },
+          {
+            "word": " the",
+            "start": 5.44,
+            "end": 5.58,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " other",
+            "start": 5.58,
+            "end": 5.82,
+            "probability": 0.9990234375
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 5.82,
+        "end": 6.58,
+        "text": " areas together.",
+        "tokens": [
+          50643,
+          3006,
+          1978,
+          13,
+          50703
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3480437469482422,
+        "compression_ratio": 1.1808510638297873,
+        "no_speech_prob": 0.010179396718740463,
+        "words": [
+          {
+            "word": " areas",
+            "start": 5.82,
+            "end": 6.16,
+            "probability": 0.98388671875
+          },
+          {
+            "word": " together.",
+            "start": 6.16,
+            "end": 6.58,
+            "probability": 0.98388671875
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "critical-filter",
+    "expected": "We can also filter by severity. Selecting Critical narrows the dashboard to the highest-priority findings.",
+    "transcribed": " We can also filter by severity, selecting critical narrows the dashboard to the highest priority findings.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.78,
+        "text": " We can also filter by severity, selecting critical narrows the dashboard to the highest priority findings.",
+        "tokens": [
+          50363,
+          775,
+          460,
+          635,
+          8106,
+          416,
+          19440,
+          11,
+          17246,
+          4688,
+          7135,
+          82,
+          262,
+          30415,
+          284,
+          262,
+          4511,
+          8475,
+          6373,
+          13,
+          50663
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.28457203778353607,
+        "compression_ratio": 1.1777777777777778,
+        "no_speech_prob": 0.004068121779710054,
+        "words": [
+          {
+            "word": " We",
+            "start": 0.0,
+            "end": 0.28,
+            "probability": 0.44482421875
+          },
+          {
+            "word": " can",
+            "start": 0.28,
+            "end": 0.62,
+            "probability": 0.99365234375
+          },
+          {
+            "word": " also",
+            "start": 0.62,
+            "end": 0.7,
+            "probability": 0.83740234375
+          },
+          {
+            "word": " filter",
+            "start": 0.7,
+            "end": 0.98,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " by",
+            "start": 0.98,
+            "end": 1.28,
+            "probability": 0.84521484375
+          },
+          {
+            "word": " severity,",
+            "start": 1.28,
+            "end": 1.9,
+            "probability": 0.9853515625
+          },
+          {
+            "word": " selecting",
+            "start": 2.52,
+            "end": 2.68,
+            "probability": 0.9765625
+          },
+          {
+            "word": " critical",
+            "start": 2.68,
+            "end": 3.2,
+            "probability": 0.90234375
+          },
+          {
+            "word": " narrows",
+            "start": 3.2,
+            "end": 3.7,
+            "probability": 0.88818359375
+          },
+          {
+            "word": " the",
+            "start": 3.7,
+            "end": 3.84,
+            "probability": 0.57568359375
+          },
+          {
+            "word": " dashboard",
+            "start": 3.84,
+            "end": 4.18,
+            "probability": 0.94970703125
+          },
+          {
+            "word": " to",
+            "start": 4.18,
+            "end": 4.56,
+            "probability": 0.9873046875
+          },
+          {
+            "word": " the",
+            "start": 4.56,
+            "end": 4.7,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " highest",
+            "start": 4.7,
+            "end": 4.92,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " priority",
+            "start": 4.92,
+            "end": 5.3,
+            "probability": 0.998046875
+          },
+          {
+            "word": " findings.",
+            "start": 5.3,
+            "end": 5.78,
+            "probability": 0.9853515625
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "open-finding",
+    "expected": "Let's open the advertising finding and look at the detail behind it.",
+    "transcribed": " Let's open the advertising finding and look at the detail behind it.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 4.82,
+        "text": " Let's open the advertising finding and look at the detail behind it.",
+        "tokens": [
+          50363,
+          3914,
+          338,
+          1280,
+          262,
+          8560,
+          4917,
+          290,
+          804,
+          379,
+          262,
+          3703,
+          2157,
+          340,
+          13,
+          50613
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2769586899701287,
+        "compression_ratio": 1.0,
+        "no_speech_prob": 0.005841497331857681,
+        "words": [
+          {
+            "word": " Let's",
+            "start": 0.0,
+            "end": 0.62,
+            "probability": 0.890625
+          },
+          {
+            "word": " open",
+            "start": 0.62,
+            "end": 0.82,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " the",
+            "start": 0.82,
+            "end": 1.3,
+            "probability": 0.9921875
+          },
+          {
+            "word": " advertising",
+            "start": 1.3,
+            "end": 1.54,
+            "probability": 0.97509765625
+          },
+          {
+            "word": " finding",
+            "start": 1.54,
+            "end": 2.46,
+            "probability": 0.71875
+          },
+          {
+            "word": " and",
+            "start": 2.46,
+            "end": 2.92,
+            "probability": 0.89501953125
+          },
+          {
+            "word": " look",
+            "start": 2.92,
+            "end": 3.06,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " at",
+            "start": 3.06,
+            "end": 3.3,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " the",
+            "start": 3.3,
+            "end": 3.46,
+            "probability": 0.990234375
+          },
+          {
+            "word": " detail",
+            "start": 3.46,
+            "end": 3.86,
+            "probability": 0.96484375
+          },
+          {
+            "word": " behind",
+            "start": 3.86,
+            "end": 4.28,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " it.",
+            "start": 4.28,
+            "end": 4.82,
+            "probability": 0.994140625
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "source-paragraph",
+    "expected": "This Language section shows the source paragraph, with the flagged words highlighted.",
+    "transcribed": " This language section shows the source paragraph with the flagged words highlighted.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.24,
+        "text": " This language section shows the source paragraph with the flagged words highlighted.",
+        "tokens": [
+          50363,
+          770,
+          3303,
+          2665,
+          2523,
+          262,
+          2723,
+          7322,
+          351,
+          262,
+          34060,
+          2456,
+          14537,
+          13,
+          50663
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.29200106859207153,
+        "compression_ratio": 1.0769230769230769,
+        "no_speech_prob": 0.013953005895018578,
+        "words": [
+          {
+            "word": " This",
+            "start": 0.0,
+            "end": 0.52,
+            "probability": 0.69775390625
+          },
+          {
+            "word": " language",
+            "start": 0.52,
+            "end": 0.72,
+            "probability": 0.89990234375
+          },
+          {
+            "word": " section",
+            "start": 0.72,
+            "end": 1.18,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " shows",
+            "start": 1.18,
+            "end": 1.68,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " the",
+            "start": 1.68,
+            "end": 2.12,
+            "probability": 0.93603515625
+          },
+          {
+            "word": " source",
+            "start": 2.12,
+            "end": 2.42,
+            "probability": 0.9736328125
+          },
+          {
+            "word": " paragraph",
+            "start": 2.42,
+            "end": 2.84,
+            "probability": 0.98779296875
+          },
+          {
+            "word": " with",
+            "start": 2.84,
+            "end": 3.5,
+            "probability": 0.93603515625
+          },
+          {
+            "word": " the",
+            "start": 3.5,
+            "end": 3.82,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " flagged",
+            "start": 3.82,
+            "end": 4.16,
+            "probability": 0.8955078125
+          },
+          {
+            "word": " words",
+            "start": 4.16,
+            "end": 4.84,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " highlighted.",
+            "start": 4.84,
+            "end": 5.24,
+            "probability": 0.97021484375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "why",
+    "expected": "Below that, Why it matters explains the concern with the claim.",
+    "transcribed": " Below that, why it matters explains the concern with the claim.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 4.26,
+        "text": " Below that, why it matters explains the concern with the claim.",
+        "tokens": [
+          50363,
+          10383,
+          326,
+          11,
+          1521,
+          340,
+          6067,
+          6688,
+          262,
+          2328,
+          351,
+          262,
+          1624,
+          13,
+          50613
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3684672713279724,
+        "compression_ratio": 0.984375,
+        "no_speech_prob": 0.0036713359877467155,
+        "words": [
+          {
+            "word": " Below",
+            "start": 0.0,
+            "end": 0.52,
+            "probability": 0.7158203125
+          },
+          {
+            "word": " that,",
+            "start": 0.52,
+            "end": 1.3,
+            "probability": 0.92138671875
+          },
+          {
+            "word": " why",
+            "start": 1.3,
+            "end": 1.56,
+            "probability": 0.60986328125
+          },
+          {
+            "word": " it",
+            "start": 1.56,
+            "end": 2.06,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " matters",
+            "start": 2.06,
+            "end": 2.08,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " explains",
+            "start": 2.08,
+            "end": 2.7,
+            "probability": 0.7626953125
+          },
+          {
+            "word": " the",
+            "start": 2.7,
+            "end": 3.56,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " concern",
+            "start": 3.56,
+            "end": 3.56,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " with",
+            "start": 3.56,
+            "end": 4.02,
+            "probability": 0.8837890625
+          },
+          {
+            "word": " the",
+            "start": 4.02,
+            "end": 4.08,
+            "probability": 0.8330078125
+          },
+          {
+            "word": " claim.",
+            "start": 4.08,
+            "end": 4.26,
+            "probability": 0.98486328125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suggested-fix",
+    "expected": "The suggested fix gives the reviewer a starting point for follow-up, and the authority section shows the checklist reference.",
+    "transcribed": " The suggested fix gives the reviewer a starting point for follow-up, and the authority section shows the checklist reference.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 6.16,
+        "text": " The suggested fix gives the reviewer a starting point for follow-up, and the authority section",
+        "tokens": [
+          50363,
+          383,
+          5220,
+          4259,
+          3607,
+          262,
+          37823,
+          257,
+          3599,
+          966,
+          329,
+          1061,
+          12,
+          929,
+          11,
+          290,
+          262,
+          4934,
+          2665,
+          50663
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3113821915217808,
+        "compression_ratio": 1.2135922330097086,
+        "no_speech_prob": 0.009660019539296627,
+        "words": [
+          {
+            "word": " The",
+            "start": 0.0,
+            "end": 0.52,
+            "probability": 0.7275390625
+          },
+          {
+            "word": " suggested",
+            "start": 0.52,
+            "end": 0.98,
+            "probability": 0.86279296875
+          },
+          {
+            "word": " fix",
+            "start": 0.98,
+            "end": 1.4,
+            "probability": 0.9541015625
+          },
+          {
+            "word": " gives",
+            "start": 1.4,
+            "end": 1.76,
+            "probability": 0.9873046875
+          },
+          {
+            "word": " the",
+            "start": 1.76,
+            "end": 1.98,
+            "probability": 0.99609375
+          },
+          {
+            "word": " reviewer",
+            "start": 1.98,
+            "end": 2.36,
+            "probability": 0.98779296875
+          },
+          {
+            "word": " a",
+            "start": 2.36,
+            "end": 3.02,
+            "probability": 0.96826171875
+          },
+          {
+            "word": " starting",
+            "start": 3.02,
+            "end": 3.26,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " point",
+            "start": 3.26,
+            "end": 3.74,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " for",
+            "start": 3.74,
+            "end": 4.08,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " follow",
+            "start": 4.08,
+            "end": 4.38,
+            "probability": 0.8837890625
+          },
+          {
+            "word": "-up,",
+            "start": 4.38,
+            "end": 4.78,
+            "probability": 0.82275390625
+          },
+          {
+            "word": " and",
+            "start": 4.98,
+            "end": 5.06,
+            "probability": 0.994140625
+          },
+          {
+            "word": " the",
+            "start": 5.06,
+            "end": 5.24,
+            "probability": 0.990234375
+          },
+          {
+            "word": " authority",
+            "start": 5.24,
+            "end": 5.54,
+            "probability": 0.76416015625
+          },
+          {
+            "word": " section",
+            "start": 5.54,
+            "end": 6.16,
+            "probability": 0.99853515625
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 6.16,
+        "end": 7.52,
+        "text": " shows the checklist reference.",
+        "tokens": [
+          50663,
+          2523,
+          262,
+          41859,
+          4941,
+          13,
+          50763
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.3113821915217808,
+        "compression_ratio": 1.2135922330097086,
+        "no_speech_prob": 0.009660019539296627,
+        "words": [
+          {
+            "word": " shows",
+            "start": 6.16,
+            "end": 6.56,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " the",
+            "start": 6.56,
+            "end": 7.16,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " checklist",
+            "start": 7.16,
+            "end": 7.16,
+            "probability": 0.90185546875
+          },
+          {
+            "word": " reference.",
+            "start": 7.16,
+            "end": 7.52,
+            "probability": 0.9716796875
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "show-page",
+    "expected": "Show on page opens the captured website and highlights the same sentence in its original layout.",
+    "transcribed": " Show on page opens the captured website and highlights the same sentence in its original layout.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.74,
+        "text": " Show on page opens the captured website and highlights the same sentence in its original layout.",
+        "tokens": [
+          50363,
+          5438,
+          319,
+          2443,
+          9808,
+          262,
+          7907,
+          3052,
+          290,
+          11330,
+          262,
+          976,
+          6827,
+          287,
+          663,
+          2656,
+          12461,
+          13,
+          50663
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2677135705947876,
+        "compression_ratio": 1.1428571428571428,
+        "no_speech_prob": 0.010529049672186375,
+        "words": [
+          {
+            "word": " Show",
+            "start": 0.0,
+            "end": 0.54,
+            "probability": 0.60107421875
+          },
+          {
+            "word": " on",
+            "start": 0.54,
+            "end": 0.72,
+            "probability": 0.98388671875
+          },
+          {
+            "word": " page",
+            "start": 0.72,
+            "end": 1.04,
+            "probability": 0.677734375
+          },
+          {
+            "word": " opens",
+            "start": 1.04,
+            "end": 1.48,
+            "probability": 0.97705078125
+          },
+          {
+            "word": " the",
+            "start": 1.48,
+            "end": 2.0,
+            "probability": 0.98388671875
+          },
+          {
+            "word": " captured",
+            "start": 2.0,
+            "end": 2.0,
+            "probability": 0.93408203125
+          },
+          {
+            "word": " website",
+            "start": 2.0,
+            "end": 2.6,
+            "probability": 0.9541015625
+          },
+          {
+            "word": " and",
+            "start": 2.6,
+            "end": 3.2,
+            "probability": 0.8603515625
+          },
+          {
+            "word": " highlights",
+            "start": 3.2,
+            "end": 3.5,
+            "probability": 0.96875
+          },
+          {
+            "word": " the",
+            "start": 3.5,
+            "end": 4.06,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " same",
+            "start": 4.06,
+            "end": 4.28,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " sentence",
+            "start": 4.28,
+            "end": 4.7,
+            "probability": 0.98974609375
+          },
+          {
+            "word": " in",
+            "start": 4.7,
+            "end": 4.9,
+            "probability": 0.982421875
+          },
+          {
+            "word": " its",
+            "start": 4.9,
+            "end": 5.08,
+            "probability": 0.97509765625
+          },
+          {
+            "word": " original",
+            "start": 5.08,
+            "end": 5.48,
+            "probability": 0.99609375
+          },
+          {
+            "word": " layout.",
+            "start": 5.48,
+            "end": 5.74,
+            "probability": 0.98828125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "page-list",
+    "expected": "The list on the left shows the three pages in this check: the homepage, how it works, and the privacy policy.",
+    "transcribed": " The list on the left shows the three pages in this check, the homepage, how it works, and the privacy policy.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 6.98,
+        "text": " The list on the left shows the three pages in this check, the homepage, how it works, and the privacy policy.",
+        "tokens": [
+          50363,
+          383,
+          1351,
+          319,
+          262,
+          1364,
+          2523,
+          262,
+          1115,
+          5468,
+          287,
+          428,
+          2198,
+          11,
+          262,
+          34940,
+          11,
+          703,
+          340,
+          2499,
+          11,
+          290,
+          262,
+          6782,
+          2450,
+          13,
+          50731
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2420665536608015,
+        "compression_ratio": 1.2386363636363635,
+        "no_speech_prob": 0.012258607894182205,
+        "words": [
+          {
+            "word": " The",
+            "start": 0.0,
+            "end": 0.4,
+            "probability": 0.5166015625
+          },
+          {
+            "word": " list",
+            "start": 0.4,
+            "end": 0.6,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " on",
+            "start": 0.6,
+            "end": 0.76,
+            "probability": 0.99609375
+          },
+          {
+            "word": " the",
+            "start": 0.76,
+            "end": 0.96,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " left",
+            "start": 0.96,
+            "end": 1.22,
+            "probability": 0.99365234375
+          },
+          {
+            "word": " shows",
+            "start": 1.22,
+            "end": 1.58,
+            "probability": 0.99609375
+          },
+          {
+            "word": " the",
+            "start": 1.58,
+            "end": 1.86,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " three",
+            "start": 1.86,
+            "end": 2.06,
+            "probability": 0.9384765625
+          },
+          {
+            "word": " pages",
+            "start": 2.06,
+            "end": 2.44,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " in",
+            "start": 2.44,
+            "end": 2.86,
+            "probability": 0.96826171875
+          },
+          {
+            "word": " this",
+            "start": 2.86,
+            "end": 3.18,
+            "probability": 0.99169921875
+          },
+          {
+            "word": " check,",
+            "start": 3.18,
+            "end": 3.64,
+            "probability": 0.90283203125
+          },
+          {
+            "word": " the",
+            "start": 3.96,
+            "end": 4.0,
+            "probability": 0.9482421875
+          },
+          {
+            "word": " homepage,",
+            "start": 4.0,
+            "end": 4.46,
+            "probability": 0.53076171875
+          },
+          {
+            "word": " how",
+            "start": 4.84,
+            "end": 4.96,
+            "probability": 0.98291015625
+          },
+          {
+            "word": " it",
+            "start": 4.96,
+            "end": 5.38,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " works,",
+            "start": 5.38,
+            "end": 5.5,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " and",
+            "start": 5.84,
+            "end": 6.0,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " the",
+            "start": 6.0,
+            "end": 6.36,
+            "probability": 0.96826171875
+          },
+          {
+            "word": " privacy",
+            "start": 6.36,
+            "end": 6.46,
+            "probability": 0.96142578125
+          },
+          {
+            "word": " policy.",
+            "start": 6.46,
+            "end": 6.98,
+            "probability": 0.9970703125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "privacy-finding",
+    "expected": "If I open the privacy policy, I can see the advertising-partner language highlighted there as well.",
+    "transcribed": " If I open the privacy policy, I can see the advertising partner language highlighted there as well.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 6.76,
+        "text": " If I open the privacy policy, I can see the advertising partner language highlighted there as well.",
+        "tokens": [
+          50363,
+          1002,
+          314,
+          1280,
+          262,
+          6782,
+          2450,
+          11,
+          314,
+          460,
+          766,
+          262,
+          8560,
+          5212,
+          3303,
+          14537,
+          612,
+          355,
+          880,
+          13,
+          50715
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.265707709572532,
+        "compression_ratio": 1.1379310344827587,
+        "no_speech_prob": 0.006497202441096306,
+        "words": [
+          {
+            "word": " If",
+            "start": 0.0,
+            "end": 0.32,
+            "probability": 0.78662109375
+          },
+          {
+            "word": " I",
+            "start": 0.32,
+            "end": 0.5,
+            "probability": 0.9794921875
+          },
+          {
+            "word": " open",
+            "start": 0.5,
+            "end": 0.68,
+            "probability": 0.90234375
+          },
+          {
+            "word": " the",
+            "start": 0.68,
+            "end": 1.18,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " privacy",
+            "start": 1.18,
+            "end": 1.18,
+            "probability": 0.89501953125
+          },
+          {
+            "word": " policy,",
+            "start": 1.18,
+            "end": 1.7,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " I",
+            "start": 2.26,
+            "end": 2.26,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " can",
+            "start": 2.26,
+            "end": 2.56,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " see",
+            "start": 2.56,
+            "end": 3.42,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " the",
+            "start": 3.42,
+            "end": 3.72,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " advertising",
+            "start": 3.72,
+            "end": 4.26,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " partner",
+            "start": 4.26,
+            "end": 4.88,
+            "probability": 0.9658203125
+          },
+          {
+            "word": " language",
+            "start": 4.88,
+            "end": 5.38,
+            "probability": 0.99072265625
+          },
+          {
+            "word": " highlighted",
+            "start": 5.38,
+            "end": 5.78,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " there",
+            "start": 5.78,
+            "end": 6.18,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " as",
+            "start": 6.18,
+            "end": 6.38,
+            "probability": 0.95654296875
+          },
+          {
+            "word": " well.",
+            "start": 6.38,
+            "end": 6.76,
+            "probability": 0.9990234375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "comment",
+    "expected": "Back on the advertising finding, I'll add a comment asking for the study supporting that sixty percent claim.",
+    "transcribed": " Back on the advertising finding, I'll add a comment asking for the study supporting that 60% claim.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 6.38,
+        "text": " Back on the advertising finding, I'll add a comment asking for the study supporting that 60% claim.",
+        "tokens": [
+          50363,
+          5157,
+          319,
+          262,
+          8560,
+          4917,
+          11,
+          314,
+          1183,
+          751,
+          257,
+          2912,
+          4737,
+          329,
+          262,
+          2050,
+          6493,
+          326,
+          3126,
+          4,
+          1624,
+          13,
+          50713
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2886229356129964,
+        "compression_ratio": 1.076086956521739,
+        "no_speech_prob": 0.0032349831890314817,
+        "words": [
+          {
+            "word": " Back",
+            "start": 0.0,
+            "end": 0.46,
+            "probability": 0.41455078125
+          },
+          {
+            "word": " on",
+            "start": 0.46,
+            "end": 0.64,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " the",
+            "start": 0.64,
+            "end": 0.76,
+            "probability": 0.99072265625
+          },
+          {
+            "word": " advertising",
+            "start": 0.76,
+            "end": 1.2,
+            "probability": 0.9755859375
+          },
+          {
+            "word": " finding,",
+            "start": 1.2,
+            "end": 2.16,
+            "probability": 0.89404296875
+          },
+          {
+            "word": " I'll",
+            "start": 2.6,
+            "end": 2.64,
+            "probability": 0.96826171875
+          },
+          {
+            "word": " add",
+            "start": 2.64,
+            "end": 2.76,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " a",
+            "start": 2.76,
+            "end": 3.04,
+            "probability": 0.99951171875
+          },
+          {
+            "word": " comment",
+            "start": 3.04,
+            "end": 3.44,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " asking",
+            "start": 3.44,
+            "end": 3.9,
+            "probability": 0.8173828125
+          },
+          {
+            "word": " for",
+            "start": 3.9,
+            "end": 4.1,
+            "probability": 0.9921875
+          },
+          {
+            "word": " the",
+            "start": 4.1,
+            "end": 4.28,
+            "probability": 0.9755859375
+          },
+          {
+            "word": " study",
+            "start": 4.28,
+            "end": 4.52,
+            "probability": 0.9775390625
+          },
+          {
+            "word": " supporting",
+            "start": 4.52,
+            "end": 4.94,
+            "probability": 0.87548828125
+          },
+          {
+            "word": " that",
+            "start": 4.94,
+            "end": 5.54,
+            "probability": 0.994140625
+          },
+          {
+            "word": " 60",
+            "start": 5.54,
+            "end": 5.76,
+            "probability": 0.88330078125
+          },
+          {
+            "word": "%",
+            "start": 5.76,
+            "end": 6.12,
+            "probability": 0.78369140625
+          },
+          {
+            "word": " claim.",
+            "start": 6.12,
+            "end": 6.38,
+            "probability": 0.982421875
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "status",
+    "expected": "The reviewer can update the status here. I'll mark this item Resolved and save it back to the dashboard.",
+    "transcribed": " The reviewer can update the status here. I'll mark this item resolved and save it back to the dashboard.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 6.66,
+        "text": " The reviewer can update the status here. I'll mark this item resolved and save it back to the dashboard.",
+        "tokens": [
+          50363,
+          383,
+          37823,
+          460,
+          4296,
+          262,
+          3722,
+          994,
+          13,
+          314,
+          1183,
+          1317,
+          428,
+          2378,
+          12939,
+          290,
+          3613,
+          340,
+          736,
+          284,
+          262,
+          30415,
+          13,
+          50715
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2380076217651367,
+        "compression_ratio": 1.1428571428571428,
+        "no_speech_prob": 0.01372286956757307,
+        "words": [
+          {
+            "word": " The",
+            "start": 0.0,
+            "end": 0.48,
+            "probability": 0.75244140625
+          },
+          {
+            "word": " reviewer",
+            "start": 0.48,
+            "end": 0.82,
+            "probability": 0.98095703125
+          },
+          {
+            "word": " can",
+            "start": 0.82,
+            "end": 1.2,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " update",
+            "start": 1.2,
+            "end": 1.48,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " the",
+            "start": 1.48,
+            "end": 2.04,
+            "probability": 0.96240234375
+          },
+          {
+            "word": " status",
+            "start": 2.04,
+            "end": 2.46,
+            "probability": 0.98779296875
+          },
+          {
+            "word": " here.",
+            "start": 2.46,
+            "end": 3.38,
+            "probability": 0.98046875
+          },
+          {
+            "word": " I'll",
+            "start": 3.82,
+            "end": 3.88,
+            "probability": 0.98046875
+          },
+          {
+            "word": " mark",
+            "start": 3.88,
+            "end": 4.08,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " this",
+            "start": 4.08,
+            "end": 4.4,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " item",
+            "start": 4.4,
+            "end": 4.66,
+            "probability": 0.990234375
+          },
+          {
+            "word": " resolved",
+            "start": 4.66,
+            "end": 5.1,
+            "probability": 0.6416015625
+          },
+          {
+            "word": " and",
+            "start": 5.1,
+            "end": 5.48,
+            "probability": 0.94873046875
+          },
+          {
+            "word": " save",
+            "start": 5.48,
+            "end": 5.54,
+            "probability": 0.99365234375
+          },
+          {
+            "word": " it",
+            "start": 5.54,
+            "end": 5.76,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " back",
+            "start": 5.76,
+            "end": 5.96,
+            "probability": 0.9921875
+          },
+          {
+            "word": " to",
+            "start": 5.96,
+            "end": 6.14,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " the",
+            "start": 6.14,
+            "end": 6.26,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " dashboard.",
+            "start": 6.26,
+            "end": 6.66,
+            "probability": 0.95361328125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "saved-comment",
+    "expected": "The updated status and comment now appear on the card, so the next reviewer can see the follow-up.",
+    "transcribed": " The updated status and comment now appear on the card so the next reviewer can see the follow-up.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.74,
+        "text": " The updated status and comment now appear on the card so the next reviewer can see the follow-up.",
+        "tokens": [
+          50363,
+          383,
+          6153,
+          3722,
+          290,
+          2912,
+          783,
+          1656,
+          319,
+          262,
+          2657,
+          523,
+          262,
+          1306,
+          37823,
+          460,
+          766,
+          262,
+          1061,
+          12,
+          929,
+          13,
+          50663
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2462554375330607,
+        "compression_ratio": 1.1547619047619047,
+        "no_speech_prob": 0.004065799992531538,
+        "words": [
+          {
+            "word": " The",
+            "start": 0.0,
+            "end": 0.5,
+            "probability": 0.8818359375
+          },
+          {
+            "word": " updated",
+            "start": 0.5,
+            "end": 0.78,
+            "probability": 0.9833984375
+          },
+          {
+            "word": " status",
+            "start": 0.78,
+            "end": 1.3,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " and",
+            "start": 1.3,
+            "end": 1.56,
+            "probability": 0.85400390625
+          },
+          {
+            "word": " comment",
+            "start": 1.56,
+            "end": 1.84,
+            "probability": 0.97705078125
+          },
+          {
+            "word": " now",
+            "start": 1.84,
+            "end": 2.08,
+            "probability": 0.9208984375
+          },
+          {
+            "word": " appear",
+            "start": 2.08,
+            "end": 2.32,
+            "probability": 0.955078125
+          },
+          {
+            "word": " on",
+            "start": 2.32,
+            "end": 2.5,
+            "probability": 0.98095703125
+          },
+          {
+            "word": " the",
+            "start": 2.5,
+            "end": 2.72,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " card",
+            "start": 2.72,
+            "end": 2.94,
+            "probability": 0.92431640625
+          },
+          {
+            "word": " so",
+            "start": 2.94,
+            "end": 3.18,
+            "probability": 0.484130859375
+          },
+          {
+            "word": " the",
+            "start": 3.18,
+            "end": 3.3,
+            "probability": 0.98681640625
+          },
+          {
+            "word": " next",
+            "start": 3.3,
+            "end": 3.44,
+            "probability": 0.99169921875
+          },
+          {
+            "word": " reviewer",
+            "start": 3.44,
+            "end": 3.8,
+            "probability": 0.9697265625
+          },
+          {
+            "word": " can",
+            "start": 3.8,
+            "end": 4.26,
+            "probability": 0.99658203125
+          },
+          {
+            "word": " see",
+            "start": 4.26,
+            "end": 4.6,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " the",
+            "start": 4.6,
+            "end": 5.34,
+            "probability": 0.97900390625
+          },
+          {
+            "word": " follow",
+            "start": 5.34,
+            "end": 5.58,
+            "probability": 0.904296875
+          },
+          {
+            "word": "-up.",
+            "start": 5.58,
+            "end": 5.74,
+            "probability": 0.8095703125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "email",
+    "expected": "Email creates a draft with the selected findings and review notes. The team can review the text here before sharing it.",
+    "transcribed": " Email creates a draft with the selected findings and review notes. The team can review the text here before sharing it.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 3.64,
+        "text": " Email creates a draft with the selected findings and review notes.",
+        "tokens": [
+          50363,
+          9570,
+          8075,
+          257,
+          4538,
+          351,
+          262,
+          6163,
+          6373,
+          290,
+          2423,
+          4710,
+          13,
+          50553
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2970720018659319,
+        "compression_ratio": 1.2268041237113403,
+        "no_speech_prob": 0.007152387872338295,
+        "words": [
+          {
+            "word": " Email",
+            "start": 0.0,
+            "end": 0.66,
+            "probability": 0.68603515625
+          },
+          {
+            "word": " creates",
+            "start": 0.66,
+            "end": 0.98,
+            "probability": 0.9765625
+          },
+          {
+            "word": " a",
+            "start": 0.98,
+            "end": 1.16,
+            "probability": 0.998046875
+          },
+          {
+            "word": " draft",
+            "start": 1.16,
+            "end": 1.44,
+            "probability": 0.9765625
+          },
+          {
+            "word": " with",
+            "start": 1.44,
+            "end": 1.72,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " the",
+            "start": 1.72,
+            "end": 1.84,
+            "probability": 0.8740234375
+          },
+          {
+            "word": " selected",
+            "start": 1.84,
+            "end": 2.12,
+            "probability": 0.98486328125
+          },
+          {
+            "word": " findings",
+            "start": 2.12,
+            "end": 2.54,
+            "probability": 0.8984375
+          },
+          {
+            "word": " and",
+            "start": 2.54,
+            "end": 2.98,
+            "probability": 0.9365234375
+          },
+          {
+            "word": " review",
+            "start": 2.98,
+            "end": 3.16,
+            "probability": 0.9921875
+          },
+          {
+            "word": " notes.",
+            "start": 3.16,
+            "end": 3.64,
+            "probability": 0.998046875
+          }
+        ]
+      },
+      {
+        "id": 1,
+        "seek": 0,
+        "start": 4.16,
+        "end": 6.84,
+        "text": " The team can review the text here before sharing it.",
+        "tokens": [
+          50553,
+          383,
+          1074,
+          460,
+          2423,
+          262,
+          2420,
+          994,
+          878,
+          7373,
+          340,
+          13,
+          50703
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2970720018659319,
+        "compression_ratio": 1.2268041237113403,
+        "no_speech_prob": 0.007152387872338295,
+        "words": [
+          {
+            "word": " The",
+            "start": 4.16,
+            "end": 4.18,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " team",
+            "start": 4.18,
+            "end": 4.3,
+            "probability": 0.98486328125
+          },
+          {
+            "word": " can",
+            "start": 4.3,
+            "end": 4.6,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " review",
+            "start": 4.6,
+            "end": 4.84,
+            "probability": 0.99609375
+          },
+          {
+            "word": " the",
+            "start": 4.84,
+            "end": 5.1,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " text",
+            "start": 5.1,
+            "end": 5.32,
+            "probability": 0.9814453125
+          },
+          {
+            "word": " here",
+            "start": 5.32,
+            "end": 5.54,
+            "probability": 0.96630859375
+          },
+          {
+            "word": " before",
+            "start": 5.54,
+            "end": 6.12,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " sharing",
+            "start": 6.12,
+            "end": 6.38,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " it.",
+            "start": 6.38,
+            "end": 6.84,
+            "probability": 0.98974609375
+          }
+        ]
+      }
+    ],
+    "regenerated": true
+  },
+  {
+    "id": "download",
+    "expected": "Download saves those findings as an editable Word memo.",
+    "transcribed": " Download saves those findings as an edit of Word memo.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 4.88,
+        "text": " Download saves those findings as an edit of Word memo.",
+        "tokens": [
+          50363,
+          10472,
+          16031,
+          883,
+          6373,
+          355,
+          281,
+          4370,
+          286,
+          9678,
+          16155,
+          13,
+          50613
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.5768307277134487,
+        "compression_ratio": 0.9,
+        "no_speech_prob": 0.032906293869018555,
+        "words": [
+          {
+            "word": " Download",
+            "start": 0.0,
+            "end": 0.68,
+            "probability": 0.460205078125
+          },
+          {
+            "word": " saves",
+            "start": 0.68,
+            "end": 1.0,
+            "probability": 0.693359375
+          },
+          {
+            "word": " those",
+            "start": 1.0,
+            "end": 1.32,
+            "probability": 0.9755859375
+          },
+          {
+            "word": " findings",
+            "start": 1.32,
+            "end": 1.78,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " as",
+            "start": 1.78,
+            "end": 2.64,
+            "probability": 0.9169921875
+          },
+          {
+            "word": " an",
+            "start": 2.64,
+            "end": 2.96,
+            "probability": 0.98828125
+          },
+          {
+            "word": " edit",
+            "start": 2.96,
+            "end": 3.02,
+            "probability": 0.7783203125
+          },
+          {
+            "word": " of",
+            "start": 3.02,
+            "end": 3.96,
+            "probability": 0.293212890625
+          },
+          {
+            "word": " Word",
+            "start": 3.96,
+            "end": 4.58,
+            "probability": 0.352294921875
+          },
+          {
+            "word": " memo.",
+            "start": 4.58,
+            "end": 4.88,
+            "probability": 0.515625
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "memo",
+    "expected": "Here's the exported memo, with the findings, source quotes, and the comment we just added.",
+    "transcribed": " Here's the export in memo with the findings, source quotes, and the comment we just added.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 6.62,
+        "text": " Here's the export in memo with the findings, source quotes, and the comment we just added.",
+        "tokens": [
+          50363,
+          3423,
+          338,
+          262,
+          10784,
+          287,
+          16155,
+          351,
+          262,
+          6373,
+          11,
+          2723,
+          13386,
+          11,
+          290,
+          262,
+          2912,
+          356,
+          655,
+          2087,
+          13,
+          50691
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.36694476915442426,
+        "compression_ratio": 1.0975609756097562,
+        "no_speech_prob": 0.0027040611021220684,
+        "words": [
+          {
+            "word": " Here's",
+            "start": 0.0,
+            "end": 0.48,
+            "probability": 0.87646484375
+          },
+          {
+            "word": " the",
+            "start": 0.48,
+            "end": 0.66,
+            "probability": 0.990234375
+          },
+          {
+            "word": " export",
+            "start": 0.66,
+            "end": 0.88,
+            "probability": 0.37744140625
+          },
+          {
+            "word": " in",
+            "start": 0.88,
+            "end": 1.06,
+            "probability": 0.360107421875
+          },
+          {
+            "word": " memo",
+            "start": 1.06,
+            "end": 1.48,
+            "probability": 0.791015625
+          },
+          {
+            "word": " with",
+            "start": 1.48,
+            "end": 2.3,
+            "probability": 0.95849609375
+          },
+          {
+            "word": " the",
+            "start": 2.3,
+            "end": 2.62,
+            "probability": 0.9736328125
+          },
+          {
+            "word": " findings,",
+            "start": 2.62,
+            "end": 3.04,
+            "probability": 0.87109375
+          },
+          {
+            "word": " source",
+            "start": 3.5,
+            "end": 3.72,
+            "probability": 0.94140625
+          },
+          {
+            "word": " quotes,",
+            "start": 3.72,
+            "end": 4.12,
+            "probability": 0.998046875
+          },
+          {
+            "word": " and",
+            "start": 4.42,
+            "end": 4.82,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " the",
+            "start": 4.82,
+            "end": 5.4,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " comment",
+            "start": 5.4,
+            "end": 5.72,
+            "probability": 0.98974609375
+          },
+          {
+            "word": " we",
+            "start": 5.72,
+            "end": 5.96,
+            "probability": 0.9931640625
+          },
+          {
+            "word": " just",
+            "start": 5.96,
+            "end": 6.2,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " added.",
+            "start": 6.2,
+            "end": 6.62,
+            "probability": 0.9970703125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "expected": "Previous checks keeps the review history in one place. I can open an earlier check and return to the current one.",
+    "transcribed": " Previous checks keeps the review history in one place I can open in earlier check and return to the current one",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.96,
+        "text": " Previous checks keeps the review history in one place I can open in earlier check and return to the current one",
+        "tokens": [
+          50363,
+          21801,
+          8794,
+          7622,
+          262,
+          2423,
+          2106,
+          287,
+          530,
+          1295,
+          314,
+          460,
+          1280,
+          287,
+          2961,
+          2198,
+          290,
+          1441,
+          284,
+          262,
+          1459,
+          530,
+          50661
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.18333053588867188,
+        "compression_ratio": 1.2613636363636365,
+        "no_speech_prob": 0.020949412137269974,
+        "words": [
+          {
+            "word": " Previous",
+            "start": 0.0,
+            "end": 0.64,
+            "probability": 0.6083984375
+          },
+          {
+            "word": " checks",
+            "start": 0.64,
+            "end": 1.0,
+            "probability": 0.56640625
+          },
+          {
+            "word": " keeps",
+            "start": 1.0,
+            "end": 1.4,
+            "probability": 0.95458984375
+          },
+          {
+            "word": " the",
+            "start": 1.4,
+            "end": 1.66,
+            "probability": 0.998046875
+          },
+          {
+            "word": " review",
+            "start": 1.66,
+            "end": 1.9,
+            "probability": 0.98583984375
+          },
+          {
+            "word": " history",
+            "start": 1.9,
+            "end": 2.42,
+            "probability": 0.99609375
+          },
+          {
+            "word": " in",
+            "start": 2.42,
+            "end": 2.66,
+            "probability": 0.9921875
+          },
+          {
+            "word": " one",
+            "start": 2.66,
+            "end": 2.9,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " place",
+            "start": 2.9,
+            "end": 3.28,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " I",
+            "start": 3.28,
+            "end": 3.46,
+            "probability": 0.469482421875
+          },
+          {
+            "word": " can",
+            "start": 3.46,
+            "end": 3.64,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " open",
+            "start": 3.64,
+            "end": 3.84,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " in",
+            "start": 3.84,
+            "end": 4.28,
+            "probability": 0.884765625
+          },
+          {
+            "word": " earlier",
+            "start": 4.28,
+            "end": 4.58,
+            "probability": 0.966796875
+          },
+          {
+            "word": " check",
+            "start": 4.58,
+            "end": 4.96,
+            "probability": 0.68701171875
+          },
+          {
+            "word": " and",
+            "start": 4.96,
+            "end": 5.08,
+            "probability": 0.95068359375
+          },
+          {
+            "word": " return",
+            "start": 5.08,
+            "end": 5.34,
+            "probability": 0.998046875
+          },
+          {
+            "word": " to",
+            "start": 5.34,
+            "end": 5.5,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " the",
+            "start": 5.5,
+            "end": 5.66,
+            "probability": 0.99853515625
+          },
+          {
+            "word": " current",
+            "start": 5.66,
+            "end": 5.84,
+            "probability": 0.998046875
+          },
+          {
+            "word": " one",
+            "start": 5.84,
+            "end": 6.1,
+            "probability": 0.99609375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ask",
+    "expected": "Finally, I can ask a question about these checks. I'll ask which two findings we should discuss with the client first.",
+    "transcribed": " Finally, I can ask a question about these checks. I'll ask which two findings we should discuss with the client first.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 6.84,
+        "text": " Finally, I can ask a question about these checks. I'll ask which two findings we should discuss with the client first.",
+        "tokens": [
+          50363,
+          9461,
+          11,
+          314,
+          460,
+          1265,
+          257,
+          1808,
+          546,
+          777,
+          8794,
+          13,
+          314,
+          1183,
+          1265,
+          543,
+          734,
+          6373,
+          356,
+          815,
+          2112,
+          351,
+          262,
+          5456,
+          717,
+          13,
+          50713
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.16751854760306223,
+        "compression_ratio": 1.1683168316831682,
+        "no_speech_prob": 0.011866200715303421,
+        "words": [
+          {
+            "word": " Finally,",
+            "start": 0.0,
+            "end": 0.6,
+            "probability": 0.92724609375
+          },
+          {
+            "word": " I",
+            "start": 0.76,
+            "end": 0.76,
+            "probability": 0.99267578125
+          },
+          {
+            "word": " can",
+            "start": 0.76,
+            "end": 0.92,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " ask",
+            "start": 0.92,
+            "end": 1.12,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " a",
+            "start": 1.12,
+            "end": 1.3,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " question",
+            "start": 1.3,
+            "end": 1.54,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " about",
+            "start": 1.54,
+            "end": 1.86,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " these",
+            "start": 1.86,
+            "end": 2.2,
+            "probability": 0.98779296875
+          },
+          {
+            "word": " checks.",
+            "start": 2.2,
+            "end": 2.82,
+            "probability": 0.97607421875
+          },
+          {
+            "word": " I'll",
+            "start": 3.24,
+            "end": 3.32,
+            "probability": 0.97509765625
+          },
+          {
+            "word": " ask",
+            "start": 3.32,
+            "end": 3.78,
+            "probability": 0.99609375
+          },
+          {
+            "word": " which",
+            "start": 3.78,
+            "end": 4.26,
+            "probability": 0.90771484375
+          },
+          {
+            "word": " two",
+            "start": 4.26,
+            "end": 4.58,
+            "probability": 0.9521484375
+          },
+          {
+            "word": " findings",
+            "start": 4.58,
+            "end": 4.86,
+            "probability": 0.9921875
+          },
+          {
+            "word": " we",
+            "start": 4.86,
+            "end": 5.12,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " should",
+            "start": 5.12,
+            "end": 5.3,
+            "probability": 0.99365234375
+          },
+          {
+            "word": " discuss",
+            "start": 5.3,
+            "end": 5.72,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " with",
+            "start": 5.72,
+            "end": 5.94,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " the",
+            "start": 5.94,
+            "end": 6.1,
+            "probability": 0.99169921875
+          },
+          {
+            "word": " client",
+            "start": 6.1,
+            "end": 6.36,
+            "probability": 0.99169921875
+          },
+          {
+            "word": " first.",
+            "start": 6.36,
+            "end": 6.84,
+            "probability": 0.9775390625
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "answer",
+    "expected": "The answer appears here alongside the findings, so we can keep working from the same review.",
+    "transcribed": " The answer appears here alongside the findings, so we can keep working from the same review.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 5.42,
+        "text": " The answer appears here alongside the findings, so we can keep working from the same review.",
+        "tokens": [
+          50363,
+          383,
+          3280,
+          3568,
+          994,
+          7848,
+          262,
+          6373,
+          11,
+          523,
+          356,
+          460,
+          1394,
+          1762,
+          422,
+          262,
+          976,
+          2423,
+          13,
+          50663
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.2245242709205264,
+        "compression_ratio": 1.15,
+        "no_speech_prob": 0.004110986832529306,
+        "words": [
+          {
+            "word": " The",
+            "start": 0.0,
+            "end": 0.46,
+            "probability": 0.8583984375
+          },
+          {
+            "word": " answer",
+            "start": 0.46,
+            "end": 0.6,
+            "probability": 0.99072265625
+          },
+          {
+            "word": " appears",
+            "start": 0.6,
+            "end": 0.96,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " here",
+            "start": 0.96,
+            "end": 1.52,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " alongside",
+            "start": 1.52,
+            "end": 1.94,
+            "probability": 0.91845703125
+          },
+          {
+            "word": " the",
+            "start": 1.94,
+            "end": 2.32,
+            "probability": 0.9921875
+          },
+          {
+            "word": " findings,",
+            "start": 2.32,
+            "end": 2.68,
+            "probability": 0.96923828125
+          },
+          {
+            "word": " so",
+            "start": 3.54,
+            "end": 3.56,
+            "probability": 0.99462890625
+          },
+          {
+            "word": " we",
+            "start": 3.56,
+            "end": 3.72,
+            "probability": 0.9921875
+          },
+          {
+            "word": " can",
+            "start": 3.72,
+            "end": 3.96,
+            "probability": 0.99169921875
+          },
+          {
+            "word": " keep",
+            "start": 3.96,
+            "end": 4.28,
+            "probability": 0.99365234375
+          },
+          {
+            "word": " working",
+            "start": 4.28,
+            "end": 4.56,
+            "probability": 0.99560546875
+          },
+          {
+            "word": " from",
+            "start": 4.56,
+            "end": 4.86,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " the",
+            "start": 4.86,
+            "end": 4.98,
+            "probability": 0.99609375
+          },
+          {
+            "word": " same",
+            "start": 4.98,
+            "end": 5.16,
+            "probability": 0.99755859375
+          },
+          {
+            "word": " review.",
+            "start": 5.16,
+            "end": 5.42,
+            "probability": 0.99658203125
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "closing",
+    "expected": "So that's Clarity: review the website, understand the issues, check the source, and keep the team's follow-up organized.",
+    "transcribed": " So that's clarity. Review the website, understand the issues, check the source, and keep the teams follow up organized.",
+    "segments": [
+      {
+        "id": 0,
+        "seek": 0,
+        "start": 0.0,
+        "end": 6.56,
+        "text": " So that's clarity. Review the website, understand the issues, check the source, and keep the teams follow up organized.",
+        "tokens": [
+          50363,
+          1406,
+          326,
+          338,
+          16287,
+          13,
+          6602,
+          262,
+          3052,
+          11,
+          1833,
+          262,
+          2428,
+          11,
+          2198,
+          262,
+          2723,
+          11,
+          290,
+          1394,
+          262,
+          3466,
+          1061,
+          510,
+          8389,
+          13,
+          50713
+        ],
+        "temperature": 0.0,
+        "avg_logprob": -0.30346175602504183,
+        "compression_ratio": 1.202020202020202,
+        "no_speech_prob": 0.0038113927002996206,
+        "words": [
+          {
+            "word": " So",
+            "start": 0.0,
+            "end": 0.3,
+            "probability": 0.7919921875
+          },
+          {
+            "word": " that's",
+            "start": 0.3,
+            "end": 0.58,
+            "probability": 0.91259765625
+          },
+          {
+            "word": " clarity.",
+            "start": 0.58,
+            "end": 1.0,
+            "probability": 0.74951171875
+          },
+          {
+            "word": " Review",
+            "start": 1.4,
+            "end": 1.52,
+            "probability": 0.951171875
+          },
+          {
+            "word": " the",
+            "start": 1.52,
+            "end": 1.74,
+            "probability": 0.99365234375
+          },
+          {
+            "word": " website,",
+            "start": 1.74,
+            "end": 2.06,
+            "probability": 0.9775390625
+          },
+          {
+            "word": " understand",
+            "start": 2.3,
+            "end": 2.48,
+            "probability": 0.98583984375
+          },
+          {
+            "word": " the",
+            "start": 2.48,
+            "end": 2.78,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " issues,",
+            "start": 2.78,
+            "end": 3.14,
+            "probability": 0.99609375
+          },
+          {
+            "word": " check",
+            "start": 3.26,
+            "end": 3.46,
+            "probability": 0.9912109375
+          },
+          {
+            "word": " the",
+            "start": 3.46,
+            "end": 3.72,
+            "probability": 0.9990234375
+          },
+          {
+            "word": " source,",
+            "start": 3.72,
+            "end": 4.08,
+            "probability": 0.9892578125
+          },
+          {
+            "word": " and",
+            "start": 4.62,
+            "end": 4.86,
+            "probability": 0.9951171875
+          },
+          {
+            "word": " keep",
+            "start": 4.86,
+            "end": 5.06,
+            "probability": 0.99609375
+          },
+          {
+            "word": " the",
+            "start": 5.06,
+            "end": 5.26,
+            "probability": 0.9970703125
+          },
+          {
+            "word": " teams",
+            "start": 5.26,
+            "end": 5.58,
+            "probability": 0.93212890625
+          },
+          {
+            "word": " follow",
+            "start": 5.58,
+            "end": 5.86,
+            "probability": 0.98876953125
+          },
+          {
+            "word": " up",
+            "start": 5.86,
+            "end": 6.18,
+            "probability": 0.734375
+          },
+          {
+            "word": " organized.",
+            "start": 6.18,
+            "end": 6.56,
+            "probability": 0.73095703125
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,297 @@
+{
+  "width": 1600,
+  "height": 900,
+  "clientUrl": "http://127.0.0.1:8765/c/59733b8174",
+  "rid": "dac9d6929f0f",
+  "raw": "presentation/walkthrough-v2/page@ed112a7fc6873787b60a2351bd5d3e19.webm",
+  "takes": [
+    {
+      "id": "intro",
+      "chapter": "Clarity",
+      "text": "Okay, so here's a demo of Clarity.",
+      "visual": "Clarity title card",
+      "start": 0.478,
+      "end": 2.709,
+      "screenshot": "01-intro.png"
+    },
+    {
+      "id": "purpose",
+      "chapter": "What Clarity does",
+      "text": "Clarity helps attorneys review a company's website, find potential legal issues, and organize what needs attention.",
+      "visual": "Highlight the three steps on the title card",
+      "start": 2.709,
+      "end": 4.908,
+      "screenshot": "02-purpose.png"
+    },
+    {
+      "id": "demo-company",
+      "chapter": "Our test website",
+      "text": "For testing, we built this demo website called Lanternway Health. It's a fictional digital health company offering online therapy and psychiatry.",
+      "visual": "Show Lanternway's name and service headline",
+      "start": 4.908,
+      "end": 9.224,
+      "screenshot": "03-demo-company.png"
+    },
+    {
+      "id": "demo-claim",
+      "chapter": "An example to review",
+      "text": "We added sample issues throughout the site. Here's one: the homepage says its program cuts anxiety symptoms by sixty percent in eight weeks.",
+      "visual": "Spotlight the exact sixty percent sentence",
+      "start": 9.224,
+      "end": 11.437,
+      "screenshot": "04-demo-claim.png"
+    },
+    {
+      "id": "demo-privacy",
+      "chapter": "Another example",
+      "text": "The privacy policy also says assessment answers can be shared with advertising partners. We'll see how Clarity flags that language.",
+      "visual": "Open Privacy Policy and spotlight the sharing paragraph",
+      "start": 11.437,
+      "end": 15.052,
+      "screenshot": "05-demo-privacy.png"
+    },
+    {
+      "id": "assessment",
+      "chapter": "Try the website",
+      "text": "The site works as a demo, too. Here, I can choose a care pathway and continue to the relevant page.",
+      "visual": "Select ADHD care and show the assessment result",
+      "start": 15.052,
+      "end": 20.86,
+      "screenshot": "06-assessment.png"
+    },
+    {
+      "id": "open-app",
+      "chapter": "Now, Clarity",
+      "text": "Now let's open Clarity and walk through a review.",
+      "visual": "Clarity start screen, with Get started highlighted",
+      "start": 20.86,
+      "end": 24.802,
+      "screenshot": "07-open-app.png"
+    },
+    {
+      "id": "demo-client",
+      "chapter": "Open the client",
+      "text": "This setup page gives us the test website's address and a dedicated demo client. I'll open that client here.",
+      "visual": "Highlight the public URL, then Open demo client",
+      "start": 24.803,
+      "end": 29.291,
+      "screenshot": "08-demo-client.png"
+    },
+    {
+      "id": "new-check",
+      "chapter": "Start a check",
+      "text": "On the client dashboard, this New check button starts a website review.",
+      "visual": "Highlight and click New check",
+      "start": 29.291,
+      "end": 32.339,
+      "screenshot": "09-new-check.png"
+    },
+    {
+      "id": "website-url",
+      "chapter": "Add the website",
+      "text": "I enter Lanternway's website address here, then click Start check.",
+      "visual": "Highlight the URL field, then the Start check button",
+      "start": 32.339,
+      "end": 45.69,
+      "screenshot": "10-website-url.png"
+    },
+    {
+      "id": "results",
+      "chapter": "The findings",
+      "text": "Once the check finishes, the findings appear here. Each card represents a potential issue for the attorney to review.",
+      "visual": "Show the completed dashboard and spotlight the finding cards",
+      "start": 45.691,
+      "end": 47.357,
+      "screenshot": "11-results.png"
+    },
+    {
+      "id": "severity",
+      "chapter": "Prioritize the issues",
+      "text": "The severity is at the top of each card. This advertising claim is marked Critical.",
+      "visual": "Zoom in on the first card's Critical label",
+      "start": 47.358,
+      "end": 49.574,
+      "screenshot": "12-severity.png"
+    },
+    {
+      "id": "quoted-language",
+      "chapter": "Read the source language",
+      "text": "And right underneath it, we can read the exact claim about reducing anxiety symptoms by sixty percent.",
+      "visual": "Spotlight the quoted language on that same card",
+      "start": 49.574,
+      "end": 51.798,
+      "screenshot": "13-quoted-language.png"
+    },
+    {
+      "id": "categories",
+      "chapter": "Group the findings",
+      "text": "By category groups the findings by subject, so we can review advertising, privacy, and the other areas together.",
+      "visual": "Click By category and show the category headings",
+      "start": 51.799,
+      "end": 55.507,
+      "screenshot": "14-categories.png"
+    },
+    {
+      "id": "critical-filter",
+      "chapter": "Focus the review",
+      "text": "We can also filter by severity. Selecting Critical narrows the dashboard to the highest-priority findings.",
+      "visual": "Show the Severity dropdown change to Critical and the filtered cards",
+      "start": 55.507,
+      "end": 59.358,
+      "screenshot": "15-critical-filter.png"
+    },
+    {
+      "id": "open-finding",
+      "chapter": "Open a finding",
+      "text": "Let's open the advertising finding and look at the detail behind it.",
+      "visual": "Click the advertising finding's title",
+      "start": 59.359,
+      "end": 62.819,
+      "screenshot": "16-open-finding.png"
+    },
+    {
+      "id": "source-paragraph",
+      "chapter": "The exact paragraph",
+      "text": "This Language section shows the source paragraph, with the flagged words highlighted.",
+      "visual": "Zoom into the Language section and highlighted quote",
+      "start": 62.819,
+      "end": 66.571,
+      "screenshot": "17-source-paragraph.png"
+    },
+    {
+      "id": "why",
+      "chapter": "Why it matters",
+      "text": "Below that, Why it matters explains the concern with the claim.",
+      "visual": "Spotlight the Why it matters paragraph",
+      "start": 66.575,
+      "end": 68.947,
+      "screenshot": "18-why.png"
+    },
+    {
+      "id": "suggested-fix",
+      "chapter": "A starting point for follow-up",
+      "text": "The suggested fix gives the reviewer a starting point for follow-up, and the authority section shows the checklist reference.",
+      "visual": "Highlight Suggested fix, then Authority",
+      "start": 68.947,
+      "end": 72.938,
+      "screenshot": "19-suggested-fix.png"
+    },
+    {
+      "id": "show-page",
+      "chapter": "See it on the page",
+      "text": "Show on page opens the captured website and highlights the same sentence in its original layout.",
+      "visual": "Click Show on page and zoom into the actual highlighted sentence",
+      "start": 72.938,
+      "end": 77.226,
+      "screenshot": "20-show-page.png"
+    },
+    {
+      "id": "page-list",
+      "chapter": "What was reviewed",
+      "text": "The list on the left shows the three pages in this check: the homepage, how it works, and the privacy policy.",
+      "visual": "Spotlight the three document links",
+      "start": 77.227,
+      "end": 79.607,
+      "screenshot": "21-page-list.png"
+    },
+    {
+      "id": "privacy-finding",
+      "chapter": "Follow the privacy issue",
+      "text": "If I open the privacy policy, I can see the advertising-partner language highlighted there as well.",
+      "visual": "Open the privacy page and show its actual source highlight",
+      "start": 79.608,
+      "end": 85.395,
+      "screenshot": "22-privacy-finding.png"
+    },
+    {
+      "id": "comment",
+      "chapter": "Add a follow-up",
+      "text": "Back on the advertising finding, I'll add a comment asking for the study supporting that sixty percent claim.",
+      "visual": "Type the comment, keeping the text field in view",
+      "start": 85.403,
+      "end": 93.792,
+      "screenshot": "23-comment.png"
+    },
+    {
+      "id": "status",
+      "chapter": "Track the review",
+      "text": "The reviewer can update the status here. I'll mark this item Resolved and save it back to the dashboard.",
+      "visual": "Highlight Resolved, click it, and save",
+      "start": 93.801,
+      "end": 99.264,
+      "screenshot": "24-status.png"
+    },
+    {
+      "id": "saved-comment",
+      "chapter": "Keep the team in sync",
+      "text": "The updated status and comment now appear on the card, so the next reviewer can see the follow-up.",
+      "visual": "Spotlight the saved status and comment",
+      "start": 99.264,
+      "end": 102.366,
+      "screenshot": "25-saved-comment.png"
+    },
+    {
+      "id": "email",
+      "chapter": "Prepare the email",
+      "text": "Email creates a draft with the selected findings and review notes. The team can review the text here before sharing it.",
+      "visual": "Click Email and spotlight the populated draft",
+      "start": 102.374,
+      "end": 110.736,
+      "screenshot": "26-email.png"
+    },
+    {
+      "id": "download",
+      "chapter": "Export the memo",
+      "text": "Download saves those findings as an editable Word memo.",
+      "visual": "Highlight Download, save the file, then show its contents",
+      "start": 110.737,
+      "end": 114.139,
+      "screenshot": "27-download.png"
+    },
+    {
+      "id": "memo",
+      "chapter": "The Word memo",
+      "text": "Here's the exported memo, with the findings, source quotes, and the comment we just added.",
+      "visual": "Show the actual generated DOCX contents in a readable document preview",
+      "start": 114.14,
+      "end": 117.15,
+      "screenshot": "28-memo.png"
+    },
+    {
+      "id": "history",
+      "chapter": "Return to an earlier check",
+      "text": "Previous checks keeps the review history in one place. I can open an earlier check and return to the current one.",
+      "visual": "Center the entire check history, then open the earlier and current checks",
+      "start": 117.151,
+      "end": 130.652,
+      "screenshot": "29-history.png"
+    },
+    {
+      "id": "ask",
+      "chapter": "Ask about the review",
+      "text": "Finally, I can ask a question about these checks. I'll ask which two findings we should discuss with the client first.",
+      "visual": "Spotlight the chat field while typing and click Send",
+      "start": 130.652,
+      "end": 144.02,
+      "screenshot": "30-ask.png"
+    },
+    {
+      "id": "answer",
+      "chapter": "Read the follow-up",
+      "text": "The answer appears here alongside the findings, so we can keep working from the same review.",
+      "visual": "Zoom into the actual Gemini response",
+      "start": 144.021,
+      "end": 146.349,
+      "screenshot": "31-answer.png"
+    },
+    {
+      "id": "closing",
+      "chapter": "That's Clarity",
+      "text": "So that's Clarity: review the website, understand the issues, check the source, and keep the team's follow-up organized.",
+      "visual": "Clean dashboard overview, then the Clarity closing card",
+      "start": 146.35,
+      "end": 149.357,
+      "screenshot": "32-closing.png"
+    }
+  ]
+}

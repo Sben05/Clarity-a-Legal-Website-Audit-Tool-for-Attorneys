@@ -1,0 +1,195 @@
+1
+00:00:02,709 --> 00:00:08,651
+This is Clarity, an attorney-assist tool for reviewing potential red flags in a digital health company.
+
+2
+00:00:08,651 --> 00:00:14,878
+In this walkthrough, we will review Lanternway Health, a fictional company with deliberately planted issues.
+
+3
+00:00:14,878 --> 00:00:18,021
+The website works, but it provides no medical services.
+
+4
+00:00:19,572 --> 00:00:26,071
+Lanternway has ordinary, linked pages for its services, pricing, clinicians, privacy policy, and terms.
+
+5
+00:00:26,071 --> 00:00:33,569
+Its marketing contains statements that a reviewer should examine, including this claimed reduction in anxiety symptoms.
+
+6
+00:00:33,569 --> 00:00:37,943
+These statements are sample review material, not real clinical claims.
+
+7
+00:00:39,495 --> 00:00:41,013
+The assessment also works.
+
+8
+00:00:41,013 --> 00:00:45,004
+We can choose a care pathway and continue to the relevant information.
+
+9
+00:00:45,004 --> 00:00:46,802
+This flow stays in the browser.
+
+10
+00:00:46,802 --> 00:00:51,243
+It does not submit health information, collect payment, or book an appointment.
+
+11
+00:00:52,795 --> 00:00:53,944
+Now we open Clarity.
+
+12
+00:00:53,944 --> 00:00:58,323
+Demo setup brings the fictional website and the recording steps into one place.
+
+13
+00:00:58,323 --> 00:01:06,095
+Opening the dedicated demo client keeps this walkthrough separate from other client work and pre-fills the website address for the next check.
+
+14
+00:01:07,647 --> 00:01:12,562
+From the client dashboard, choose New check and submit the public website address.
+
+15
+00:01:12,562 --> 00:01:17,417
+Clarity captures the site and reviews three key pages with its Generalist prompt.
+
+16
+00:01:17,417 --> 00:01:20,259
+Identical inputs may reuse saved model answers.
+
+17
+00:01:20,259 --> 00:01:24,878
+We are showing the actual review workflow, not a fabricated results animation.
+
+18
+00:01:26,429 --> 00:01:30,953
+The completed review presents potential issues as severity-ranked cards.
+
+19
+00:01:30,953 --> 00:01:37,771
+Each card includes the category, source page, model prompt that found it, quoted language, and review status.
+
+20
+00:01:37,771 --> 00:01:43,101
+These are preliminary findings for an attorney to assess, not final legal conclusions.
+
+21
+00:01:44,651 --> 00:01:49,390
+We can group findings by category or severity, then filter to the critical issues.
+
+22
+00:01:49,390 --> 00:01:52,017
+This helps the reviewer focus the discussion.
+
+23
+00:01:52,017 --> 00:01:59,154
+Clearing the filter returns the full set, and the same filtered selection is used when preparing an email draft or Word memo.
+
+24
+00:02:00,705 --> 00:02:09,097
+Opening a finding shows its exact source paragraph, why the checklist considers it relevant, a suggested fix, and the checklist authority.
+
+25
+00:02:09,097 --> 00:02:12,176
+Clarity checks model quotes against captured text.
+
+26
+00:02:12,176 --> 00:02:17,126
+The legal authorities still require attorney verification, as the interface notes.
+
+27
+00:02:18,677 --> 00:02:23,528
+Show on page takes us back to the captured website with the relevant words highlighted.
+
+28
+00:02:23,528 --> 00:02:27,938
+The original page layout helps an attorney understand the statement in context.
+
+29
+00:02:27,938 --> 00:02:31,852
+The side panel keeps the findings for this page alongside the evidence.
+
+30
+00:02:33,404 --> 00:02:39,791
+Back in the finding, we can record a concrete follow-up: request the study supporting the advertised outcome.
+
+31
+00:02:39,791 --> 00:02:44,146
+For this demonstration, we will mark the review item resolved and save it.
+
+32
+00:02:44,146 --> 00:02:49,372
+Changing this status records a decision; it does not edit or remediate the client website.
+
+33
+00:02:50,924 --> 00:02:56,023
+Email prepares a draft from the selected findings, including comments and statuses.
+
+34
+00:02:56,023 --> 00:02:59,909
+The attorney can review, copy, or open the draft in a mail app.
+
+35
+00:02:59,909 --> 00:03:02,519
+This demonstration does not send any email.
+
+36
+00:03:04,070 --> 00:03:07,691
+Download exports the currently visible findings as a Word document.
+
+37
+00:03:07,691 --> 00:03:11,738
+This gives the team an editable draft for its review and client discussion.
+
+38
+00:03:11,738 --> 00:03:16,744
+The memo remains preliminary and carries the same need for attorney judgment as the dashboard.
+
+39
+00:03:18,295 --> 00:03:24,338
+Previous checks preserves completed reviews, so we can open an earlier check and return to the current one.
+
+40
+00:03:24,338 --> 00:03:27,696
+The dashboard reports new and gone findings between checks.
+
+41
+00:03:27,696 --> 00:03:32,004
+A status update is separate from whether the underlying language has changed.
+
+42
+00:03:33,554 --> 00:03:37,904
+The question panel sends a follow-up to Gemini using the stored check data.
+
+43
+00:03:37,904 --> 00:03:41,167
+Here we ask for two findings to discuss with the client.
+
+44
+00:03:41,167 --> 00:03:43,113
+We will show the actual response.
+
+45
+00:03:43,113 --> 00:03:48,264
+Unlike browsing saved results, a new answer requires the model connection to be available.
+
+46
+00:03:49,816 --> 00:03:59,541
+That is the full workflow: open the fictional website, start a check, organize findings, inspect evidence, record attorney judgment, and prepare a deliverable.
+
+47
+00:03:59,541 --> 00:04:01,364
+Lanternway has a public link.
+
+48
+00:04:01,364 --> 00:04:07,259
+This recording uses the locally running Clarity app; its permanent hosted link is still pending.
+
+49
+00:04:07,259 --> 00:04:09,690
+The voiceover you heard was synthesized.

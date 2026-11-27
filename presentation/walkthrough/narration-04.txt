@@ -1,0 +1,1 @@
+Now we open Clarity. Demo setup brings the fictional website and the recording steps into one place. Opening the dedicated demo client keeps this walkthrough separate from other client work and pre-fills the website address for the next check.

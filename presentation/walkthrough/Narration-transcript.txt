@@ -1,0 +1,46 @@
+Synthetic voice: macOS Samantha. Browser actions and model responses are real.
+
+Meet Clarity
+This is Clarity, an attorney-assist tool for reviewing potential red flags in a digital health company. In this walkthrough, we will review Lanternway Health, a fictional company with deliberately planted issues. The website works, but it provides no medical services.
+
+The demo website
+Lanternway has ordinary, linked pages for its services, pricing, clinicians, privacy policy, and terms. Its marketing contains statements that a reviewer should examine, including this claimed reduction in anxiety symptoms. These statements are sample review material, not real clinical claims.
+
+Try the assessment
+The assessment also works. We can choose a care pathway and continue to the relevant information. This flow stays in the browser. It does not submit health information, collect payment, or book an appointment.
+
+Open Clarity
+Now we open Clarity. Demo setup brings the fictional website and the recording steps into one place. Opening the dedicated demo client keeps this walkthrough separate from other client work and pre-fills the website address for the next check.
+
+Start a website check
+From the client dashboard, choose New check and submit the public website address. Clarity captures the site and reviews three key pages with its Generalist prompt. Identical inputs may reuse saved model answers. We are showing the actual review workflow, not a fabricated results animation.
+
+Review the findings
+The completed review presents potential issues as severity-ranked cards. Each card includes the category, source page, model prompt that found it, quoted language, and review status. These are preliminary findings for an attorney to assess, not final legal conclusions.
+
+Organize the review
+We can group findings by category or severity, then filter to the critical issues. This helps the reviewer focus the discussion. Clearing the filter returns the full set, and the same filtered selection is used when preparing an email draft or Word memo.
+
+Inspect a finding
+Opening a finding shows its exact source paragraph, why the checklist considers it relevant, a suggested fix, and the checklist authority. Clarity checks model quotes against captured text. The legal authorities still require attorney verification, as the interface notes.
+
+Show the evidence
+Show on page takes us back to the captured website with the relevant words highlighted. The original page layout helps an attorney understand the statement in context. The side panel keeps the findings for this page alongside the evidence.
+
+Record attorney judgment
+Back in the finding, we can record a concrete follow-up: request the study supporting the advertised outcome. For this demonstration, we will mark the review item resolved and save it. Changing this status records a decision; it does not edit or remediate the client website.
+
+Prepare an email draft
+Email prepares a draft from the selected findings, including comments and statuses. The attorney can review, copy, or open the draft in a mail app. This demonstration does not send any email.
+
+Export a Word memo
+Download exports the currently visible findings as a Word document. This gives the team an editable draft for its review and client discussion. The memo remains preliminary and carries the same need for attorney judgment as the dashboard.
+
+Compare previous checks
+Previous checks preserves completed reviews, so we can open an earlier check and return to the current one. The dashboard reports new and gone findings between checks. A status update is separate from whether the underlying language has changed.
+
+Ask a follow-up
+The question panel sends a follow-up to Gemini using the stored check data. Here we ask for two findings to discuss with the client. We will show the actual response. Unlike browsing saved results, a new answer requires the model connection to be available.
+
+Ready for a team demo
+That is the full workflow: open the fictional website, start a check, organize findings, inspect evidence, record attorney judgment, and prepare a deliverable. Lanternway has a public link. This recording uses the locally running Clarity app; its permanent hosted link is still pending. The voiceover you heard was synthesized.

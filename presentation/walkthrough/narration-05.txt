@@ -1,0 +1,1 @@
+From the client dashboard, choose New check and submit the public website address. Clarity captures the site and reviews three key pages with its Generalist prompt. Identical inputs may reuse saved model answers. We are showing the actual review workflow, not a fabricated results animation.

@@ -1,0 +1,7 @@
+Clarity full walkthrough
+Duration: 252.0 seconds
+1440 × 1080 pixels; H.264 video; AAC audio
+15 seekable chapters; English subtitle track and companion SRT
+Synthetic narration: macOS Samantha
+Fictional company; actual browser interactions; real Gemini follow-up
+Recording uses locally running Clarity and the public Lanternway website.

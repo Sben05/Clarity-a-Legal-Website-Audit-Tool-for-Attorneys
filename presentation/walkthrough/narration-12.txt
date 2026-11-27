@@ -1,0 +1,1 @@
+Download exports the currently visible findings as a Word document. This gives the team an editable draft for its review and client discussion. The memo remains preliminary and carries the same need for attorney judgment as the dashboard.

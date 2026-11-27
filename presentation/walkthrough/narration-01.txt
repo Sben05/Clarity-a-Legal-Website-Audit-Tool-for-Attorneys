@@ -1,0 +1,1 @@
+This is Clarity, an attorney-assist tool for reviewing potential red flags in a digital health company. In this walkthrough, we will review Lanternway Health, a fictional company with deliberately planted issues. The website works, but it provides no medical services.

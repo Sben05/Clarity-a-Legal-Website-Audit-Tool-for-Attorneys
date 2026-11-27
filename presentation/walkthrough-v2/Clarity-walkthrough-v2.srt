@@ -1,0 +1,227 @@
+1
+00:00:00,000 --> 00:00:03,360
+Okay, so here's a demo of Clarity.
+
+2
+00:00:03,910 --> 00:00:08,761
+Clarity helps attorneys review a company's website, find potential legal
+
+3
+00:00:08,761 --> 00:00:11,590
+issues, and organize what needs attention.
+
+4
+00:00:12,140 --> 00:00:16,020
+For testing, we built this demo website called Lanternway Health. It's a
+
+5
+00:00:16,020 --> 00:00:19,900
+fictional digital health company offering online therapy and psychiatry.
+
+6
+00:00:20,450 --> 00:00:24,525
+We added sample issues throughout the site. Here's one: the homepage says
+
+7
+00:00:24,525 --> 00:00:28,210
+its program cuts anxiety symptoms by sixty percent in eight weeks.
+
+8
+00:00:28,760 --> 00:00:32,618
+The privacy policy also says assessment answers can be shared with
+
+9
+00:00:32,618 --> 00:00:36,360
+advertising partners. We'll see how Clarity flags that language.
+
+10
+00:00:36,910 --> 00:00:40,907
+The site works as a demo, too. Here, I can choose a care pathway and
+
+11
+00:00:40,907 --> 00:00:42,670
+continue to the relevant page.
+
+12
+00:00:43,220 --> 00:00:45,940
+Now let's open Clarity and walk through a review.
+
+13
+00:00:46,490 --> 00:00:51,658
+This setup page gives us the test website's address and a dedicated demo
+
+14
+00:00:51,658 --> 00:00:54,170
+client. I'll open that client here.
+
+15
+00:00:54,720 --> 00:00:58,640
+On the client dashboard, this New check button starts a website review.
+
+16
+00:00:59,190 --> 00:01:04,230
+I enter Lanternway's website address here, then click Start check.
+
+17
+00:01:04,780 --> 00:01:09,563
+Once the check finishes, the findings appear here. Each card represents a
+
+18
+00:01:09,563 --> 00:01:12,380
+potential issue for the attorney to review.
+
+19
+00:01:12,930 --> 00:01:18,485
+The severity is at the top of each card. This advertising claim is marked
+
+20
+00:01:18,485 --> 00:01:19,170
+Critical.
+
+21
+00:01:19,720 --> 00:01:24,591
+And right underneath it, we can read the exact claim about reducing anxiety
+
+22
+00:01:24,591 --> 00:01:26,280
+symptoms by sixty percent.
+
+23
+00:01:26,830 --> 00:01:31,513
+By category groups the findings by subject, so we can review advertising,
+
+24
+00:01:31,513 --> 00:01:33,950
+privacy, and the other areas together.
+
+25
+00:01:34,500 --> 00:01:39,014
+We can also filter by severity. Selecting Critical narrows the dashboard to
+
+26
+00:01:39,014 --> 00:01:40,820
+the highest-priority findings.
+
+27
+00:01:41,370 --> 00:01:46,330
+Let's open the advertising finding and look at the detail behind it.
+
+28
+00:01:46,880 --> 00:01:51,886
+This Language section shows the source paragraph, with the flagged words
+
+29
+00:01:51,886 --> 00:01:52,720
+highlighted.
+
+30
+00:01:53,270 --> 00:01:58,070
+Below that, Why it matters explains the concern with the claim.
+
+31
+00:01:58,620 --> 00:02:03,278
+The suggested fix gives the reviewer a starting point for follow-up, and the
+
+32
+00:02:03,278 --> 00:02:06,220
+authority section shows the checklist reference.
+
+33
+00:02:06,770 --> 00:02:11,696
+Show on page opens the captured website and highlights the same sentence in
+
+34
+00:02:11,696 --> 00:02:13,010
+its original layout.
+
+35
+00:02:13,560 --> 00:02:18,838
+The list on the left shows the three pages in this check: the homepage, how
+
+36
+00:02:18,838 --> 00:02:21,160
+it works, and the privacy policy.
+
+37
+00:02:21,710 --> 00:02:26,882
+If I open the privacy policy, I can see the advertising-partner language
+
+38
+00:02:26,882 --> 00:02:28,750
+highlighted there as well.
+
+39
+00:02:29,300 --> 00:02:33,887
+Back on the advertising finding, I'll add a comment asking for the study
+
+40
+00:02:33,887 --> 00:02:36,180
+supporting that sixty percent claim.
+
+41
+00:02:36,730 --> 00:02:42,003
+The reviewer can update the status here. I'll mark this item Resolved and
+
+42
+00:02:42,003 --> 00:02:44,170
+save it back to the dashboard.
+
+43
+00:02:44,720 --> 00:02:49,174
+The updated status and comment now appear on the card, so the next reviewer
+
+44
+00:02:49,174 --> 00:02:50,480
+can see the follow-up.
+
+45
+00:02:51,030 --> 00:02:55,454
+Email creates a draft with the selected findings and review notes. The team
+
+46
+00:02:55,454 --> 00:02:57,990
+can review the text here before sharing it.
+
+47
+00:02:58,540 --> 00:03:04,140
+Download saves those findings as an editable Word memo.
+
+48
+00:03:04,690 --> 00:03:11,094
+Here's the exported memo, with the findings, source quotes, and the comment
+
+49
+00:03:11,094 --> 00:03:12,290
+we just added.
+
+50
+00:03:12,840 --> 00:03:17,834
+Previous checks keeps the review history in one place. I can open an earlier
+
+51
+00:03:17,834 --> 00:03:20,200
+check and return to the current one.
+
+52
+00:03:20,750 --> 00:03:24,935
+Finally, I can ask a question about these checks. I'll ask which two
+
+53
+00:03:24,935 --> 00:03:27,950
+findings we should discuss with the client first.
+
+54
+00:03:28,500 --> 00:03:33,445
+The answer appears here alongside the findings, so we can keep working from
+
+55
+00:03:33,445 --> 00:03:34,500
+the same review.
+
+56
+00:03:35,050 --> 00:03:39,298
+So that's Clarity: review the website, understand the issues, check the
+
+57
+00:03:39,298 --> 00:03:42,170
+source, and keep the team's follow-up organized.

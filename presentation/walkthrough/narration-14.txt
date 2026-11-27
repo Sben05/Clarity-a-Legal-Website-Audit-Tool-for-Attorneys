@@ -1,0 +1,1 @@
+The question panel sends a follow-up to Gemini using the stored check data. Here we ask for two findings to discuss with the client. We will show the actual response. Unlike browsing saved results, a new answer requires the model connection to be available.

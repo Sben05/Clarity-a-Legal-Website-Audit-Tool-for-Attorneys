@@ -1,0 +1,127 @@
+{
+  "started": 1795755683064,
+  "clientUrl": "http://127.0.0.1:8765/c/59733b8174",
+  "rid": "1d6bd7b838b9",
+  "timeline": [
+    {
+      "index": 0,
+      "start": 2.709,
+      "title": "Meet Clarity",
+      "text": "This is Clarity, an attorney-assist tool for reviewing potential red flags in a digital health company. In this walkthrough, we will review Lanternway Health, a fictional company with deliberately planted issues. The website works, but it provides no medical services.",
+      "audio": "presentation/walkthrough/narration-01.wav",
+      "duration": 15.311833333333333
+    },
+    {
+      "index": 1,
+      "start": 19.572,
+      "title": "The demo website",
+      "text": "Lanternway has ordinary, linked pages for its services, pricing, clinicians, privacy policy, and terms. Its marketing contains statements that a reviewer should examine, including this claimed reduction in anxiety symptoms. These statements are sample review material, not real clinical claims.",
+      "audio": "presentation/walkthrough/narration-02.wav",
+      "duration": 18.371083333333335
+    },
+    {
+      "index": 2,
+      "start": 39.495,
+      "title": "Try the assessment",
+      "text": "The assessment also works. We can choose a care pathway and continue to the relevant information. This flow stays in the browser. It does not submit health information, collect payment, or book an appointment.",
+      "audio": "presentation/walkthrough/narration-03.wav",
+      "duration": 11.747833333333332
+    },
+    {
+      "index": 3,
+      "start": 52.795,
+      "title": "Open Clarity",
+      "text": "Now we open Clarity. Demo setup brings the fictional website and the recording steps into one place. Opening the dedicated demo client keeps this walkthrough separate from other client work and pre-fills the website address for the next check.",
+      "audio": "presentation/walkthrough/narration-04.wav",
+      "duration": 13.300041666666667
+    },
+    {
+      "index": 4,
+      "start": 67.647,
+      "title": "Start a website check",
+      "text": "From the client dashboard, choose New check and submit the public website address. Clarity captures the site and reviews three key pages with its Generalist prompt. Identical inputs may reuse saved model answers. We are showing the actual review workflow, not a fabricated results animation.",
+      "audio": "presentation/walkthrough/narration-05.wav",
+      "duration": 17.230625
+    },
+    {
+      "index": 5,
+      "start": 86.429,
+      "title": "Review the findings",
+      "text": "The completed review presents potential issues as severity-ranked cards. Each card includes the category, source page, model prompt that found it, quoted language, and review status. These are preliminary findings for an attorney to assess, not final legal conclusions.",
+      "audio": "presentation/walkthrough/narration-06.wav",
+      "duration": 16.672375
+    },
+    {
+      "index": 6,
+      "start": 104.651,
+      "title": "Organize the review",
+      "text": "We can group findings by category or severity, then filter to the critical issues. This helps the reviewer focus the discussion. Clearing the filter returns the full set, and the same filtered selection is used when preparing an email draft or Word memo.",
+      "audio": "presentation/walkthrough/narration-07.wav",
+      "duration": 14.503166666666667
+    },
+    {
+      "index": 7,
+      "start": 120.705,
+      "title": "Inspect a finding",
+      "text": "Opening a finding shows its exact source paragraph, why the checklist considers it relevant, a suggested fix, and the checklist authority. Clarity checks model quotes against captured text. The legal authorities still require attorney verification, as the interface notes.",
+      "audio": "presentation/walkthrough/narration-08.wav",
+      "duration": 16.421375
+    },
+    {
+      "index": 8,
+      "start": 138.677,
+      "title": "Show the evidence",
+      "text": "Show on page takes us back to the captured website with the relevant words highlighted. The original page layout helps an attorney understand the statement in context. The side panel keeps the findings for this page alongside the evidence.",
+      "audio": "presentation/walkthrough/narration-09.wav",
+      "duration": 13.175458333333333
+    },
+    {
+      "index": 9,
+      "start": 153.404,
+      "title": "Record attorney judgment",
+      "text": "Back in the finding, we can record a concrete follow-up: request the study supporting the advertised outcome. For this demonstration, we will mark the review item resolved and save it. Changing this status records a decision; it does not edit or remediate the client website.",
+      "audio": "presentation/walkthrough/narration-10.wav",
+      "duration": 15.967958333333334
+    },
+    {
+      "index": 10,
+      "start": 170.924,
+      "title": "Prepare an email draft",
+      "text": "Email prepares a draft from the selected findings, including comments and statuses. The attorney can review, copy, or open the draft in a mail app. This demonstration does not send any email.",
+      "audio": "presentation/walkthrough/narration-11.wav",
+      "duration": 11.594916666666666
+    },
+    {
+      "index": 11,
+      "start": 184.07,
+      "title": "Export a Word memo",
+      "text": "Download exports the currently visible findings as a Word document. This gives the team an editable draft for its review and client discussion. The memo remains preliminary and carries the same need for attorney judgment as the dashboard.",
+      "audio": "presentation/walkthrough/narration-12.wav",
+      "duration": 12.673916666666667
+    },
+    {
+      "index": 12,
+      "start": 198.295,
+      "title": "Compare previous checks",
+      "text": "Previous checks preserves completed reviews, so we can open an earlier check and return to the current one. The dashboard reports new and gone findings between checks. A status update is separate from whether the underlying language has changed.",
+      "audio": "presentation/walkthrough/narration-13.wav",
+      "duration": 13.709416666666666
+    },
+    {
+      "index": 13,
+      "start": 213.554,
+      "title": "Ask a follow-up",
+      "text": "The question panel sends a follow-up to Gemini using the stored check data. Here we ask for two findings to discuss with the client. We will show the actual response. Unlike browsing saved results, a new answer requires the model connection to be available.",
+      "audio": "presentation/walkthrough/narration-14.wav",
+      "duration": 14.710291666666667
+    },
+    {
+      "index": 14,
+      "start": 229.816,
+      "title": "Ready for a team demo",
+      "text": "That is the full workflow: open the fictional website, start a check, organize findings, inspect evidence, record attorney judgment, and prepare a deliverable. Lanternway has a public link. This recording uses the locally running Clarity app; its permanent hosted link is still pending. The voiceover you heard was synthesized.",
+      "audio": "presentation/walkthrough/narration-15.wav",
+      "duration": 19.874458333333333
+    }
+  ]
+}

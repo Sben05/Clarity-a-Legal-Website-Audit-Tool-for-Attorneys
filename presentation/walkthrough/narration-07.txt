@@ -1,0 +1,1 @@
+We can group findings by category or severity, then filter to the critical issues. This helps the reviewer focus the discussion. Clearing the filter returns the full set, and the same filtered selection is used when preparing an email draft or Word memo.

@@ -1,0 +1,1 @@
+Email prepares a draft from the selected findings, including comments and statuses. The attorney can review, copy, or open the draft in a mail app. This demonstration does not send any email.

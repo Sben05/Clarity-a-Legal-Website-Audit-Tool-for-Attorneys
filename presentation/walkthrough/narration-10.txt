@@ -1,0 +1,1 @@
+Back in the finding, we can record a concrete follow-up: request the study supporting the advertised outcome. For this demonstration, we will mark the review item resolved and save it. Changing this status records a decision; it does not edit or remediate the client website.
