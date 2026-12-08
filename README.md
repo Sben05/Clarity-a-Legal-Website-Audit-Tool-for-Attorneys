@@ -1,53 +1,64 @@
-<h1 align="center">Clarity</h1>
+<div align="center">
 
-<p align="center"><b>Red Flag Review of Digital Health Websites</b></p>
+<br>
 
-<p align="center">Technical and user documentation for an attorney-assist tool built for the<br>
-Wilson Sonsini Digital Health red flag compliance project</p>
+<sub>P R O J E C T &nbsp; D O C U M E N T A T I O N</sub>
 
-<p align="center">Northwestern Pritzker School of Law Innovation Lab · Fall 2026 · Version 1.0, December 7, 2026</p>
+# Clarity
 
-<p align="center"><sub><i>Prepared by Shreeniket Bendre</i></sub></p>
+*Red Flag Review of Digital Health Websites*
 
-<p align="center"><a href="docs/Clarity-Documentation.pdf">Download this documentation as a PDF</a></p>
+<br>
+
+Technical and user documentation for an attorney-assist tool<br>
+built for the Wilson Sonsini Digital Health red flag compliance project
+
+<br>
+
+**Northwestern Pritzker School of Law Innovation Lab**<br>
+Fall 2026
+
+Version 1.0, December 7, 2026
+
+<sub><i>Prepared by Shreeniket Bendre</i></sub>
+
+<br>
+
+[PDF version](docs/Clarity-Documentation.pdf) &nbsp;·&nbsp; [Installation](#4-installation-and-setup) &nbsp;·&nbsp; [Contact](https://github.com/Sben05)
+
+<br>
+
+</div>
 
 ---
 
-**Quick start**
+## Table of Contents
 
-```bash
-git clone https://github.com/Sben05/LegalWebsiteAuditerforWilsonSonsini.git
-cd LegalWebsiteAuditerforWilsonSonsini
-python3 app.py
-```
+| No. | Section |
+|:---:|---|
+|  | [About This Document](#about-this-document) |
+| 1 | [Executive Summary](#1-executive-summary) |
+| 2 | [Background and Goals](#2-background-and-goals) |
+| 3 | [System Overview](#3-system-overview) |
+| 4 | [Installation and Setup](#4-installation-and-setup) |
+| 5 | [User Guide](#5-user-guide) |
+| 6 | [How a Review Works](#6-how-a-review-works) |
+| 7 | [The Legal Knowledge Base](#7-the-legal-knowledge-base) |
+| 8 | [Research Inventory and Review Framework](#8-research-inventory-and-review-framework) |
+| 9 | [Data and Storage](#9-data-and-storage) |
+| 10 | [Security and Privacy](#10-security-and-privacy) |
+| 11 | [Testing and Validation](#11-testing-and-validation) |
+| 12 | [Deployment and Operations](#12-deployment-and-operations) |
+| 13 | [Demonstration Materials](#13-demonstration-materials) |
+| 14 | [Development History](#14-development-history) |
+| 15 | [Limits and Known Issues](#15-limits-and-known-issues) |
+| 16 | [Maintaining and Extending](#16-maintaining-and-extending) |
+| A | [Routes](#appendix-a-routes) |
+| B | [Module Reference](#appendix-b-module-reference) |
+| C | [Repository Map](#appendix-c-repository-map) |
+| D | [Glossary](#appendix-d-glossary) |
 
-Python 3.10 or later, nothing to install. Add a Gemini API key in Settings, create a client and press Start check. Details are in [Section 4](#4-installation-and-setup).
-
-## Contents
-
-- [About this document](#about-this-document)
-- [1. Executive summary](#1-executive-summary)
-- [2. Background and goals](#2-background-and-goals)
-- [3. System overview](#3-system-overview)
-- [4. Installation and setup](#4-installation-and-setup)
-- [5. User guide](#5-user-guide)
-- [6. How a review works](#6-how-a-review-works)
-- [7. The legal knowledge base](#7-the-legal-knowledge-base)
-- [8. Research inventory and review framework](#8-research-inventory-and-review-framework)
-- [9. Data and storage](#9-data-and-storage)
-- [10. Security and privacy](#10-security-and-privacy)
-- [11. Testing and validation](#11-testing-and-validation)
-- [12. Deployment and operations](#12-deployment-and-operations)
-- [13. Demonstration materials](#13-demonstration-materials)
-- [14. Development history](#14-development-history)
-- [15. Limits and known issues](#15-limits-and-known-issues)
-- [16. Maintaining and extending](#16-maintaining-and-extending)
-- [Appendix A. Routes](#appendix-a-routes)
-- [Appendix B. Module reference](#appendix-b-module-reference)
-- [Appendix C. Repository map](#appendix-c-repository-map)
-- [Appendix D. Glossary](#appendix-d-glossary)
-
-## About this document
+## About This Document
 
 This document describes Clarity, a tool that reads a digital health company's public website and produces a list of passages for attorney review, each tied to an issue on a legal checklist. It is written for three readers: attorneys who will use the tool, engineers who will run or change it, and reviewers who need to judge what it does and how far its results can be trusted.
 
@@ -68,7 +79,11 @@ Counts in this document (checklist items, questions, agents, tests) were read fr
 
 > **Use of output.** Clarity produces leads for a lawyer to check. Its output is a first-pass draft. Every finding, citation and severity must be reviewed by a qualified attorney before it is relied on or shared.
 
-## 1. Executive summary
+<br>
+
+---
+
+## 1. Executive Summary
 
 A red flag review of a digital health company reads the company's website, marketing, contracts and entity documents and lists the legal risks a regulatory lawyer would raise: unsupported health claims, privacy statements that conflict with practice, telehealth and prescribing issues, fee-splitting and referral arrangements, AI that is presented as a clinician, and many more. Done by hand, the reading alone takes attorneys days to weeks.
 
@@ -101,7 +116,11 @@ The attorney then does the legal work: opens each finding, sees the quote highli
 | Hosted demo | Ran on Railway in November 2026; taken down in December 2026. |
 | Handoff changes | Silent use of saved results was removed: a check that cannot reach Gemini now fails visibly. A real-company example and firm brand files were removed from the public code. |
 
-## 2. Background and goals
+<br>
+
+---
+
+## 2. Background and Goals
 
 ### 2.1 The red flag review
 
@@ -142,7 +161,11 @@ Feedback on an earlier version (Section 14) added four expectations that shaped 
 | Questions answerable from website text | Tracker execution, cookie banners, accessibility testing |
 | Uploaded contracts and entity documents for the five test companies | Contract review for real clients (supported by the code, not validated) |
 
-## 3. System overview
+<br>
+
+---
+
+## 3. System Overview
 
 Clarity is one Python program, `app.py`, which serves web pages to the attorney's browser and calls a set of modules in the `redflag/` package to capture websites, run reviews and produce exports. All state is kept in JSON files under `data/`. The only outside services are the client's website, which is fetched once per check, and the Gemini API.
 
@@ -215,7 +238,11 @@ flowchart LR
 | Threads for background work | Capture and model calls run while the attorney keeps working; a lock per check prevents conflicting writes. |
 | Gemini through plain HTTPS | No SDK to install. Requests use JSON output with a fixed schema and temperature 0. |
 
-## 4. Installation and setup
+<br>
+
+---
+
+## 4. Installation and Setup
 
 ### 4.1 Requirements
 
@@ -279,7 +306,11 @@ To remove a client's data, delete the client in the app, or delete its check fol
 | Port already in use | Another copy is running. The app tries the next ports automatically; read the address it prints. |
 | Chat says Gemini did not answer | The model was unavailable. Ask again; nothing is substituted. |
 
-## 5. User guide
+<br>
+
+---
+
+## 5. User Guide
 
 This section walks through every screen in the order an attorney meets them. Screenshots show fictional companies. Some were captured during development on the dates given and differ slightly from the final layout.
 
@@ -327,12 +358,12 @@ When the check is done, the client page shows a dashboard: one box per finding. 
 
 Each box shows the severity with its color, the status, the checklist question or issue title, the result type, the category, the agent that found it, the page and the quoted language. Buttons open the finding, show it on the page, start an email for that finding, resolve it, or add a comment. **Email** and **Download** at the top act on every finding currently shown, so filters choose what goes into an export.
 
-|   | Severity | Color | Typical use |
-|---|---|---|---|
-| 🟥 | Critical | Red | The most serious issues on the legacy checklist. |
-| 🟧 | High, Major | Orange | Serious issues for early review. Most inventory questions default to High. |
-| 🟩 | Moderate, Minor | Green | Lower-priority issues. |
-| 🟦 | Informational | Blue | Information requests: open questions for the client. |
+| Severity | Color | Typical use |
+|---|---|---|
+| Critical | Red | The most serious issues on the legacy checklist. |
+| High, Major | Orange | Serious issues for early review. Most inventory questions default to High. |
+| Moderate, Minor | Green | Lower-priority issues. |
+| Informational | Blue | Information requests: open questions for the client. |
 
 <p align="center"><img src="presentation/all-categories.png" alt="Figure 6. The By category view." width="760"></p>
 
@@ -426,7 +457,11 @@ Settings holds the API key, model and parallel requests (Section 4.3). On a host
 7. Filter to the findings to send and use Download for a memo, or Email for a draft with attachments.
 8. After the company changes its site, run a new check and use Previous checks and the chat panel to see what changed.
 
-## 6. How a review works
+<br>
+
+---
+
+## 6. How a Review Works
 
 This section follows a website check through the code. The same steps apply to uploaded documents, except that capture is replaced by reading the uploaded files.
 
@@ -536,7 +571,11 @@ When all tasks finish, findings are merged and de-duplicated by document, checkl
 
 Results from earlier checks or saved files are never shown in place of a failed run.
 
-## 7. The legal knowledge base
+<br>
+
+---
+
+## 7. The Legal Knowledge Base
 
 ### 7.1 Checklist structure
 
@@ -621,7 +660,11 @@ Web and Docs give the number of checklist items each agent owns for each part.
 
 The checklist sets `CITATIONS_CHECKED = False`. Authority text was drafted from public sources and has not been confirmed by an attorney. The research inventory describes its authorities as leads that require legal verification. Attorneys should check every citation before relying on a memo.
 
-## 8. Research inventory and review framework
+<br>
+
+---
+
+## 8. Research Inventory and Review Framework
 
 ### 8.1 Source and status
 
@@ -689,7 +732,11 @@ Prompts for inventory questions begin with guardrails that keep the model within
 
 Each website check saves the framework it used and its page inventory. The coverage report for a check lists every question with how it was handled: reviewed from text, client follow-up, or Not assessed. Text questions are sent in focused passes that keep each practice area's questions together, up to 45 questions per pass.
 
-## 9. Data and storage
+<br>
+
+---
+
+## 9. Data and Storage
 
 All data is stored as JSON in the data folder (Section 4.4). This section lists the fields, so the files can be read, audited or migrated.
 
@@ -755,7 +802,11 @@ Every write goes to a temporary file that is then renamed over the old one, so a
 
 Clarity never deletes checks on its own. Deleting a client removes it from the client list. Captured pages, saved model answers and checks stay in the data folder until removed. Firms should apply their own retention policy to that folder.
 
-## 10. Security and privacy
+<br>
+
+---
+
+## 10. Security and Privacy
 
 ### 10.1 Access
 
@@ -793,7 +844,11 @@ The text of every captured page or uploaded document in a check is sent to the G
 4. Have an attorney confirm the checklist citations.
 5. Review changes to prompts and rules like any other change to legal content.
 
-## 11. Testing and validation
+<br>
+
+---
+
+## 11. Testing and Validation
 
 ### 11.1 Automated tests
 
@@ -868,7 +923,11 @@ The fictional Lanternway website (Section 13) was used for live rehearsals. Thes
 - Rehearsal counts describe single runs and are not estimates of precision or recall.
 - Model answers can change between model versions; cached answers make re-runs repeatable only for the same model and prompt.
 
-## 12. Deployment and operations
+<br>
+
+---
+
+## 12. Deployment and Operations
 
 > **Hosted demo.** The hosted demo was taken down in December 2026. For a demonstration or to have it hosted again, contact Shreeniket Bendre ([github.com/Sben05](https://github.com/Sben05)).
 
@@ -933,7 +992,11 @@ The preflight captures the fictional site and confirms the logo, every planted p
 | Upgrade | Pull the new code and restart. Data files are read as they are; old checks keep their copied checklist items. |
 | Take down | Stop the service and delete its volume. Delete or rotate the Gemini key. |
 
-## 13. Demonstration materials
+<br>
+
+---
+
+## 13. Demonstration Materials
 
 ### 13.1 Lanternway fictional website
 
@@ -958,7 +1021,11 @@ The preflight captures the fictional site and confirms the logo, every planted p
 
 The exported memos carry the line "Privileged and confidential" because that is the memo template. They describe fictional companies only.
 
-## 14. Development history
+<br>
+
+---
+
+## 14. Development History
 
 ### 14.1 First version: Clarity prototype
 
@@ -1012,6 +1079,7 @@ Later work added the website capture, client records, previous-check comparison,
 | Dec 07, 2026 | Add project documentation PDF |
 | Dec 08, 2026 | Restyle documentation PDF in a formal layout |
 | Dec 08, 2026 | Expand project documentation PDF |
+| Dec 08, 2026 | Make the README the full project documentation |
 
 ### 14.4 Changes at handoff
 
@@ -1020,7 +1088,11 @@ Later work added the website capture, client records, previous-check comparison,
 - Removed Wilson Sonsini brand image files from the public code; the start page uses plain text.
 - Took down the hosted demo and removed its links.
 
-## 15. Limits and known issues
+<br>
+
+---
+
+## 15. Limits and Known Issues
 
 ### 15.1 Legal content
 
@@ -1055,7 +1127,11 @@ Later work added the website capture, client records, previous-check comparison,
 - No automatic data retention or deletion.
 - Document contents are sent to Google's Gemini API.
 
-## 16. Maintaining and extending
+<br>
+
+---
+
+## 16. Maintaining and Extending
 
 ### 16.1 Add or change a checklist item
 
@@ -1101,6 +1177,10 @@ python3 app.py eval
 6. Add an editing screen for agent knowledge and checklist items, with change history.
 7. Extend contract and entity document review and validate it on real documents.
 
+<br>
+
+---
+
 ## Appendix A. Routes
 
 All routes are served by `app.py`. Except where noted, they require a session from the start screen.
@@ -1136,7 +1216,11 @@ All routes are served by `app.py`. Except where noted, they require a session fr
 | GET | /static/... | Styles and scripts (no session needed) |
 | GET | /healthz | Health check (no session needed) |
 
-## Appendix B. Module reference
+<br>
+
+---
+
+## Appendix B. Module Reference
 
 | Module | Main functions |
 |---|---|
@@ -1159,7 +1243,11 @@ All routes are served by `app.py`. Except where noted, they require a session fr
 | `evaluate.py` | Runs every test company with the real model and prints scores. |
 | `testbed/build.py` | Builds test company files and answer keys from specs. |
 
-## Appendix C. Repository map
+<br>
+
+---
+
+## Appendix C. Repository Map
 
 | Path | Contents |
 |---|---|
@@ -1178,6 +1266,10 @@ All routes are served by `app.py`. Except where noted, they require a session fr
 | `docs/` | User guide, deployment guide, review framework notes and this document |
 | `clarity-prototype/` | First version (Next.js and a Python backend), kept for reference |
 | `Dockerfile, railway.json, render.yaml` | Deployment configuration |
+
+<br>
+
+---
 
 ## Appendix D. Glossary
 
