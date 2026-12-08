@@ -1,14 +1,12 @@
 # Clarity recording guide
 
-The fictional company has its own public address. Open **Demo setup** to copy its complete URL.
-Public Clarity: https://clarity-production-e6f6f8fa.up.railway.app/
+The hosted demo was taken down in December 2026. To see a demo or have it hosted again, contact Shreeniket Bendre ([github.com/Sben05](https://github.com/Sben05)). The addresses below referred to that deployment. To rehearse locally, run `python3 app.py` and use http://127.0.0.1:8765/rehearsal.
 
-Public Lanternway: https://lanternway-fictional-site-production.up.railway.app/
-Do not use the localhost app URL as a link for remote presentation viewers.
+The fictional company has its own address. Open **Demo setup** to copy its complete URL.
 
 ## Before recording
 
-1. Open https://clarity-production-e6f6f8fa.up.railway.app/rehearsal. The hosted app runs independently of this Mac.
+1. Open `/rehearsal` on the hosted app, or http://127.0.0.1:8765/rehearsal locally.
 2. Press **Get started** if the welcome screen appears.
 3. Open Lanternway and click **Get started**. Choose a demo pathway and continue. No real booking or health-data submission occurs.
 4. The host has configured the model key. Public visitors cannot edit model settings.
@@ -84,14 +82,12 @@ Artifacts: `railway-live-results.png`, `railway-source-highlight.png`, and `Clar
 
 ## Expanded framework, November 28, 2026
 
-Public fictional site: https://lanternway-fictional-site-production.up.railway.app/
-
 The app now uses the complete supplied website inventory: 16 research areas plus intake, with 233 retained questions and four explicit cookie-check exclusions. Each website check includes all captured pages. The Review framework screen preserves the full questions, ownership, evidence requirements and authority leads.
 
 Intake and coverage questions remain in the framework. Client-only and technical questions are shown as follow-up or Not assessed. Missing client facts alone are labeled Information needed with Informational severity. Concrete adverse website statements can be labeled Potential red flag, with the underlying facts still requiring specialist verification. Focused passes keep each practice area’s questions together. A research default for an adverse answer is retained in each finding’s details. Automatic suggested fixes are omitted from the interface and exports; attorneys may enter a fix after reviewing the facts and law.
 
 Clarity’s logo reads Clarity. The card status links and Open finding links open finding details. The standalone fictional site does not use Clarity in its domain or banner. A full public browser rehearsal and the 28-test suite verify the updated flows. Earlier six-finding rehearsals above describe the former three-page configuration.
 
-The final public rehearsal completed all 10 page tasks with no partial-review errors. It returned 21 potential red flags and 16 information requests. The saved review is available at https://clarity-production-e6f6f8fa.up.railway.app/c/877e13b0bf?run=b1c54f04cfeb. These counts describe this rehearsal, not established precision or recall. The model cache may be used for identical subsequent inputs. The browser verified both Open status links, source highlighting, filters, the 233-question coverage report and the Word export.
+The final public rehearsal completed all 10 page tasks with no partial-review errors. It returned 21 potential red flags and 16 information requests. These counts describe this rehearsal, not established precision or recall. The model cache may be used for identical subsequent inputs. The browser verified both Open status links, source highlighting, filters, the 233-question coverage report and the Word export.
 
 The pipeline retries per-minute quota responses instead of prematurely exhausting all fallback models, and defaults to two concurrent website pages. Larger website reviews can take longer than the earlier three-page demo.

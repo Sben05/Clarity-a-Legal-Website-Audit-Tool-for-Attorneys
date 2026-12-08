@@ -2,14 +2,9 @@
 
 [Back to README](../README.md)
 
-## Current public demo
+## Hosted demo
 
-| Service | Address |
-|---|---|
-| Clarity app | https://clarity-production-e6f6f8fa.up.railway.app/ |
-| Lanternway fictional site | https://lanternway-fictional-site-production.up.railway.app/ |
-
-Both returned HTTP 200 on Dec 7, 2026.
+The hosted demo was taken down in December 2026. To see a demo or have it hosted again, contact Shreeniket Bendre ([github.com/Sben05](https://github.com/Sben05)). The steps below redeploy it.
 
 ## Railway
 

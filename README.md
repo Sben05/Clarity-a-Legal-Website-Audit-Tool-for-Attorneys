@@ -13,8 +13,7 @@ Made for the Wilson Sonsini Digital Health red flag compliance project, Northwes
 
 | | |
 |---|---|
-| **Try it** | [Clarity on Railway](https://clarity-production-e6f6f8fa.up.railway.app/) |
-| **Fictional test site** | [Lanternway Health](https://lanternway-fictional-site-production.up.railway.app/) (made up for the demo, with planted issues) |
+| **Hosted demo** | Taken down in December 2026. For a demo or to have it hosted again, contact Shreeniket Bendre ([github.com/Sben05](https://github.com/Sben05)). |
 | **Run locally** | `python3 app.py`, then open http://127.0.0.1:8765 |
 | **Needs** | Python 3 (standard library only) and a Gemini API key |
 
@@ -153,7 +152,7 @@ results can be scored.
 
 ## Deployment
 
-The public demo runs on Railway as two services: the Clarity app and the fictional Lanternway site. `Dockerfile` and
+The demo was hosted on Railway as two services until December 2026: the Clarity app and the fictional Lanternway site. `Dockerfile` and
 `railway.json` define the app service, with a persistent volume at `/data` and a `/healthz` check. A `render.yaml`
 blueprint is also included.
 
