@@ -39,8 +39,8 @@ then spend their time on judgment and counseling.
 ## Quick start
 
 ```bash
-git clone https://github.com/Sben05/PritzkerLawClarity.git
-cd PritzkerLawClarity
+git clone https://github.com/Sben05/LegalWebsiteAuditerforWilsonSonsini.git
+cd LegalWebsiteAuditerforWilsonSonsini
 python3 app.py
 ```
 
