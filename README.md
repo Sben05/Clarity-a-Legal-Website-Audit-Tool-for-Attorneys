@@ -13,6 +13,8 @@
 Technical and user documentation for an attorney-assist tool<br>
 built for the Wilson Sonsini Digital Health red flag compliance project
 
+**IT IS STRONGLY ADVISED TO VIEW THE [PDF VERSION](docs/Clarity-Documentation.pdf) OF THIS REPORT INSTEAD**
+
 <br>
 
 **Northwestern Pritzker School of Law Innovation Lab**<br>
