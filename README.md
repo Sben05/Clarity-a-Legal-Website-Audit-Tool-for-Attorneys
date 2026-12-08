@@ -203,7 +203,7 @@ render.yaml               Render deployment (alternative)
 
 | Document | For |
 |---|---|
-| [Project documentation (PDF)](docs/Clarity-Documentation.pdf) | Everything below in one 14-page document, with screenshots |
+| [Project documentation (PDF)](docs/Clarity-Documentation.pdf) | Full technical and user documentation in one 52-page document, with screenshots |
 | [User guide](docs/USER-GUIDE.md) | Every screen, step by step, including email attachments |
 | [Deployment guide](docs/DEPLOYMENT.md) | Railway, Render, environment variables, temporary public sharing |
 | [Review framework](docs/REVIEW-FRAMEWORK.md) | The 233-question inventory and how results are classified |
